@@ -145,7 +145,7 @@ joe: [
 
 #### Computed keys
 
-Collection keys may be specified using an inline expression (a block).
+Collection keys may be specified using an inline expression (a [block](#blocks)).
 
 This allows [secret symbols](#symbols) to be used as keys. In order to access the field's value, the identifier holding the symbol must be in scope.
 
@@ -162,7 +162,7 @@ person: [
 
 The value of a collection's field is accessed using [dot notation](https://en.wikipedia.org/wiki/Property_(programming)#Syntax_variants).
 
-Like computed keys, the key may be specified using an inline expression (a block).
+Like computed keys, the key may be specified using an inline expression (a [block](#blocks)).
 
 ```lua
 person.name
