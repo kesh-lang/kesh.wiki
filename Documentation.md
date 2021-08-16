@@ -199,7 +199,9 @@ person.{ talent }
 
 ### Unpacking
 
-Tuple and collection values may be unpacked on assignment. Keys/labels may be referenced using dot notation or pattern matching.
+Tuple and collection values may be unpacked on assignment.
+
+Keys and labels may be referenced using dot notation or pattern matching.
 
 ```lua
 (first, ...rest): (1, 2, 3)  -- first = 1, rest = (2, 3)
