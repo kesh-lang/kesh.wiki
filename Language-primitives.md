@@ -26,6 +26,6 @@
 ### `->` Functions
 
 - A function is the fundamental callable unit of computation
-- It is a special kind of _collection_ that maps a parameter definition (a _tuple_) to a _block_
+- It is a special kind of _collection_ that maps a parameter definition (in the shape of a _tuple_) to a _block_
 - When applied to (called with) a value, the function's _block_ is evaluated with the value as its argument, having closure
 - A function may accept zero or multiple values by using a _tuple_
