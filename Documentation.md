@@ -159,8 +159,8 @@ A common use of tuples is to group multiple values when specifying a function's 
 Collection and tuple values may be unpacked on assignment. Collection keys must be referenced using dot notation.
 
 ```lua
-[first, ...rest]: [1, 2, 3]  -- rest is an array
-[.name, ...rest]: joe        -- rest is an object
+[first, ...rest]: [1, 2, 3]  -- rest is an array collection
+[.name, ...rest]: joe        -- rest is an object collection
 
 (b2, a2): (a1, b1)  -- value swapping with tuples
 ```
