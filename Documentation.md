@@ -1,3 +1,5 @@
+Note: Everything is subject to change.
+
 ## Assignment and values
 
 Variables and values are immutable by default (single assignment, value semantics).
@@ -198,9 +200,13 @@ Collection and tuple values may be unpacked on assignment. Collection keys must 
 
 ## Blocks
 
-Blocks have lexical scope, allow variable shadowing and return the value of the last evaluated expression.
+Blocks are the fundamental unit of computation.
 
-Blocks are primarily used in functions, but can also be used to produce a value using a local scope.
+They have lexical scope, allow variable shadowing and return the value of the last evaluated expression.
+
+Blocks are used for functions, computed keys in collections, string interpolation and anywhere compound expressions are needed.
+
+For example, a block can produce a value from within a temporary local scope.
 
 ```lua
 a: 10
@@ -391,6 +397,20 @@ Arithmetic operators coerce their operands to `#number`.
 ```lua
 true + true  --> 2
 4 + '2'      --> 6
+```
+
+## Modules
+
+A file is a module is a [block](#blocks).
+
+In other words, the last evaluated expression of a file is the module's exported value.
+
+By convention, the last line is a labeled tuple of values to export.
+
+```lua
+-- source code…
+
+(human: human, greet: greet)
 ```
 
 ## Directives
