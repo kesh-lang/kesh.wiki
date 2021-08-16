@@ -202,10 +202,8 @@ person.{ talent }
 Collection and tuple values may be unpacked on assignment. Collection keys must be referenced using dot notation.
 
 ```lua
-[first, ...rest]: [1, 2, 3]  -- rest is an array collection
-[.name, ...rest]: joe        -- rest is an object collection
-
-(b2, a2): (a1, b1)  -- value swapping with tuples
+[first, ...rest]: [1, 2, 3]
+[.name, ...rest]: joe
 ```
 
 ## Blocks
@@ -439,9 +437,9 @@ The built-in `import` function imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
-(.ask): import 'oracle.kesh'
+oracle: import 'oracle.kesh'
 
-ask('What is the answer to the ultimate question of life, the universe, and everything?')
+oracle.ask('What is the answer to the ultimate question of life, the universe, and everything?')
 --> 42
 ```
 
