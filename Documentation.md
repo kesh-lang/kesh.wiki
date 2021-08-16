@@ -42,7 +42,7 @@ Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#pr
 
 Single-quoted strings are literal (raw) strings.
 
-Double-quoted strings support escape sequences, and interpolation, which is simply inline blocks evaluated within the string.
+Double-quoted strings support escape sequences and interpolation. Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
 
 ```lua
 answer: "The answer is { 3 * 14 }"  --> 'The answer is 42'
