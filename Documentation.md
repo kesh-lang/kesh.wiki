@@ -271,7 +271,7 @@ invincible: (collection) -> collection [ name: 'invincible' ]
 favorite-color: (color) -> (collection) -> collection [ color: color ]
 
 logged: (function) -> (...arguments) -> {
-    print "Logging function…"
+    print "Logging…"
     function.apply(this, ...arguments)
 }
 ```
@@ -287,7 +287,7 @@ black-knight.color
 --> 'blue'
 
 black-knight.speak()
---> "Logging function…"
+--> "Logging…"
 --> "I'm invincible!"
 ```
 
