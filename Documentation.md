@@ -88,7 +88,9 @@ nothing: ()      --> #nothing
 something: (42)  --> 42
 ```
 
-A tuple's values are accessed using dot notation, either by order or by label. If no label is specified and the value is provided by an identifier, that identifier is used as the value's label.
+A tuple's values are accessed using dot notation, either by order or by label.
+
+If no label is specified and the value is provided by an identifier, that identifier is used as the value's label.
 
 ```lua
 lon: -0.7419
