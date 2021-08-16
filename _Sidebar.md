@@ -16,7 +16,7 @@
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
-  + [Type definitions](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definition)
+  + [Type definition](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definition)
   + [Type conversion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-conversion)
   + [Type assertion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-assertion)
   + [Collection types](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-types)
