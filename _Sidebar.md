@@ -24,6 +24,7 @@
   + [Special types](https://github.com/kesh-lang/kesh/wiki/Documentation#special-types)
 * [Conditionals](https://github.com/kesh-lang/kesh/wiki/Documentation#conditionals)
 * [Operators](https://github.com/kesh-lang/kesh/wiki/Documentation#operators)
+* [Modules](https://github.com/kesh-lang/kesh/wiki/Documentation#modules)
 * [Directives](https://github.com/kesh-lang/kesh/wiki/Documentation#directives)
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Documentation#mutation)
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Documentation#functional-programming)
