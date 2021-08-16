@@ -1,4 +1,4 @@
-### Documentation
+### [Documentation](https://github.com/kesh-lang/kesh/wiki/Documentation)
 
 * [Assignment and values](https://github.com/kesh-lang/kesh/wiki/Documentation#assignment-and-values)
 * [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
@@ -28,3 +28,5 @@
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Documentation#functional-programming)
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Documentation#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Documentation#pipe-operator)
+
+#### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
