@@ -439,7 +439,7 @@ The built-in `import` function imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
-(ask): import 'oracle.kesh'
+(.ask): import 'oracle.kesh'
 
 ask('What is the answer to the ultimate question of life, the universe, and everything?')
 --> 42
