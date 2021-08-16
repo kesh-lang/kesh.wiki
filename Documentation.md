@@ -98,7 +98,7 @@ Collection is the fundamental data structure in **kesh**.
 
 Similar to Lua's tables, they are able to represent both linear values ("array") and key-value fields ("object").
 
-They are an essential part of the language. As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections as needed (autoboxing).
+They are an essential part of the language. As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing).
 
 In **kesh**, even [the unit type](#special-types) is a collection.
 
