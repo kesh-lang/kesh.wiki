@@ -86,6 +86,8 @@ They are an essential part of the language. As in ECMAScript, arrays are collect
 
 In **kesh**, even [the unit type](#special-types) is a collection.
 
+Valid keys are identifiers, strings, whole numbers and symbols. Array collections are 0-indexed by default.
+
 ```lua
 people: [  -- an array of objects
     [ name: 'Joe', age: 27 ]
@@ -145,7 +147,7 @@ joe: [
 
 Collection keys may be specified using an inline expression (a block).
 
-This enables the use of a [secret symbol](#symbols) as the key. Code must have the identifier holding the symbol in its scope in order to access the field's value.
+This allows [secret symbols](#symbols) to be used as keys. In order to access the field's value, the identifier holding the symbol must be in scope.
 
 ```lua
 talent: @('hidden talent')  -- secret symbol
