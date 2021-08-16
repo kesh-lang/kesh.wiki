@@ -203,7 +203,7 @@ Tuple and collection values may be unpacked on assignment. Keys/labels must be r
 
 ```lua
 (first, ...rest): (1, 2, 3)
-[.name, ...rest]: joe
+[.name, ...rest]: person
 ```
 
 ## Blocks
