@@ -277,9 +277,9 @@ black-knight.color
 --> 'blue'
 
 black-knight.speak()
---> 'Running speak'
---> 'Result: I'm invincible!'
---> 'I'm invincible!'
+--> "Running speak"
+--> "Result: I'm invincible!"
+--> "I'm invincible!"
 ```
 
 ## Type system
