@@ -18,6 +18,7 @@
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
   + [Type definitions](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definitions)
   + [Type conversion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-conversion)
+  + [Type assertion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-assertion)
   + [Collection types](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-types)
   + [Protocols](https://github.com/kesh-lang/kesh/wiki/Documentation#protocols)
   + [Special types](https://github.com/kesh-lang/kesh/wiki/Documentation#special-types)
