@@ -208,8 +208,8 @@ Tuple and collection values may be unpacked on assignment.
 Keys and labels may be referenced using dot notation or pattern matching.
 
 ```lua
-[.name, ...rest]: person  -- name = person.name, rest = […]
-[name: nombre]: person    -- nombre = person.name
+[.name, ...rest]: person  -- name = 'Joe', rest = […]
+[name: nombre]: person    -- nombre = 'Joe'
 ```
 
 ## Blocks
