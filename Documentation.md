@@ -206,7 +206,7 @@ Blocks are the fundamental unit of computation.
 
 They have lexical scope, allow variable shadowing and return the value of the last evaluated expression.
 
-Blocks are used for functions, computed keys in collections, string interpolation and wherever compound expressions are needed. For example, a block can be used to produce a value from within a temporary local scope.
+Blocks are used for modules, functions, computed keys in collections, string interpolation and wherever compound expressions are needed. For example, a block can be used to produce a value from within a temporary local scope.
 
 ```lua
 a: 10
