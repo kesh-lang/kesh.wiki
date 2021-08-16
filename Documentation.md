@@ -250,7 +250,7 @@ Although blocks return the value of the last expression, a `return` keyword is a
 
 ### Modifiers
 
-Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply factory functions applied to values.
+Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
 invincible: (collection) -> collection [ name: 'invincible' ]
