@@ -10,6 +10,8 @@
   + [Collections](https://github.com/kesh-lang/kesh/wiki/Documentation#collections)
     - [Delegation](https://github.com/kesh-lang/kesh/wiki/Documentation#delegation)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
+    - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
+    - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Tuples](https://github.com/kesh-lang/kesh/wiki/Documentation#tuples)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
