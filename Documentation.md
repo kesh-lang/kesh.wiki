@@ -158,7 +158,7 @@ person: [
 
 #### Field accessor
 
-The value of a collection's field is accessed using [dot notation](https://en.m.wikipedia.org/wiki/Property_(programming)#Syntax_variants).
+The value of a collection's field is accessed using [dot notation](https://en.wikipedia.org/wiki/Property_(programming)#Syntax_variants).
 
 Like computed keys, the key may be specified using an expression (a block).
 
@@ -204,9 +204,7 @@ Blocks are the fundamental unit of computation.
 
 They have lexical scope, allow variable shadowing and return the value of the last evaluated expression.
 
-Blocks are used for functions, computed keys in collections, string interpolation and anywhere compound expressions are needed.
-
-For example, a block can produce a value from within a temporary local scope.
+Blocks are used for functions, computed keys in collections, string interpolation and wherever compound expressions are needed. For example, a block can be used to produce a value from within a temporary local scope.
 
 ```lua
 a: 10
