@@ -1,4 +1,4 @@
-* [Assignment and values](#assignment-and-values)
+* [Assignment and values](/Documentation#assignment-and-values)
 * [Equality](#equality)
 * [Primitive types](#primitive-types)
   + [Strings](#strings)
