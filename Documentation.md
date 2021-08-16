@@ -57,10 +57,9 @@ Symbols are either global (named) or secret (anonymous). The naming rules of glo
 
 ```lua
 global: @foo
-secret: @ ('foo')
+secret: @ ('secret symbol')
 
-global = @foo       --> true
-secret = @ ('foo')  --> false
+global = @foo  --> true
 ```
 
 ### Nothing
