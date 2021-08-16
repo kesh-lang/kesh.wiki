@@ -455,7 +455,7 @@ The language core is small by design. Any extra features must be enabled using a
 
 Binding the source code to a specific version enables the language to evolve without fear of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
 
-This may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) using `/usr/bin/env` to resolve the `kesh` executable. This serves two purposes, as the file can now be easily made executable on *nix systems.
+The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable. This serves two purposes, as the file can now be easily made executable on *nix systems.
 
 ```lua
 #!/usr/bin/env kesh 2021 (foo, bar)
