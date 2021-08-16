@@ -403,6 +403,7 @@ Arithmetic operators coerce their operands to `#number`.
 ```lua
 true + true  --> 2
 4 + '2'      --> 6
+nothing + 1  --> NaN
 ```
 
 ## Modules
