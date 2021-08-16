@@ -453,7 +453,7 @@ baz()  --> "The answer is 42!"
 
 The language core is small by design. Any extra features must be enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive).
 
-This takes the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the top of the file, specifying both the language version and any additional language features to be enabled. This serves two purposes, as any **kesh** file can be easily made executable on *nix operating systems.
+This takes the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the top of the file, specifying both the language version and any additional language features to be enabled. This serves two purposes, as **kesh** files can be easily made executable on *nix operating systems.
 
 ```lua
 #!kesh 2021 (foo, bar, baz)
