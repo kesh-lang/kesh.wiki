@@ -51,7 +51,7 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable immutable values that are guaranteed to be unique.
 
-Symbols are either named (global) or anonymous (secret). Anonymous symbols may be given an optional string description.
+Symbols are either global (named) or secret (anonymous). The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers). Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
@@ -137,6 +137,35 @@ joe: [
     ...human
     name: 'Joe'
 ]
+```
+
+#### Computed keys
+
+Collection keys may be specified using an expression (a block).
+
+This enables the use of a [secret symbol](#symbols) as the key. Code must have the identifier holding the symbol in its scope in order to access the field's value.
+
+```lua
+talent: @('hidden talent')  -- secret symbol
+
+person: [
+    name: 'Joe'
+    { talent }: 'I can moonwalk!'
+]
+```
+
+#### Field accessor
+
+The value of a collection's field is accessed using [dot notation](https://en.m.wikipedia.org/wiki/Property_(programming)#Syntax_variants).
+
+Like computed keys, the key may be specified using an expression (a block).
+
+```lua
+person.name
+--> 'Joe'
+
+person.{ talent }
+--> 'I can moonwalk!'
 ```
 
 ### Tuples
