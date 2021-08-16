@@ -79,17 +79,25 @@ Due to the underlying ECMAScript runtime, composite types are reference types. O
 
 ### Tuples
 
-Tuple is a simple but very useful data structure for grouping related values.
+Tuple is a simple yet very useful data structure for grouping related values.
 
 A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
 
 ```lua
 nothing: ()      --> #nothing
 something: (42)  --> 42
+```
 
-position: (lat: 40, lon: -77)
-position.0    --> 40
-position.lon  --> -77
+A tuple's values are accessed using dot notation, either by order or by label. If no label is specified and the value is provided by an identifier, that identifier is used as the value's label (`longitude` in the example below).
+
+```lua
+latitude: 40
+longitude: -77
+position: (lat: latitude, longitude)
+
+position.0          --> 40
+position.lat        --> 40
+position.longitude  --> -77
 ```
 
 ### Collections
@@ -176,7 +184,7 @@ person: [
 
 #### Field accessor
 
-The value of a collection's field is accessed using [dot notation](https://en.wikipedia.org/wiki/Property_(programming)#Syntax_variants).
+The value of a collection's field is accessed using dot notation.
 
 Like computed keys, the key may be specified using an expression ([block](#blocks)).
 
