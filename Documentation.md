@@ -463,7 +463,9 @@ Binding source code to a specific version enables the language to evolve without
 
 ### Mutation
 
-The `mutation` directive enables mutatation of variables/fields using the `let` and `set` keywords. Collections may be marked as mutable using the `*` unary operator.
+The `mutation` directive enables mutatation of variables and fields using the `let` and `set` keywords.
+
+Collections may be marked as mutable using the `*` unary operator.
 
 ```lua
 #!kesh 2021 (mutation)
