@@ -282,7 +282,9 @@ canvas: document.getElementById('main_canvas') assume #HTMLCanvasElement
 
 ### Collection types
 
-A collection type may be used as a prototype, as it is both a type definition and an actual collection. This is in contrast to TypeScript's [object types](https://www.typescriptlang.org/docs/handbook/2/objects.html).
+A collection type may be used as a prototype, as it is both a type definition and an actual collection.
+
+This is in contrast to TypeScript's [object types](https://www.typescriptlang.org/docs/handbook/2/objects.html).
 
 ```lua
 #primate: [
