@@ -450,7 +450,7 @@ baz()  --> "The answer is 42!"
 The language core is small by design. Any extra features must be enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any additional language features to be enabled.
 
 ```lua
-#kesh 2021 (foo, bar)
+#kesh 2021 + foo
 ```
 
 Binding the source code to a specific version enables the language to evolve without fear of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
@@ -458,7 +458,7 @@ Binding the source code to a specific version enables the language to evolve wit
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable. This serves two purposes, as the file can now be easily made executable on *nix systems.
 
 ```lua
-#!/usr/bin/env kesh 2021 (foo, bar)
+#!/usr/bin/env kesh 2021 + foo
 ```
 
 ### Mutation
@@ -468,7 +468,7 @@ The `mutation` directive enables mutatation of variables and fields using the `l
 Collections may be marked as mutable using the `*` unary operator.
 
 ```lua
-#kesh 2021 (mutation)
+#kesh 2021 + mutation
 
 let mutable  -- mutable variable
 set mutable: true
@@ -484,7 +484,7 @@ The `fp` directive enables operators that facilitate functional programming.
 #### Composition operators
 
 ```lua
-#kesh 2021 (fp)
+#kesh 2021 + fp
 
 square >> negate >> print  -- forward function composition
 print << negate << square  -- backward function composition
@@ -495,7 +495,7 @@ print << negate << square  -- backward function composition
 The pipe `|>` operator allows values to be piped into expressions using the blank `_` operator.
 
 ```lua
-#kesh 2021 (fp)
+#kesh 2021 + fp
 
 answer: 20
     |> sum(_, 20)
