@@ -426,9 +426,7 @@ Because it is a block, the last evaluated expression of a file is the module's e
 By convention, the last line is a tuple of values to export (implicitly labeled by their identifiers).
 
 ```lua
-#!kesh 2021
 -- file: foo.kesh
-
 bar: 42
 baz: () -> "The answer is { bar }!"
 
@@ -440,9 +438,7 @@ baz: () -> "The answer is { bar }!"
 The built-in `import` function imports another module's exported values.
 
 ```lua
-#!kesh 2021
 -- file: qux.kesh
-
 (bar, baz): import 'foo.kesh'
 
 bar    --> 42
@@ -456,7 +452,7 @@ The language core is small by design. Any extra features must be enabled using a
 This takes the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)) at the top of the file, specifying both the language version and any additional language features to be enabled. This serves two purposes, as **kesh** files can be easily made executable on *nix operating systems.
 
 ```lua
-#!kesh 2021 (foo, bar, baz)
+#!/usr/bin/env kesh 2021 (foo, bar)
 ```
 
 Binding source code to a specific version enables the language to evolve without fear of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
@@ -468,7 +464,7 @@ The `mutation` directive enables mutatation of variables and fields using the `l
 Collections may be marked as mutable using the `*` unary operator.
 
 ```lua
-#!kesh 2021 (mutation)
+#!/usr/bin/env kesh 2021 (mutation)
 
 let mutable  -- mutable variable
 set mutable: true
@@ -484,7 +480,7 @@ The `fp` directive enables operators that facilitate functional programming.
 #### Composition operators
 
 ```lua
-#!kesh 2021 (fp)
+#!/usr/bin/env kesh 2021 (fp)
 
 square >> negate >> print  -- forward function composition
 print << negate << square  -- backward function composition
@@ -495,7 +491,7 @@ print << negate << square  -- backward function composition
 The pipe `|>` operator allows values to be piped into expressions using the blank `_` operator.
 
 ```lua
-#!kesh 2021 (fp)
+#!/usr/bin/env kesh 2021 (fp)
 
 answer: 20
     |> sum(_, 20)
