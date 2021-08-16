@@ -146,7 +146,7 @@ joe: [
 
 Collection keys may be specified using an inline expression (a [block](#blocks)).
 
-This allows [secret symbols](#symbols) to be used as keys. To access the field's value, the identifier holding the symbol must be in scope.
+This allows [secret symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
 
 ```lua
 talent: @ ('hidden talent')  -- secret symbol
