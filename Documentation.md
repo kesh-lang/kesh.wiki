@@ -270,9 +270,17 @@ number:  #number '42'  --> 42
 string:  #string 42    --> '42'
 ```
 
+### Type assertion
+
+The `assume` operator works just like TypeScript's [`as`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions), informing the compiler about the type of a value.
+
+```lua
+canvas: document.getElementById('main_canvas') assume #HTMLCanvasElement
+```
+
 ### Collection types
 
-A collection type may be used as a prototype, as it is both a type definition and an actual collection.
+A collection type may be used as a prototype, as it is both a type definition and an actual collection. This is in contrast to TypeScript's [object types](https://www.typescriptlang.org/docs/handbook/2/objects.html).
 
 ```lua
 #primate: [
