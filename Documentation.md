@@ -266,9 +266,7 @@ favorite-color: (color) -> (collection) -> collection [ color: color ]
 
 logged: (function) -> (...arguments) -> {
     print "Logging function…"
-    result: function.apply(this, ...arguments)
-    print "Return value: { result }"
-    result
+    function.apply(this, ...arguments)
 }
 ```
 
@@ -284,7 +282,6 @@ black-knight.color
 
 black-knight.speak()
 --> "Logging function…"
---> "Return value: I'm invincible!"
 --> "I'm invincible!"
 ```
 
