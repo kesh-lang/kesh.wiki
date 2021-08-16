@@ -1,3 +1,4 @@
+**Documentation**
 * [Assignment and values](https://github.com/kesh-lang/kesh/wiki/Documentation#assignment-and-values)
 * [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
 * [Primitive types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-types)
