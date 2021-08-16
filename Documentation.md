@@ -254,25 +254,32 @@ Although blocks return the value of the last expression, a `return` keyword is a
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply factory functions applied to values.
 
 ```lua
+invincible: (collection) -> collection [ name: 'invincible' ]
+
+favorite-color: (color) -> (collection) -> collection [ color: color ]
+
 logged: (function) -> (...arguments) -> {
-    print "Applying { function.name } to: { arguments.join(', ') }"
+    print "Running { function.name }"
     result: function(...arguments)
     print "Result: { result }"
     result
 }
-
-formatted: (pattern) -> (string) -> pattern.replace('%s', string)
 ```
 
 ```lua
-greet: logged (name) -> print "Hey, { name }!"
+black-knight: invincible favorite-color('blue') [
+    name: 'The Black Knight'
+    color: 'black'
+    speak: logged () -> "I'm { name }!"
+]
 
-joe: formatted('magnificent %s') 'Joe'
+black-knight.color
+--> 'blue'
 
-greet joe
---> 'Applying greet to: Joe'
---> 'Result: Hey, magnificent Joe!'
---> 'Hey, magnificent Joe!'
+black-knight.speak()
+--> 'Running speak'
+--> 'Result: I'm invincible!'
+--> 'I'm invincible!'
 ```
 
 ## Type system
