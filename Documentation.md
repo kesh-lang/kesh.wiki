@@ -382,7 +382,9 @@ The top type is `#anything` and the bottom type is `#never`.
 
 Everything is an expression.
 
-Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`. The condition must evaluate to a `#boolean`.
+Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
+
+The condition must evaluate to a `#boolean`.
 
 ```lua
 traditional: if age < 13 then {
