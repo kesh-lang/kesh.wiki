@@ -91,13 +91,12 @@ something: (42)  --> 42
 A tuple's values are accessed using dot notation, either by order or by label. If no label is specified and the value is provided by an identifier, that identifier is used as the value's label (`longitude` in the example below).
 
 ```lua
-latitude: 40
-longitude: -77
-position: (lat: latitude, longitude)
+lon: -77
+position: (lat: 40, lon)
 
-position.0          --> 40
-position.lat        --> 40
-position.longitude  --> -77
+position.0    --> 40
+position.lat  --> 40
+position.lon  --> -77
 ```
 
 ### Collections
