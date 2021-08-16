@@ -45,7 +45,7 @@ Single-quoted strings are literal (raw) strings.
 Double-quoted strings support escape sequences and interpolation. Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
 
 ```lua
-answer: "The answer is { 3 * 14 }"  --> 'The answer is 42'
+answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
 greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 ```
 
