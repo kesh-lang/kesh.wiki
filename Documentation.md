@@ -426,11 +426,11 @@ Because it is a block, the last evaluated expression of a file is the module's e
 By convention, the last line is a tuple of values to export (implicitly labeled by their identifiers).
 
 ```lua
--- file: foo.kesh
-bar: 42
-baz: () -> "The answer is { bar }!"
+-- file: oracle.kesh
+answer: 42
+ask: () -> answer
 
-(bar, baz)
+(answer, ask)
 ```
 
 ### Imports
@@ -438,11 +438,11 @@ baz: () -> "The answer is { bar }!"
 The built-in `import` function imports another module's exported values.
 
 ```lua
--- file: qux.kesh
-(bar, baz): import 'foo.kesh'
+-- file: seeker.kesh
+(ask): import 'oracle.kesh'
 
-bar    --> 42
-baz()  --> "The answer is 42!"
+ask('What is the answer to the ultimate question of life, the universe, and everything?')
+--> 42
 ```
 
 ## Directives
