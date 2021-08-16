@@ -318,7 +318,9 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 ### Special types
 
-The unit type is `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself. The top type is `#anything` and the bottom type is `#never`.
+The unit type is `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+
+The top type is `#anything` and the bottom type is `#never`.
 
 - `#anything`
 - `(something)`
