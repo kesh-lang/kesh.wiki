@@ -244,7 +244,7 @@ greet joe
 
 **kesh** inherits TypeScript's gradual and structural type system, with certain differences.
 
-### Type definitions
+### Type definition
 
 **kesh** only has types, denoted by a leading `#`.
 
