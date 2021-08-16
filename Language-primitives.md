@@ -1,6 +1,6 @@
 ### `()` Tuples 
 
-- A tuple is a grouping of values
+- A tuple is a sequence of values
 - A 0-tuple represents the absence of value
 - A 1-tuple represents the value itself
 - An n-tuple of 2 or more values represents the sequence of those values
