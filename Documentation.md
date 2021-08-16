@@ -72,14 +72,31 @@ Instead of `null` or `undefined`, an empty tuple `()` represents [`#nothing`](#s
 
 There are two composite types:
 
-- Collections
 - Tuples
+- Collections
 
 Due to the underlying ECMAScript runtime, composite types are reference types. Once ECMAScript supports [immutable records and tuples](https://github.com/tc39/proposal-record-tuple), composite types will be value types by default, only becoming reference types if [marked as mutable](#mutation).
 
+### Tuples
+
+Tuple is a simple but very useful data structure for grouping related values.
+
+A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
+
+```lua
+nothing: ()      --> #nothing
+something: (42)  --> 42
+
+position: (lat: 40, lon: -77)
+position.0    --> 40
+position.lon  --> -77
+```
+
 ### Collections
 
-Similar to Lua's tables, collections are able to represent both linear values ("array") and key-value fields ("object").
+Collection is the fundamental data structure in **kesh**.
+
+Similar to Lua's tables, they are able to represent both linear values ("array") and key-value fields ("object").
 
 They are an essential part of the language. As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections as needed (autoboxing).
 
@@ -170,23 +187,6 @@ person.name
 person.{ talent }
 --> 'I can moonwalk!'
 ```
-
-### Tuples
-
-Tuples are a much simpler, but very useful, data structure for grouping related values.
-
-A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
-
-```lua
-nothing: ()      --> #nothing
-something: (42)  --> 42
-
-position: (lat: 40, lon: -77)
-position.0    --> 40
-position.lon  --> -77
-```
-
-A common use of tuples is to group multiple values when specifying a function's parameter/argument.
 
 ### Unpacking
 
