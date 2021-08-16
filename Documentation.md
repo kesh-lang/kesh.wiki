@@ -260,7 +260,7 @@ favorite-color: (color) -> (collection) -> collection [ color: color ]
 
 logged: (function) -> (...arguments) -> {
     print "Running { function.name }"
-    result: function(...arguments)
+    result: function.apply(this, ...arguments)
     print "Result: { result }"
     result
 }
@@ -270,7 +270,7 @@ logged: (function) -> (...arguments) -> {
 black-knight: invincible favorite-color('blue') [
     name: 'The Black Knight'
     color: 'black'
-    speak: logged () -> "I'm { name }!"
+    speak: logged () -> "I'm { this.name }!"
 ]
 
 black-knight.color
