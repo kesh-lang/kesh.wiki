@@ -14,7 +14,6 @@
     - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
-  + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
