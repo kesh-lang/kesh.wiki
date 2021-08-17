@@ -75,7 +75,7 @@ There are two composite types:
 - Tuples
 - Collections
 
-Due to the underlying ECMAScript runtime, composite types are reference types. Once ECMAScript supports [immutable records and tuples](https://github.com/tc39/proposal-record-tuple), composite types will be value types by default, only becoming reference types if [marked as mutable](#mutation).
+Due to the underlying ECMAScript runtime, composite types are reference types.
 
 ### Tuples
 
