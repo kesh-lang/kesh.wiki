@@ -35,7 +35,7 @@
 
 - Function is the fundamental _callable_ unit of computation
 - A function maps a parameter definition (in the shape of a _tuple_) to an expression (often in the shape of a _block_)
-- When applied to a value, a function's expression is evaluated with the value mapped onto its parameter definition, becoming its argument
+- When applied to a value, a function's expression is evaluated with the value becoming its argument
   - A function application has closure
-  - A function may accept any number of values by using a tuple
+  - A function may accept any number of values by using a tuple as the argument
 - A function is also a collection, and therefore a first-class citizen
