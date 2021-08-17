@@ -37,8 +37,8 @@
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
-`: ` [Naming](https://github.com/kesh-lang/kesh/wiki/Language-primitives#naming)  
-`()` [Tuples](https://github.com/kesh-lang/kesh/wiki/Language-primitives#tuples)  
-`[]` [Collections](https://github.com/kesh-lang/kesh/wiki/Language-primitives#collections)  
-`{}` [Blocks](https://github.com/kesh-lang/kesh/wiki/Language-primitives#blocks)  
-`->` [Functions](https://github.com/kesh-lang/kesh/wiki/Language-primitives#functions)  
+`: ` [Naming](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-naming)  
+`()` [Tuples](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-tuples)  
+`[]` [Collections](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-collections)  
+`{}` [Blocks](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-blocks)  
+`->` [Functions](https://github.com/kesh-lang/kesh/wiki/Language-primitives#--functions)  
