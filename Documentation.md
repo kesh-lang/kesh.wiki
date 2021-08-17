@@ -93,12 +93,10 @@ A tuple's values are accessed using dot notation, either by order or by name.
 If no name is specified and the value is provided by an identifier, that identifier is used as the value's name.
 
 ```lua
-lon: -0.7419
-position: (lat: 51.9972, lon)
-
-position.0    --> 51.9972
-position.lat  --> 51.9972
-position.lon  --> -0.7419
+lat: 51.9972
+position: (lat, lon: -0.7419)  --> (lat: 51.9972, lon: -0.7419)
+position.0 = position.lat      --> true
+position.1 = position.lon      --> true
 ```
 
 ### Collections
