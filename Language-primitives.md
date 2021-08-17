@@ -1,10 +1,3 @@
-### `: ` Naming
-
-- Naming is a fundamental construct for thinking about and managing values
-- A value (possibly from an expression) on the right hand side is bound to a name on the left hand side
-- A name can only be bound to a value once (single assignment) within a context (tuple, collection, block or function)
-- Further syntax rules and semantics may vary by context
-
 ### `()` Tuples 
 
 - A tuple is a sequence of values
