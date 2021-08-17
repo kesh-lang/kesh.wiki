@@ -218,7 +218,7 @@ Blocks are the fundamental unit of computation.
 
 A block is a sequence of expressions with lexical scope and variable shadowing. It evaluates to the value of its last evaluated expression.
 
-Blocks are used for [modules](#modules), [functions](#functions), [field accessor](#field-accessor) and [computed keys](#computed-keys), [string interpolation](#strings) and wherever compound expressions are needed. For example, a block can be used to produce a value from within a temporary local scope.
+Blocks are used for [modules](#modules), [functions](#functions), [computed keys](#computed-keys), [field accessor](#field-accessor), [string interpolation](#strings) and wherever compound expressions are needed. For example, a block can be used to produce a value from within a temporary local scope.
 
 ```lua
 a: 10
