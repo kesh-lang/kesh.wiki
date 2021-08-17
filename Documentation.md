@@ -57,7 +57,7 @@ Symbols are either global (named) or secret (anonymous). The naming rules of glo
 
 ```lua
 global: @foo
-secret: @ ('unique, non-global symbol')
+secret: @('unique, non-global symbol')
 
 global = @foo  --> true
 ```
@@ -196,7 +196,7 @@ Collection keys may also be specified using expressions ([blocks](#blocks)).
 This allows [secret symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
 
 ```lua
-talent: @ ('hidden talent')  -- secret symbol
+talent: @('hidden talent')  -- secret symbol
 
 person: [
     name: 'Joe'
