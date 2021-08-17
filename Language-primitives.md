@@ -1,4 +1,4 @@
-### `:` Naming
+### `: ` Naming
 
 - Naming is a fundamental construct for thinking about and managing values
 - A value (possibly from an expression) on the right hand side is bound to a name on the left hand side
