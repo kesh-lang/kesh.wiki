@@ -176,12 +176,12 @@ This pattern doesn't use prototypal inheritance, and allows fine grained control
 
 ```lua
 person: (definition) -> {
-    [ :name ]: definition
-    [ :speak ]: human(definition)  -- composition
+    name: definition.name
+    man: human(definition)  -- composition
     
-    say: (words) -> talk "{ name } says: { words }"
+    say: (words) -> man.talk "{ name } says: { words }"
     
-    [ :name, :say ]  -- return only public fields
+    [ name: name, say: say ]  -- return only public fields
 }
 
 joe: person [
@@ -216,22 +216,6 @@ person.name
 
 person.{ talent }
 --> 'I can moonwalk!'
-```
-
-### Unpacking
-
-Tuple and collection values may be unpacked on assignment.
-
-```lua
-(first, ...rest): (1, 2, 3)  -- first = 1, rest = (2, 3)
-```
-
-Keys and labels are selected using pattern matching.
-
-```lua
-[ name: name ]: person      -- explicit, name = 'Joe'
-[ :name ]: person           -- shorthand, name = 'Joe'
-[ name: the-name ]: person  -- renamed, the-name = 'Joe'
 ```
 
 ## Blocks
