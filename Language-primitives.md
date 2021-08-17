@@ -1,3 +1,10 @@
+### `:` Assignment
+
+- Assignment is a fundamental construct for thinking about and managing values
+- A value (possibly from an expression) on the right hand side is bound to a name on the left hand side
+- An assignment can only be done once (single assignment), reassignment is not allowed
+- Further syntax rules and semantics vary by context (tuple, collection, block or function)
+
 ### `()` Tuples 
 
 - A tuple is a sequence of values
@@ -19,13 +26,14 @@
 ### `{}` Blocks
 
 - A block is the fundamental unit of computation
+- It is a sequence of expressions that evaluates to the value of its last evaluated expression
 - Values may be assigned to identifiers within a block, being lexically scoped at the block level
-- A block evaluates to the value of its last evaluated expression
 - A file is a module is a block
 
 ### `->` Functions
 
 - A function is the fundamental callable unit of computation
 - It is a special kind of _collection_ that maps a parameter definition (in the shape of a _tuple_) to a _block_
+  - The 
 - When applied to (called with) a value, the function's _block_ is evaluated with the value as its argument, having closure
 - A function may accept zero or multiple values by using a _tuple_
