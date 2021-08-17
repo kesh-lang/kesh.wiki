@@ -205,11 +205,11 @@ Tuple and collection values may be unpacked on assignment.
 (first, ...rest): (1, 2, 3)  -- first = 1, rest = (2, 3)
 ```
 
-Keys and labels may be referenced using dot notation or pattern matching.
+Keys and labels are selected using either dot notation or pattern matching.
 
 ```lua
-[.name, ...rest]: person  -- name = 'Joe', rest = […]
-[name: nombre]: person    -- nombre = 'Joe'
+[ .name ]: person           -- name = 'Joe'
+[ name: the-name ]: person  -- the-name = 'Joe'
 ```
 
 ## Blocks
