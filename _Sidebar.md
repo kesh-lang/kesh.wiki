@@ -11,6 +11,7 @@
   + [Collections](https://github.com/kesh-lang/kesh/wiki/Documentation#collections)
     - [Delegation](https://github.com/kesh-lang/kesh/wiki/Documentation#delegation)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
+    - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
