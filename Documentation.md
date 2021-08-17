@@ -152,25 +152,11 @@ joe.foo.bar.baz
 --> #nothing
 ```
 
-#### Concatenation
-
-An alternative to delegation is [concatenation](https://en.wikipedia.org/wiki/Prototype-based_programming#Concatenation) of collections.
-
-This is achieved by using the spread operator `...` to copy the fields of an existing collection.
-
-```lua
-joe: [
-    ...primate
-    ...human
-    name: 'Joe'
-]
-```
-
 #### Composition
 
-Another alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
+An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
 
-This pattern doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
+This doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
 ```lua
 person: (definition) -> {
@@ -183,6 +169,20 @@ person: (definition) -> {
 }
 
 joe: person [
+    name: 'Joe'
+]
+```
+
+#### Concatenation
+
+Another alternative is [concatenation](https://en.wikipedia.org/wiki/Prototype-based_programming#Concatenation) of collections.
+
+This is achieved by using the spread operator `...` to copy all enumerable fields from an existing collection.
+
+```lua
+joe: [
+    ...primate
+    ...human
     name: 'Joe'
 ]
 ```
