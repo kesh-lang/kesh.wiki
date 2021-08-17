@@ -168,6 +168,27 @@ joe: [
 ]
 ```
 
+#### Composition
+
+Another alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
+
+This pattern doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
+
+```lua
+person: (definition) -> {
+    [ :name ]: definition
+    [ :speak ]: human(definition)  -- composition
+    
+    say: (words) -> talk "{ name } says: { words }"
+    
+    [ :name, :say ]  -- return only public fields
+}
+
+joe: person [
+    name: 'Joe'
+]
+```
+
 #### Computed keys
 
 Collection keys may also be specified using expressions ([blocks](#blocks)).
@@ -205,11 +226,12 @@ Tuple and collection values may be unpacked on assignment.
 (first, ...rest): (1, 2, 3)  -- first = 1, rest = (2, 3)
 ```
 
-Keys and labels are selected using either dot notation or pattern matching.
+Keys and labels are selected using pattern matching.
 
 ```lua
-[ .name ]: person           -- name = 'Joe'
-[ name: the-name ]: person  -- the-name = 'Joe'
+[ name: name ]: person      -- explicit, name = 'Joe'
+[ :name ]: person           -- shorthand, name = 'Joe'
+[ name: the-name ]: person  -- renamed, the-name = 'Joe'
 ```
 
 ## Blocks
