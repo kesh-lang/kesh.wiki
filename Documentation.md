@@ -84,8 +84,8 @@ Tuple is a simple yet very useful data structure for grouping related values.
 A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
 
 ```lua
-nothing: ()      --> #nothing
 something: (42)  --> 42
+nothing: ()      --> #nothing
 ```
 
 A tuple's values are accessed using dot notation, either by order or by name.
