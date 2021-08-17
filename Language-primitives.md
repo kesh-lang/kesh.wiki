@@ -11,7 +11,7 @@
 - A 0-tuple represents the absence of value
 - A 1-tuple represents the value itself
 - An n-tuple of 2 or more values represents the sequence of those values
-  - Values are implicitly named using whole numbers in ascending order starting from 0
+  - Values are implicitly named using whole numbers in ascending order starting from `0`
   - A value that is specified using an identifier is also implicitly bound to the name of that identifier
     - Alternatively, a value may be explicitly named with a new identifer
 
@@ -21,7 +21,7 @@
 - Values may be bound to a name within a collection
   - A names may be an identifier, string, whole number or symbol
 - A collection of values whose names are whole numbers is an array
-  - A collection of values specified without names is implicitly named using whole numbers in ascending order starting from 0
+  - A collection of values specified without names is implicitly named using whole numbers in ascending order starting from `0`
 - A collection may be the prototype of another collection through delegation
 
 ### `{}` Blocks
