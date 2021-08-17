@@ -12,8 +12,8 @@
 - A 1-tuple represents the value itself
 - An n-tuple of 2 or more values represents the sequence of those values
   - Values are implicitly named using whole numbers in ascending order starting from 0
-  - A value that is specified using an identifier is implicitly bound to the name of that identifier
-  - A value may be explicitly named with a new identifer
+  - A value that is specified using an identifier is also implicitly bound to the name of that identifier
+    - Alternatively, a value may be explicitly named with a new identifer
 
 ### `[]` Collections
 
