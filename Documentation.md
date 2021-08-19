@@ -79,7 +79,7 @@ Due to the underlying ECMAScript runtime, composite types are reference types.
 
 ### Tuples
 
-Tuple is a simple yet very useful data structure for grouping related values.
+Tuple is a simple yet very versatile data structure for grouping related values.
 
 A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
 
@@ -88,7 +88,7 @@ something: (42)  --> 42
 nothing: ()      --> #nothing
 ```
 
-A tuple's values are accessed using dot notation, either by order or by name.
+A tuple's values are accessed using dot notation, either by index or by name.
 
 If no name is specified and the value is provided by an identifier, that identifier is used as the value's name.
 
@@ -101,15 +101,15 @@ position.1 = position.lon      --> true
 
 ### Collections
 
-Collection is the fundamental data structure in **kesh**.
+Collection is the fundamental data structure in **kesh**, able to represent both linear and associative values.
 
-Similar to Lua's tables, they are able to represent both linear values ("array") and key-value fields ("object").
-
-They are an essential part of the language. As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing).
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing).
 
 In **kesh**, even [the unit type](#special-types) is a collection.
 
-Valid keys are identifiers, strings, whole numbers and symbols. Array collections are 0-indexed by default.
+Unlike Lua's tables, a collection must be _either_ linear (array) or associative (object).
+
+Valid keys are identifiers, strings, whole numbers and symbols. Arrays are 0-indexed by default.
 
 ```lua
 people: [  -- an array of objects
