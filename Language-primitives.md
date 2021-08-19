@@ -12,8 +12,8 @@
 
 - Collection is a fundamental data structure
 - Values may be bound to a name within a collection
-  - A name may be an identifier, string, whole number or symbol
-- A collection of values whose names are whole numbers is an array
+  - A name may be an identifier, a string, a whole number or a symbol
+- A collection of values whose names are whole numbers functions as an array
   - A collection of values specified without names is implicitly named using whole numbers in ascending order starting from `0`
 - A collection may be the prototype of another collection through delegation
 
