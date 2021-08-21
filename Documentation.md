@@ -154,7 +154,9 @@ joe.foo.bar.baz
 
 An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
 
-This doesn't use prototypal inheritance, and allows fine grained control over private and public fields. It also avoids the use of, and issues associated with, `this`.
+This doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
+
+It also avoids the use of, and issues associated with, `this`.
 
 ```lua
 person: (definition) -> {
