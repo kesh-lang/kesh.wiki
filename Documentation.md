@@ -163,16 +163,17 @@ It also avoids the use of, and issues associated with, `this`.
 ```lua
 person: (definition) -> {
     name: definition.name
-    man: human(definition)  -- composition
+    man: human(definition)  -- composition (private field)
     
     say: (words) -> man.talk "{ name } says: { words }"
     
-    [ name: name, say: say ]  -- return only public fields
+    [ name: name, say: say ]  -- public fields
 }
 
 joe: person [
     name: 'Joe'
 ]
+joe.say 'Hi!'  --> "Joe says: Hi!"
 ```
 
 #### Concatenation
