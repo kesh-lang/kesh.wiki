@@ -228,12 +228,7 @@ Blocks are used for [modules](#modules), [functions](#functions), [computed keys
 
 ```lua
 a: 10
-
-answer: {
-    a: 35
-    b: 7
-    a + b  --> 42
-}
+answer: { a: 35, b: 7, a + b }
 
 answer  --> 42
 a       --> 10
