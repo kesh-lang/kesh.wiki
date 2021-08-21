@@ -35,7 +35,7 @@
 
 - A function maps a parameter definition (in the shape of a _tuple_) to an expression (often in the shape of a _block_)
 - When applied to a value, a function's expression is evaluated
-  - The value is mapped to the parameter definition and made available within the expression's scope as the function's argument
+  - First, the value is mapped to the parameter definition, making it available within the expression's scope
   - A function may accept any number of values by using a tuple as the argument
   - A function application has closure
 - A function is also a collection, and is therefore a first-class citizen
