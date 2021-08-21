@@ -79,7 +79,7 @@ Due to the underlying ECMAScript runtime, composite types are reference types.
 
 ### Tuples
 
-Tuple is a simple yet very versatile data structure for grouping related values.
+[Tuple](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555) is a simple yet very versatile data structure for grouping related values.
 
 A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
 
