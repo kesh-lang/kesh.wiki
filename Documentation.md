@@ -79,7 +79,7 @@ Due to the underlying ECMAScript runtime, composite types are reference types.
 
 ### Tuples
 
-[Tuple](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555) is a simple yet very versatile data structure for grouping related values.
+Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555) for grouping related values.
 
 A tuple of only one value is equivalent to that value. An empty tuple is equivalent to [`#nothing`](#special-types).
 
@@ -391,10 +391,10 @@ Conditionals are either the traditional `if…then…else…` construct or the t
 The condition must evaluate to a `#boolean`.
 
 ```lua
-traditional: if age < 13 then {
+traditional: if (age < 13) {
     'kid'
 }
-else if age < 20 then {
+else if (age < 20) {
     'teenager'
 }
 else {
