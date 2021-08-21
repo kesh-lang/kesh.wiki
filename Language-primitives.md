@@ -1,6 +1,7 @@
-### `()` Tuples 
+### `()` Tuples
 
-- A tuple is a sequence of values
+> A finite sequence (or grouping) of values
+
 - A 0-tuple represents the absence of value
 - A 1-tuple represents the value itself
 - An n-tuple of 2 or more values represents the sequence of those values
@@ -10,25 +11,31 @@
 
 ### `[]` Collections
 
-- Collection is a fundamental data structure
-- Values may be bound to a name within a collection
+> A data structure of either linear or associative values
+
+- Values are bound to names within the collection
   - A name may be an identifier, a string, a whole number or a symbol
-- A collection of values whose names are whole numbers functions as an array
-  - A collection of values specified without names is implicitly named using whole numbers in ascending order starting from `0`
+- If a collection begins with values whose names are an unbroken sequence of whole numbers, it is an `Array`
+  - If the names are omitted, the values are implicitly named using whole numbers in ascending order starting from `0`
+- If a collection begins with a value that is explicitly named, the rest of its values must also be explicitly named, and it is an `Object`
 - A collection may be the prototype of another collection through delegation
 
 ### `{}` Blocks
 
-- Block is a fundamental unit of computation
-- A block is a sequence of expressions that in total evaluates to the value of its last evaluated expression
-- Values may be bound to identifier names within a block, being lexically scoped at the block level
+> A finite sequence of expressions
+
+- When evaluated, it produces the value of its last evaluated expression
+- Values may be bound to identifier names within the block
+- Names are lexically scoped at the block level
 - A file is a module is a block
 
 ### `->` Functions
 
-- Function is the fundamental _callable_ unit of computation
+> A callable unit of computation
+
 - A function maps a parameter definition (in the shape of a _tuple_) to an expression (often in the shape of a _block_)
-- When applied to a value, a function's expression is evaluated with the value becoming its argument
-  - A function application has closure
+- When _applied_ to a value, a function's expression is evaluated
+  - The value is mapped to the parameter definition and made available within the expression's scope as the function's argument
   - A function may accept any number of values by using a tuple as the argument
-- A function is also a collection, and therefore a first-class citizen
+  - A function application has closure
+- A function is also a collection, and is therefore a first-class citizen
