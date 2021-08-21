@@ -272,7 +272,7 @@ invincible: (collection) -> [ ...collection, name: 'invincible' ]
 
 favorite-color: (color) -> (collection) -> [ ...collection, color: color ]
 
-logged: (function) -> (...arguments) -> {
+logged: (function) -> (arguments...) -> {  -- variadic parameters with the spread/rest operator
     print "Logging…"
     function.apply(this, ...arguments)
 }
