@@ -268,9 +268,9 @@ Although blocks return the value of the last expression, a `return` keyword is a
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> collection [ name: 'invincible' ]
+invincible: (collection) -> [ ...collection, name: 'invincible' ]
 
-favorite-color: (color) -> (collection) -> collection [ color: color ]
+favorite-color: (color) -> (collection) -> [ ...collection, color: color ]
 
 logged: (function) -> (...arguments) -> {
     print "Logging…"
