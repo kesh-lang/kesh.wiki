@@ -1,6 +1,6 @@
 ### [Documentation](https://github.com/kesh-lang/kesh/wiki/Documentation)
 
-* [Assignment and values](https://github.com/kesh-lang/kesh/wiki/Documentation#assignment-and-values)
+* [Assignment](https://github.com/kesh-lang/kesh/wiki/Documentation#assignment)
 * [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Primitive data types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-data-types)
