@@ -468,7 +468,7 @@ oracle.query('What is the answer to the ultimate question of life, the universe,
 The language core is small by design. Any extra features must be enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any additional language features to be enabled.
 
 ```lua
-#kesh 2021 + foo
+#kesh 2021 std + foo - bar
 ```
 
 Binding the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
