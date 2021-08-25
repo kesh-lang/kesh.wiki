@@ -2,6 +2,7 @@
 
 * [Assignment and values](https://github.com/kesh-lang/kesh/wiki/Documentation#assignment-and-values)
 * [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
+* [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Primitive types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-types)
   + [Strings](https://github.com/kesh-lang/kesh/wiki/Documentation#strings)
   + [Symbols](https://github.com/kesh-lang/kesh/wiki/Documentation#symbols)
@@ -14,7 +15,6 @@
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
-* [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
