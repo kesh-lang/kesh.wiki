@@ -278,7 +278,7 @@ greet human [ name: 'Joe', friend: true ]  -- equivalent to: greet(human([ … ]
 --> 'Hey, Joe!'
 ```
 
-In the example above, `human` is a collection applying itself as the prototype of the collection literal.
+(In the example above, `human` is a collection applying itself as the prototype of the collection literal.)
 
 A `return` keyword is also provided for early termination.
 
