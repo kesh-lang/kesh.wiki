@@ -1,16 +1,22 @@
 Note: Everything is subject to change.
 
-## Assignment and values
+## Assignment
 
-Variables and values are immutable by default (single assignment, value semantics).
+Names (and values) are immutable by default ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
 ```lua
 answer: 42
 ```
 
+Here, the binding of the name `answer` to the value `42` is [constant](https://en.wikipedia.org/wiki/Constant_(computer_programming)) rather than variable.
+
+It is still [possible](#mutation) to mutate a name binding, but it is opt-in and explicit.
+
+Assignment is done within [blocks](#blocks) and [composite data types](#composite-data-types).
+
 ## Equality
 
-Using `:` as the assignment operator means `=` is free to be used as the equality operator, as it should be.
+Using `:` as the assignment operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
 
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
@@ -47,9 +53,9 @@ a       --> 10
 b       --> not defined in this scope
 ```
 
-## Primitive types
+## Primitive data types
 
-There are five primitive types:
+There are five primitive data types:
 
 - Booleans
 - Numbers
@@ -95,9 +101,9 @@ There must be a way to represent the absence of value.
 
 Instead of `null` or `undefined`, an empty tuple `()` represents [`#nothing`](#special-types).
 
-## Composite types
+## Composite data types
 
-There are two composite types:
+There are two composite data types:
 
 - Tuples
 - Collections
