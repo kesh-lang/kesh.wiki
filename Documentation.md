@@ -26,6 +26,27 @@ answer ~= '42'  --> true (loose equality)
 answer ~≠ '42'  --> false (loose inequality)
 ```
 
+## Blocks
+
+Blocks are the fundamental unit of computation.
+
+A block is a sequence of expressions with lexical scope and variable shadowing.
+
+It evaluates to the value of its last evaluated expression.
+
+Blocks are used for [modules](#modules), [functions](#functions), [computed keys](#computed-keys), [field accessor](#field-accessor), [string interpolation](#strings) and wherever compound expressions are needed.
+
+For example, a block can be used to produce a value from within a temporary local scope.
+
+```lua
+a: 10
+answer: { a: 35, b: 7, a + b }
+
+answer  --> 42
+a       --> 10
+b       --> b is not defined
+```
+
 ## Primitive types
 
 There are five primitive types:
@@ -226,27 +247,6 @@ person.{ talent }
 
 people.0
 --> [ name: 'Joe', age: 27 ]
-```
-
-## Blocks
-
-Blocks are the fundamental unit of computation.
-
-A block is a sequence of expressions with lexical scope and variable shadowing.
-
-It evaluates to the value of its last evaluated expression.
-
-Blocks are used for [modules](#modules), [functions](#functions), [computed keys](#computed-keys), [field accessor](#field-accessor), [string interpolation](#strings) and wherever compound expressions are needed.
-
-For example, a block can be used to produce a value from within a temporary local scope.
-
-```lua
-a: 10
-answer: { a: 35, b: 7, a + b }
-
-answer  --> 42
-a       --> 10
-b       --> b is not defined
 ```
 
 ## Functions
