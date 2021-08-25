@@ -264,9 +264,9 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 Function application is right associative.
 
 ```lua
-sum: (a, b) -> a + b
+sum: (a, b) -> a + b  -- one-liner
 
-greet: (person) -> {
+greet: (person) -> {  -- block
     greeting: 'Hey' if person.friend else 'Hello'
     "{ greeting }, { person.name }!"
 }
