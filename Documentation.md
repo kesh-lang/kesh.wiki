@@ -174,7 +174,7 @@ joe: human [
 --> [ name: 'Joe', hairy: false, walks: true, talks: true ]
 ```
 
-Conceptually, a collection is also a function returning a copy of the provided collection with itself applied as the prototype.
+Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
 
 The bottom prototype is the unit type [`#nothing`](#special-types), a collection that only ever returns itself.
 
