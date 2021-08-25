@@ -471,7 +471,7 @@ The language core is small by design. Any extra features must be enabled using a
 #kesh 2021 + foo
 ```
 
-Binding the source code to a specific version enables the language to evolve without fear of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
+Binding the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
 
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable. This serves two purposes, as the file can now be easily made executable on *nix systems.
 
