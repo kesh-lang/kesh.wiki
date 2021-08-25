@@ -42,7 +42,9 @@ Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#pr
 
 Single-quoted strings are literal (raw) strings.
 
-Double-quoted strings support escape sequences and interpolation. Interpolation is simply expressions ([blocks](#blocks)) evaluated within the string.
+Double-quoted strings support escape sequences and interpolation.
+
+Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
 
 ```lua
 answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
@@ -192,7 +194,7 @@ joe: [
 
 #### Computed keys
 
-Collection keys may also be specified using expressions ([blocks](#blocks)).
+Collection keys may also be specified using inline expressions ([blocks](#blocks)).
 
 This allows [secret symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
 
@@ -209,7 +211,7 @@ person: [
 
 The value of a collection's field is accessed using dot notation.
 
-Like computed keys, the key may be specified using an expression ([block](#blocks)).
+Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
 
 ```lua
 person.name
@@ -261,7 +263,7 @@ greet human [ name: 'Joe', friend: true ]  -- equivalent to: greet(human([ … ]
 
 In the example above, `human` is a collection applying itself as the prototype of the collection literal.
 
-Although blocks return the value of the last expression, a `return` keyword is also provided for early termination.
+A `return` keyword is also provided for early termination.
 
 ### Modifiers
 
