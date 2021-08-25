@@ -55,7 +55,11 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable immutable values that are guaranteed to be unique.
 
-Symbols are either global (named) or secret (anonymous). The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers). Secret symbols may be given an optional string description.
+Symbols are either global (named) or secret (anonymous).
+
+The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers).
+
+Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
