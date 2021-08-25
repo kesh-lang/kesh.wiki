@@ -108,7 +108,7 @@ There are two composite data types:
 - Tuples
 - Collections
 
-Due to the underlying ECMAScript runtime, composite types are reference types.
+Due to the underlying ECMAScript runtime, composite data types are reference types.
 
 ### Tuples
 
@@ -336,7 +336,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 
 ### Type conversion
 
-To cast a value to a primitive type, simply apply the type to the value as if it was a function.
+To cast a value to a primitive data type, simply apply the type to the value as if it was a function.
 
 ```lua
 boolean: #boolean 42   --> true
