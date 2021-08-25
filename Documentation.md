@@ -223,6 +223,9 @@ person.name
 
 person.{ talent }
 --> 'I can moonwalk!'
+
+people.0
+--> [ name: 'Joe', age: 27 ]
 ```
 
 ## Blocks
