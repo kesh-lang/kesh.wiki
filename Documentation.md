@@ -476,7 +476,7 @@ Binding the source code to a specific version enables the language to evolve wit
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable. This serves two purposes, as the file can now be easily made executable on *nix systems.
 
 ```lua
-#!/usr/bin/env kesh 2021 + foo
+#!/usr/bin/env kesh 2021 std + foo - bar
 ```
 
 ### Mutation
@@ -486,7 +486,7 @@ The `mutation` directive enables mutatation of variables and fields using the `l
 Collections may be marked as mutable using the `*` unary operator.
 
 ```lua
-#kesh 2021 + mutation
+#kesh 2021 mutation
 
 let mutable  -- mutable variable
 set mutable: true
@@ -502,7 +502,7 @@ The `fp` directive enables operators that facilitate functional programming.
 #### Composition operators
 
 ```lua
-#kesh 2021 + fp
+#kesh 2021 fp
 
 square >> negate >> print  -- forward function composition
 print << negate << square  -- backward function composition
@@ -513,7 +513,7 @@ print << negate << square  -- backward function composition
 The pipe `|>` operator allows values to be piped into expressions using the blank `_` operator.
 
 ```lua
-#kesh 2021 + fp
+#kesh 2021 fp
 
 answer: 20
     |> sum(_, 20)
