@@ -62,7 +62,7 @@ answer: { a: 35, b: 7, a + b }
 
 answer  --> 42
 a       --> 10
-b       --> not defined in this scope
+b       --> b is not defined (in this scope)
 ```
 
 ## Primitive data types
