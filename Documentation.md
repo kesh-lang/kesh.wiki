@@ -71,7 +71,6 @@ There are five primitive data types:
 - Numbers
 - Strings
 - Symbols
-- Nothing
 
 Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
@@ -107,18 +106,13 @@ global = @foo  --> true
 secret: @('unique, non-global symbol')
 ```
 
-### Nothing
-
-There must be a way to represent the absence of value.
-
-Instead of `null` or `undefined`, an empty tuple `()` represents [`#nothing`](#special-types).
-
 ## Composite data types
 
-There are two composite data types:
+There are three composite data types:
 
 - Tuples
 - Collections
+- Nothing
 
 Due to the underlying ECMAScript runtime, composite data types are reference types.
 
@@ -126,9 +120,9 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, module [exports](#exports) and the [unit type](#special-types).
+Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, module [exports](#exports) and the unit type.
 
-A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#special-types).
+A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#nothing).
 
 ```lua
 something: (42)  --> 42
@@ -150,7 +144,7 @@ position.1 = position.lon      --> true
 
 Collection is the fundamental data structure in **kesh**, able to represent both linear and associative values.
 
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#special-types) is a collection.
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#nothing) is a collection.
 
 Unlike Lua's tables, a collection must be _either_ linear (array) or associative (object).
 
@@ -188,7 +182,7 @@ joe: human [
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
 
-The bottom prototype is the unit type [`#nothing`](#special-types), a collection that only ever returns itself.
+The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
 
 Accessing a missing field will therefore not produce an error, but always return `#nothing`.
 
@@ -266,6 +260,12 @@ person.{ talent }
 people.0
 --> [ name: 'Joe', age: 27 ]
 ```
+
+### Nothing
+
+There must be a way to represent the absence of value.
+
+An empty tuple `()` represents `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
 ## Functions
 
@@ -445,7 +445,7 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 ### Special types
 
-The unit type is `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+The unit type is [`#nothing`](#nothing).
 
 The top type is `#unknown` and the bottom type is `#never`.
 
