@@ -27,6 +27,7 @@
   + [Collection types](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-types)
   + [Protocols](https://github.com/kesh-lang/kesh/wiki/Documentation#protocols)
   + [Special types](https://github.com/kesh-lang/kesh/wiki/Documentation#special-types)
+    - [Anything](https://github.com/kesh-lang/kesh/wiki/Documentation#anything)
     - [Nothing](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing)
 * [Modules](https://github.com/kesh-lang/kesh/wiki/Documentation#modules)
   + [Exports](https://github.com/kesh-lang/kesh/wiki/Documentation#exports)
