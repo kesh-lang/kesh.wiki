@@ -33,6 +33,8 @@
   + [Imports](https://github.com/kesh-lang/kesh/wiki/Documentation#imports)
 * [Directives](https://github.com/kesh-lang/kesh/wiki/Documentation#directives)
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Documentation#mutation)
+    - [Block names](https://github.com/kesh-lang/kesh/wiki/Documentation#block-names)
+    - [Collection fields](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-fields)
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Documentation#functional-programming)
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Documentation#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Documentation#pipe-operator)
