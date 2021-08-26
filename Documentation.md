@@ -327,6 +327,44 @@ black-knight.speak()
 --> "I'm invincible!"
 ```
 
+## Conditionals
+
+Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
+
+The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+
+```lua
+traditional: if (age < 13) {
+    'kid'
+}
+else if (age < 20) {
+    'teenager'
+}
+else {
+    'adult'
+}
+
+ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
+```
+
+## Operators
+
+Logical operators use words.
+
+```lua
+not true
+true and false
+true or false
+```
+
+Arithmetic operators coerce their operands to `#number` by default.
+
+```lua
+true + true  --> 2
+4 + '2'      --> 6
+nothing + 1  --> NaN
+```
+
 ## Type system
 
 **kesh** inherits TypeScript's gradual and structural type system, with certain differences.
@@ -414,44 +452,6 @@ The top type is `#unknown` and the bottom type is `#never`.
 - `#never`
 
 `#anything` is equivalent to TypeScript's `any` and should only be used as a last resort.
-
-## Conditionals
-
-Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
-
-The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
-
-```lua
-traditional: if (age < 13) {
-    'kid'
-}
-else if (age < 20) {
-    'teenager'
-}
-else {
-    'adult'
-}
-
-ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
-```
-
-## Operators
-
-Logical operators use words.
-
-```lua
-not true
-true and false
-true or false
-```
-
-Arithmetic operators coerce their operands to `#number` by default.
-
-```lua
-true + true  --> 2
-4 + '2'      --> 6
-nothing + 1  --> NaN
-```
 
 ## Modules
 
