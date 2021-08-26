@@ -108,11 +108,10 @@ secret: @('unique, non-global symbol')
 
 ## Composite data types
 
-There are three composite data types:
+There are two composite data types:
 
 - [Tuples](#tuples)
 - [Collections](#collections)
-- [Nothing](#nothing)
 
 Due to the underlying ECMAScript runtime, composite data types are reference types.
 
@@ -260,12 +259,6 @@ person.{ talent }
 people.0
 --> [ name: 'Joe', age: 27 ]
 ```
-
-### Nothing
-
-There must be a way to represent the absence of value.
-
-An empty tuple `()` represents `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
 ## Functions
 
@@ -445,17 +438,19 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 ### Special types
 
-The unit type is [`#nothing`](#nothing).
-
-The top type is `#unknown` and the bottom type is `#never`.
-
 - `#unknown`
 - `#anything`
 - `(something)`
 - `#nothing`
 - `#never`
 
+The top type is `#unknown` and the bottom type is `#never`.
+
 `#anything` is equivalent to TypeScript's `any` and should only be used as a last resort.
+
+#### Nothing
+
+The unit type is [`#nothing`](#nothing), a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
 ## Modules
 
