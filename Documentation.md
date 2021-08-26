@@ -22,7 +22,7 @@ Here, the name `answer` is bound to the value `42`. This is a [constant](https:/
 
 It is possible to [mutate](#mutation) a name binding, but this is opt-in and explicit.
 
-Name binding is done within [blocks](#blocks) and [composite data types](#composite-data-types).
+Name binding is done within [blocks](#blocks) and [composite data type](#composite-data-types) literals.
 
 ## Equality
 
