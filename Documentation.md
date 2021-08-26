@@ -69,8 +69,8 @@ There are four primitive data types:
 
 - Booleans
 - Numbers
-- Strings
-- Symbols
+- [Strings](#strings)
+- [Symbols](#symbols)
 
 Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
@@ -110,9 +110,9 @@ secret: @('unique, non-global symbol')
 
 There are three composite data types:
 
-- Tuples
-- Collections
-- Nothing
+- [Tuples](#tuples)
+- [Collections](#collections)
+- [Nothing](#nothing)
 
 Due to the underlying ECMAScript runtime, composite data types are reference types.
 
