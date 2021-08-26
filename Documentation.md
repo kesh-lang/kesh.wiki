@@ -446,6 +446,8 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 The top type is `#unknown` and the bottom type is `#never`.
 
+#### Anything
+
 `#anything` is equivalent to TypeScript's `any` and should only be used as a last resort.
 
 #### Nothing
