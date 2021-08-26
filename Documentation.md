@@ -35,7 +35,7 @@ answer = 42    --> true (strict equality)
 answer ≠ '42'  --> true (strict inequality)
 ```
 
-Similarly, `~=` represents loose equality and `~/=` (`~≠`) loose inequality, with type coercion of operands.
+Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with type coercion of operands.
 
 ```lua
 answer ~= '42'  --> true (loose equality)
