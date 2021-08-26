@@ -470,7 +470,7 @@ By convention, the last line is a [tuple](#tuples) of values to export. This can
 answer: 42
 query: () -> answer
 
-(answer, query)
+(answer, query)  -- exported
 ```
 
 ### Imports
