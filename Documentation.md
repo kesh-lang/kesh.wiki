@@ -6,8 +6,6 @@
 
 Everything is an expression. An expression produces a value.
 
-A program is a sequence of expressions.
-
 ## Values
 
 Values are immutable by default.
