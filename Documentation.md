@@ -306,7 +306,7 @@ invincible: (collection) -> [ ...collection, name: 'invincible' ]  -- concatenat
 favorite-color: (color) -> (collection) -> [ ...collection, color: color ]  -- currying
 
 logged: (function) -> (arguments...) -> {  -- variadic parameters with the rest operator
-    print "Logging…"
+    -- logging…
     function.apply(this, ...arguments)
 }
 ```
@@ -322,7 +322,6 @@ black-knight.color
 --> 'blue'
 
 black-knight.speak()
---> "Logging…"
 --> "I'm invincible!"
 ```
 
