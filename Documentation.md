@@ -14,7 +14,7 @@ Values are immutable by default.
 
 ## Naming things
 
-Values can be named using the `:` operator.
+Values may be named using the `:` operator.
 
 ```lua
 answer: 42
