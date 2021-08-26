@@ -416,8 +416,6 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 ## Conditionals
 
-Everything is an expression.
-
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
 
 The condition must evaluate to a `#boolean`, there's no [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) in **kesh**.
