@@ -173,11 +173,11 @@ Delegation is done by applying an existing collection (the prototype) to a colle
 
 ```lua
 primate: [
-    hairy: true
+    tail: true
 ]
 
 human: primate [
-    hairy: false  -- shadowed field
+    tail: false  -- shadowed field
     walks: true
     talks: true
 ]
@@ -185,7 +185,7 @@ human: primate [
 joe: human [
     name: 'Joe'
 ]
---> [ name: 'Joe', hairy: false, walks: true, talks: true ]
+--> [ name: 'Joe', tail: false, walks: true, talks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -372,11 +372,11 @@ A collection type may be used as a prototype, as it is both a type definition an
 
 ```lua
 #primate: [
-    hairy: #boolean
+    tail: #boolean
 ]
 
 #human: #primate [
-    hairy: false  -- literal type
+    tail: false  -- literal type
     name: #string
 ]
 
@@ -535,7 +535,7 @@ Alternatively, the entire collection may be marked as mutable using the `*` unar
 
 joe: *[ name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
-set joe.age: 28
+set joe.nickname: 'Joe'
 ```
 
 ### Functional programming
