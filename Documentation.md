@@ -292,11 +292,9 @@ greet: (person) -> {  -- block
 sum(35, 7)  -- conceptually: sum (35, 7)
 --> 42
 
-greet human [ name: 'Joe', friend: true ]  -- equivalent to: greet(human([ … ]))
+print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]))
 --> 'Hey, Joe!'
 ```
-
-(In the example above, `human` is a collection applying itself as the prototype of the collection literal.)
 
 A `return` keyword is also provided for early termination.
 
