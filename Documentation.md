@@ -1,4 +1,6 @@
-Note: Everything is subject to change.
+**kesh** is what JavaScript might have looked like if it was designed today, with a syntax free of its historical baggage.
+
+<sub>Note: Everything is subject to change.</sub>
 
 ## Assignment
 
