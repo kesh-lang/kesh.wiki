@@ -528,7 +528,7 @@ joe: [ let name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 ```
 
-Alternatively, the entire collections may be marked as mutable using the `*` unary operator.
+Alternatively, the entire collection may be marked as mutable using the `*` unary operator.
 
 ```lua
 #kesh 2021 mutation
