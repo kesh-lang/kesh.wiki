@@ -418,7 +418,7 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
 
-The condition must evaluate to a `#boolean`, there's no [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy) in **kesh**.
+The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 ```lua
 traditional: if (age < 13) {
