@@ -2,7 +2,7 @@
 
 * [Expressions](https://github.com/kesh-lang/kesh/wiki/Documentation#expressions)
 * [Values](https://github.com/kesh-lang/kesh/wiki/Documentation#values)
-* [Naming things](https://github.com/kesh-lang/kesh/wiki/Documentation#naming-things)
+* [Naming](https://github.com/kesh-lang/kesh/wiki/Documentation#naming)
 * [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Primitive data types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-data-types)
