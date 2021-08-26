@@ -104,9 +104,9 @@ Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
-secret: @('unique, non-global symbol')
-
 global = @foo  --> true
+
+secret: @('unique, non-global symbol')
 ```
 
 ### Nothing
