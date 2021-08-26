@@ -2,23 +2,33 @@
 
 <sub>Note: Everything is subject to change.</sub>
 
-## Assignment
+## Expressions
 
-Names (and values) are immutable by default ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
+Everything is an expression. An expression produces a value.
+
+A program is a sequence of expressions.
+
+## Values
+
+Values are immutable by default.
+
+## Naming things
+
+Values can be named using the `:` operator.
 
 ```lua
 answer: 42
 ```
 
-Here, the binding of the name `answer` to the value `42` is [constant](https://en.wikipedia.org/wiki/Constant_(computer_programming)) rather than variable.
+Here, the name `answer` is bound to the value `42`. This is a [constant](https://en.wikipedia.org/wiki/Constant_(computer_programming)) (([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)), not a variable.
 
-It is still [possible](#mutation) to mutate a name binding, but it is opt-in and explicit.
+It is [possible](#mutation) to mutate a name binding, but this is opt-in and explicit.
 
-Assignment is done within [blocks](#blocks) and [composite data types](#composite-data-types).
+Name binding is done within [blocks](#blocks) and [composite data types](#composite-data-types).
 
 ## Equality
 
-Using `:` as the assignment operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
+Using `:` as the naming operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
 
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
@@ -66,6 +76,8 @@ There are five primitive data types:
 - Nothing
 
 Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
+
+Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_semantics).
 
 ### Strings
 
