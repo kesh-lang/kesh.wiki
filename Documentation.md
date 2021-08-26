@@ -365,6 +365,12 @@ true + true  --> 2
 nothing + 1  --> NaN
 ```
 
+`?` is the [nothing coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side expression returns `#nothing`.
+
+```lua
+title: page.title ? 'Default title'
+```
+
 ## Type system
 
 **kesh** inherits TypeScript's gradual and structural type system, with certain differences.
