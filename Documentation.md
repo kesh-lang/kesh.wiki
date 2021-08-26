@@ -446,7 +446,7 @@ A file is a module is a [block](#blocks).
 
 ### Exports
 
-Because it is a block, the last evaluated expression of a file is the module's exported value.
+Because it is a block, the last evaluated expression of a file is the module's exported value. IDEs should highlight this expression.
 
 By convention, the last line is a [tuple](#tuples) of values to export.
 
