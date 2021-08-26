@@ -12,7 +12,7 @@ A program is a sequence of expressions.
 
 Values are immutable by default.
 
-## Naming things
+## Naming
 
 Values may be named using the `:` operator.
 
