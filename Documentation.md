@@ -462,7 +462,7 @@ A file is a module is a [block](#blocks).
 
 Because it is a block, the last evaluated expression of a file is the module's exported value.
 
-To prevent exporting by accident, the IDE should highlight a module's last expression.
+To prevent exporting of values by accident, the IDE should highlight a module's last expression.
 
 By convention, the last line is a [tuple](#tuples) of values to export.
 
