@@ -398,7 +398,7 @@ The top type is `#unknown` and the bottom type is `#never`.
 - `#nothing`
 - `#never`
 
-`#anything` is equivalent to TypeScript's `any`, and should not be used unless absolutely necessary.
+`#anything` is equivalent to TypeScript's `any` and should only be used as a last resort.
 
 ## Conditionals
 
