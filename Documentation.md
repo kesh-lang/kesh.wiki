@@ -506,7 +506,7 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 The `mutation` directive enables mutatation of names, in both blocks and collections.
 
-#### Blocks
+#### Block names
 
 Names in lexical scope may be mutated using the `let` and `set` keywords.
 
@@ -517,15 +517,25 @@ let mutable
 set mutable: true
 ```
 
-#### Collections
+#### Collection fields
 
-Collections may be marked as mutable using the `*` unary operator, and fields mutated using the `set` keyword.
+Individual fields of a collection may be mutated similarly.
 
 ```lua
 #kesh 2021 mutation
 
-joe: *[ name: 'Joe' ]
+joe: [ let name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
+```
+
+Alternatively, the entire collections may be marked as mutable using the `*` unary operator.
+
+```lua
+#kesh 2021 mutation
+
+joe: *[ name: 'Joe', age: 27 ]
+set joe.name: 'Joseph'
+set joe.age: 28
 ```
 
 ### Functional programming
