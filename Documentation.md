@@ -504,17 +504,27 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 ### Mutation
 
-The `mutation` directive enables mutatation of variables and fields using the `let` and `set` keywords.
+The `mutation` directive enables mutatation of names, in both blocks and collections.
 
-Collections may be marked as mutable using the `*` unary operator.
+#### Blocks
+
+Names in lexical scope may be mutated using the `let` and `set` keywords.
 
 ```lua
 #kesh 2021 mutation
 
-let mutable  -- mutable variable
+let mutable
 set mutable: true
+```
 
-joe: *[ name: 'Joe' ]  -- mutable collection
+#### Collections
+
+Collections may be marked as mutable using the `*` unary operator, and fields mutated using the `set` keyword.
+
+```lua
+#kesh 2021 mutation
+
+joe: *[ name: 'Joe' ]
 set joe.name: 'Joseph'
 ```
 
