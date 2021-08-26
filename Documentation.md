@@ -287,11 +287,11 @@ A `return` keyword is also provided for early termination.
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [ ...collection, name: 'invincible' ]
+invincible: (collection) -> [ ...collection, name: 'invincible' ]  -- concatenation with the spread operator
 
 favorite-color: (color) -> (collection) -> [ ...collection, color: color ]  -- currying
 
-logged: (function) -> (arguments...) -> {  -- variadic parameters with the spread/rest operator
+logged: (function) -> (arguments...) -> {  -- variadic parameters with the rest operator
     print "Logging…"
     function.apply(this, ...arguments)
 }
