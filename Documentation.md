@@ -393,9 +393,12 @@ The unit type is `#nothing`, a [special collection](https://gist.github.com/joak
 The top type is `#unknown` and the bottom type is `#never`.
 
 - `#unknown`
+- `#anything`
 - `(something)`
 - `#nothing`
 - `#never`
+
+`#anything` is equivalent to TypeScript's `any`, and should not be used unless absolutely necessary.
 
 ## Conditionals
 
