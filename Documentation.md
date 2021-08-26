@@ -271,11 +271,15 @@ people.0
 
 ## Functions
 
-Functions are first-class citizens with closure. All functions have an arity of 1. The argument can of course be a tuple.
+Functions are first-class citizens with closure.
+
+All functions have an arity of 1. That single argument can of course be a tuple of multiple values.
 
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 Function application is right associative.
+
+The definition of a function's parameter is always a tuple, mapping the argument to name(s).
 
 ```lua
 sum: (a, b) -> a + b  -- one-liner
