@@ -65,7 +65,7 @@ b       --> b is not defined (in this scope)
 
 ## Primitive data types
 
-There are five primitive data types:
+There are four primitive data types:
 
 - Booleans
 - Numbers
