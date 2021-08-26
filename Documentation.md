@@ -20,7 +20,7 @@ answer: 42
 
 Here, the name `answer` is bound to the value `42`. This is a [constant](https://en.wikipedia.org/wiki/Constant_(computer_programming)) rather than a [variable](https://en.wikipedia.org/wiki/Variable_(computer_science)) ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
-It is [possible](#mutation) to mutate a name binding, but this is opt-in and explicit.
+It is possible to [mutate](#mutation) a name binding, but this is opt-in and explicit.
 
 Name binding is done within [blocks](#blocks) and [composite data types](#composite-data-types).
 
