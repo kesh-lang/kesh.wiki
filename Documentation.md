@@ -150,11 +150,11 @@ Delegation is done by applying an existing collection (the prototype) to a colle
 
 ```lua
 primate: [
-    tail: true
+    has-tail: true
 ]
 
 human: primate [
-    tail: false  -- shadowed field
+    has-tail: false  -- shadowed field
     walks: true
     talks: true
 ]
@@ -162,7 +162,7 @@ human: primate [
 joe: human [
     name: 'Joe'
 ]
---> [ name: 'Joe', tail: false, walks: true, talks: true ]
+--> [ name: 'Joe', has-tail: false, walks: true, talks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -410,11 +410,11 @@ A collection type may be used as a prototype, as it is both a type definition an
 
 ```lua
 #primate: [
-    tail: #boolean
+    has-tail: #boolean
 ]
 
 #human: #primate [
-    tail: false  -- literal type
+    has-tail: false  -- literal type
     name: #string
 ]
 
