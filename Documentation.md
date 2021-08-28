@@ -508,11 +508,11 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 ### Mutation
 
-The `mutation` directive enables rebinding of names, in both blocks and collections.
+The `mutation` directive enables rebinding of names.
 
 #### Block names
 
-Names in lexical scope may be bound to a new value using the `let` and `set` keywords.
+Names in lexical scope may be marked as writable with `let` and bound to a new value with `set`.
 
 ```lua
 #kesh 2021 mutation
@@ -523,7 +523,7 @@ set mutable: true
 
 #### Collection fields
 
-Similarly, individual fields of a collection may also be bound to new values.
+Fields of a collection that are marked as writable may be bound to new values using dot notation.
 
 ```lua
 #kesh 2021 mutation
