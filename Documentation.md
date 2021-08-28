@@ -115,10 +115,10 @@ If no name is specified and the value is provided by an identifier, that identif
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)  --> (lat: 51.9972, lon: -0.7419)
-position.0
-position.lat
-position.1
-position.lon
+position.0    --> 51.9972
+position.1    --> -0.7419
+position.lat  --> 51.9972
+position.lon  --> -0.7419
 ```
 
 ### Collections
