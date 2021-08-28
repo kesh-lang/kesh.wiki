@@ -18,11 +18,11 @@ Values may be named using the `:` operator.
 answer: 42
 ```
 
-Here, the name `answer` is bound to the value `42`. The name is a [constant](https://en.wikipedia.org/wiki/Constant_(computer_programming)) rather than a [variable](https://en.wikipedia.org/wiki/Variable_(computer_science)) ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
-
-It is possible to [mutate](#mutation) a name binding, but this is opt-in and explicit.
+Here, the name `answer` is bound to the value `42`. The name is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
 Name binding is done within [blocks](#blocks) and [composite data type](#composite-data-types) literals.
+
+It is possible to [rebind](#mutation) a name, but this is opt-in and explicit.
 
 ## Blocks
 
@@ -508,11 +508,11 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 ### Mutation
 
-The `mutation` directive enables mutatation of names, in both blocks and collections.
+The `mutation` directive enables rebinding of names, in both blocks and collections.
 
 #### Block names
 
-Names in lexical scope may be mutated using the `let` and `set` keywords.
+Names in lexical scope may be bound to a new value using the `let` and `set` keywords.
 
 ```lua
 #kesh 2021 mutation
@@ -523,7 +523,7 @@ set mutable: true
 
 #### Collection fields
 
-Individual fields of a collection may be mutated similarly.
+Similarly, individual fields of a collection may also be bound to new values.
 
 ```lua
 #kesh 2021 mutation
