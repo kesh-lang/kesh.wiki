@@ -132,6 +132,10 @@ Unlike Lua's tables, a collection must be _either_ linear (array) or associative
 Valid keys are identifiers, strings, whole numbers and symbols. Arrays are 0-indexed by default.
 
 ```lua
+array: [1, 2, 3]
+
+object: [ answer: 42, correct: true ]
+
 people: [  -- an array of objects
     [ name: 'Joe', age: 27 ]
     [ name: 'Jane', age: 30 ]
