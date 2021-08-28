@@ -45,6 +45,8 @@ a       --> 10
 b       --> b is not defined (in this scope)
 ```
 
+This example is itself a block.
+
 ## Primitive data types
 
 There are four primitive data types:
