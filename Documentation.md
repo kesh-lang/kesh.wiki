@@ -108,7 +108,7 @@ something: (42)  --> 42
 nothing: ()      --> #nothing
 ```
 
-A tuple 2+ values is the grouping of those values. Its values are accessed using dot notation, either by index or by name.
+A tuple of 2+ values is the grouping of those values. Its values are accessed using dot notation, either by index or by name.
 
 If no name is specified and the value is provided by an identifier, that identifier is used as the value's name.
 
