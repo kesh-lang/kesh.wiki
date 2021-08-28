@@ -24,27 +24,9 @@ It is possible to [mutate](#mutation) a name binding, but this is opt-in and exp
 
 Name binding is done within [blocks](#blocks) and [composite data type](#composite-data-types) literals.
 
-## Equality
-
-Using `:` as the naming operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
-
-`=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
-
-```lua
-answer = 42    --> true (strict equality)
-answer ≠ '42'  --> true (strict inequality)
-```
-
-Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with type coercion of operands.
-
-```lua
-answer ~= '42'  --> true (loose equality)
-answer ~≠ '42'  --> false (loose inequality)
-```
-
 ## Blocks
 
-Blocks are the fundamental unit of computation.
+Block is the fundamental unit of computation.
 
 A block is a sequence of expressions with lexical scope and variable shadowing.
 
@@ -101,8 +83,6 @@ Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
-global = @foo  --> true
-
 secret: @('unique, non-global symbol')
 ```
 
@@ -135,8 +115,10 @@ If no name is specified and the value is provided by an identifier, that identif
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)  --> (lat: 51.9972, lon: -0.7419)
-position.0 = position.lat      --> true
-position.1 = position.lon      --> true
+position.0
+position.lat
+position.1
+position.lon
 ```
 
 ### Collections
@@ -340,12 +322,20 @@ ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 
 ## Operators
 
-Logical operators use words.
+Using `:` as the naming operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
+
+`=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-not true
-true and false
-true or false
+answer = 42    --> true (strict equality)
+answer ≠ '42'  --> true (strict inequality)
+```
+
+Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with type coercion of operands.
+
+```lua
+answer ~= '42'  --> true (loose equality)
+answer ~≠ '42'  --> false (loose inequality)
 ```
 
 Arithmetic operators coerce their operands to `#number` by default.
@@ -356,7 +346,15 @@ true + true  --> 2
 nothing + 1  --> NaN
 ```
 
-`?` is the [nothing coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side expression returns `#nothing`.
+Logical operators use words.
+
+```lua
+not true
+true and false
+true or false
+```
+
+`?` is the [nothing-coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side expression returns `#nothing`.
 
 ```lua
 title: page.title ? 'Default title'
