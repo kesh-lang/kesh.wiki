@@ -123,7 +123,7 @@ position.lon  --> -0.7419
 
 ### Collections
 
-Collection is the fundamental data structure in **kesh**, able to represent both linear and associative values.
+Collection is the fundamental data structure, representing both linear and associative values.
 
 As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#nothing) is a collection.
 
