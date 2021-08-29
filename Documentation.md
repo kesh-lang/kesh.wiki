@@ -442,7 +442,7 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 ### Special types
 
-- `#unknown` (or `#`)
+- `#unknown` (or just `#`)
 - `#anything` (or `#any`)
 - `(something)`
 - `#nothing` (or `#none`)
