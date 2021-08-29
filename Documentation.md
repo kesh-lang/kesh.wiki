@@ -360,6 +360,8 @@ ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 
 ## Operators
 
+### Equality
+
 Using `:` as the naming operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
 
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
@@ -376,6 +378,8 @@ answer ~= '42'  --> true (loose equality)
 answer ~≠ '42'  --> false (loose inequality)
 ```
 
+### Arithmetic
+
 Arithmetic operators coerce their operands to `#number` by default.
 
 ```lua
@@ -383,6 +387,8 @@ true + true  --> 2
 4 + '2'      --> 6
 nothing + 1  --> NaN
 ```
+
+### Logical
 
 Logical operators use words.
 
@@ -392,6 +398,8 @@ true and false
 true or false
 ```
 
+### Spread and Rest
+
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
 
 ```lua
@@ -399,7 +407,9 @@ spread: [ items..., item ]
 rest: (...arguments) -> {}
 ```
 
-`?` is the [nothing-coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side expression returns `#nothing`.
+### Fallback
+
+`?` is the [fallback operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side evaluates to `#nothing`.
 
 ```lua
 title: page.title ? 'Default title'
