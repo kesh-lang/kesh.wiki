@@ -406,7 +406,7 @@ true or false
 title: page.title ? 'Default title'
 ```
 
-### Spread and Rest
+### Spread and rest
 
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
 
