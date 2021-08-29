@@ -388,6 +388,8 @@ true + true  --> 2
 nothing + 1  --> NaN
 ```
 
+(Strings should be concatenated using [interpolation](#strings).)
+
 ### Logical
 
 Logical operators use words.
