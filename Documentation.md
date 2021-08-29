@@ -101,7 +101,7 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, parameter definitions, arguments and multiple return values in [function](#functions), module [exports](#exports) and the unit type.
+Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, parameter definitions, arguments and multiple return values in [functions](#functions), module [exports](#exports) and the unit type.
 
 A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#nothing).
 
