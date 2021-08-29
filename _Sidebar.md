@@ -16,6 +16,7 @@
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
+  + [Variadic](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
 * [Conditionals](https://github.com/kesh-lang/kesh/wiki/Documentation#conditionals)
