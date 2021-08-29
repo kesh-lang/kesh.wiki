@@ -280,7 +280,7 @@ A `return` keyword is also provided for early termination.
 
 ### Multiple return values
 
-A function may return multiple values by using a tuple.
+A function may return multiple values by returning a tuple.
 
 ```lua
 sum-diff: (a, b) -> (a + b, a - b)
