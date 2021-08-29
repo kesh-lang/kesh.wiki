@@ -15,6 +15,7 @@
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
+  + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Variadic](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
