@@ -101,7 +101,7 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, module [exports](#exports) and the unit type.
+Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, parameter definitions, arguments and multiple return values in [function](#functions), module [exports](#exports) and the unit type.
 
 A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#nothing).
 
@@ -117,9 +117,10 @@ If no name is specified and the value is provided by an identifier, that identif
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)  --> (lat: 51.9972, lon: -0.7419)
+
 position.0    --> 51.9972
-position.1    --> -0.7419
 position.lat  --> 51.9972
+position.1    --> -0.7419
 position.lon  --> -0.7419
 ```
 
@@ -210,8 +211,8 @@ This is achieved by using the spread operator `...` to copy all enumerable field
 
 ```lua
 joe: [
-    ...primate
-    ...human
+    primate...
+    human...
     name: 'Joe'
 ]
 ```
@@ -277,18 +278,30 @@ print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]
 
 A `return` keyword is also provided for early termination.
 
+### Multiple return values
+
+A function may return multiple values by using a tuple.
+
+```lua
+sum-diff: (a, b) -> (a + b, a - b)
+
+(sum, diff): sum-diff(42, 100)
+sum   --> 142
+diff  --> 58
+```
+
 ### Modifiers
 
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [ ...collection, name: 'invincible' ]  -- concatenation with the spread operator
+invincible: (collection) -> [ collection..., name: 'invincible' ]  -- concatenation with the spread operator
 
-favorite-color: (color) -> (collection) -> [ ...collection, color: color ]  -- currying
+favorite-color: (color) -> (collection) -> [ collection..., color: color ]  -- currying
 
-logged: (function) -> (arguments...) -> {  -- variadic parameters with the rest operator
-    -- logging…
-    function.apply(this, ...arguments)
+logged: (function) -> (...arguments) -> {  -- variadic parameters with the rest operator
+    -- logging
+    function.apply(this, arguments...)
 }
 ```
 
@@ -358,6 +371,13 @@ Logical operators use words.
 not true
 true and false
 true or false
+```
+
+`...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and rest operators. Unlike ECMAScript, the spread operator must appear after the identifier.
+
+```lua
+spread: [ items..., item ]
+rest: (...arguments) -> {}
 ```
 
 `?` is the [nothing-coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side expression returns `#nothing`.
