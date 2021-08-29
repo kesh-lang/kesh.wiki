@@ -251,7 +251,7 @@ people.0
 
 ### Unpacking
 
-A tuple or a collection may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for rest parameters using the [rest operator](#operators).
+A tuple or a collection may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for rest parameters using the [rest operator](#spread-and-rest).
 
 ```lua
 (lat, lon): position
@@ -289,7 +289,7 @@ A `return` keyword is also provided for early termination.
 
 ### Variadic
 
-[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#operators).
+[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
 
 ```lua
 sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
@@ -411,6 +411,8 @@ title: page.title ? 'Default title'
 ### Spread and rest
 
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
+
+Due to the underlying ECMAScript runtime, a function's rest parameter results in an array collection, not a tuple.
 
 ```lua
 spread: [ items..., item ]
