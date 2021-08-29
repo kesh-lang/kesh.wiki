@@ -258,7 +258,7 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 
 Function application is right associative.
 
-The definition of a function's parameter is always a tuple, mapping the argument to name(s) in the function body's scope.
+The definition of a function's parameters is always a tuple, mapping the argument to name(s).
 
 ```lua
 sum: (a, b) -> a + b  -- one-liner
