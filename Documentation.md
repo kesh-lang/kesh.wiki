@@ -150,9 +150,9 @@ people: [  -- an array of objects
 Collections may be extended or modified using the [spread operator](#spread-and-rest) (copy-on-write).
 
 ```lua
-joe-2: [ joe..., name: 'Joey' ]  -- object
+joe2: [ joe..., name: 'Joey' ]  -- object
 
-people-2: [  -- array
+people2: [  -- array
   people...
   [ name: 'Jimmy', age: 12 ]
 ]
