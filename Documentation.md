@@ -198,7 +198,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the use of the problematic `this`.
+It also avoids the problematic `this`.
 
 ```lua
 person: (definition) -> {
