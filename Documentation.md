@@ -145,6 +145,18 @@ people: [  -- an array of objects
 ]
 ```
 
+#### Copy-on-write
+
+Collections are immutable, but can be modified using the [spread operator](#spread-and-rest) (copy-on-write).
+
+```lua
+array-2: [array..., 4, 5]
+
+more-people: [ people...
+  [ name: 'Jimmy', age: 12 ]
+]
+```
+
 #### Delegation
 
 As a prototype-based language, inheritance is achieved by [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
@@ -185,7 +197,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the use of, and issues associated with, `this`.
+It also avoids the use of the problematic `this`.
 
 ```lua
 person: (definition) -> {
@@ -207,7 +219,7 @@ joe.say 'Hi!'  --> "Joe says: Hi!"
 
 Another alternative is [concatenation](https://en.wikipedia.org/wiki/Prototype-based_programming#Concatenation) of collections.
 
-This is achieved by using the spread operator `...` to copy all enumerable fields from an existing collection.
+This is achieved by using the [spread operator](#spread-and-rest) to copy all enumerable fields from an existing collection.
 
 ```lua
 joe: [
@@ -417,7 +429,7 @@ spread: [ items..., item ]
 rest: (...arguments) -> {}
 ```
 
-Due to the underlying ECMAScript runtime, a function's rest parameter results in an array collection, not a tuple.
+Due to the underlying ECMAScript runtime, a function's rest parameter results in an array collection, not a tuple. The spread operator produces a shallow copy only.
 
 ## Type system
 
