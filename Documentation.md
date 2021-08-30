@@ -200,6 +200,7 @@ person: (definition) -> {
 joe: person [
     name: 'Joe'
 ]
+
 joe.say 'Hi!'  --> "Joe says: Hi!"
 ```
 
