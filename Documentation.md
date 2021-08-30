@@ -145,19 +145,6 @@ people: [  -- an array of objects
 ]
 ```
 
-#### Copy-on-write
-
-Collections may be extended or modified using the [spread operator](#spread-and-rest) (copy-on-write).
-
-```lua
-joe2: [ joe..., name: 'Joey' ]  -- object
-
-people2: [  -- array
-  people...
-  [ name: 'Jimmy', age: 12 ]
-]
-```
-
 #### Delegation
 
 As a prototype-based language, inheritance is achieved by [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
@@ -227,6 +214,19 @@ joe: [
     primate...
     human...
     name: 'Joe'
+]
+```
+
+#### Copy-on-write
+
+Similarly, collections may be extended or modified using the [spread operator](#spread-and-rest).
+
+```lua
+joe-updated: [ joe..., name: 'Joey' ]  -- object
+
+people-updated: [  -- array
+  people...
+  [ name: 'Jimmy', age: 12 ]
 ]
 ```
 
