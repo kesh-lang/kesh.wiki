@@ -147,7 +147,7 @@ people: [  -- an array of objects
 
 #### Copy-on-write
 
-Collections are immutable, but can be modified using the [spread operator](#spread-and-rest) (copy-on-write).
+Collections are immutable and may be modified using the [spread operator](#spread-and-rest) (copy-on-write).
 
 ```lua
 array-2: [array..., 4, 5]
