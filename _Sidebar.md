@@ -10,6 +10,7 @@
 * [Composite data types](https://github.com/kesh-lang/kesh/wiki/Documentation#composite-data-types)
   + [Tuples](https://github.com/kesh-lang/kesh/wiki/Documentation#tuples)
   + [Collections](https://github.com/kesh-lang/kesh/wiki/Documentation#collections)
+    - [Copy-on-write](https://github.com/kesh-lang/kesh/wiki/Documentation#copy-on-write)
     - [Delegation](https://github.com/kesh-lang/kesh/wiki/Documentation#delegation)
     - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
