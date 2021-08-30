@@ -75,7 +75,7 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 ### Symbols
 
-[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable immutable values that are guaranteed to be unique.
+[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique.
 
 Symbols are either global (named) or secret (anonymous).
 
@@ -135,9 +135,9 @@ Unlike Lua's tables, a collection must be _either_ linear (array) or associative
 Valid keys are identifiers, strings, whole numbers and symbols. Arrays are 0-indexed by default.
 
 ```lua
-array: [1, 2, 3]
+numbers: [1, 2, 3]  -- array
 
-object: [ answer: 42, correct: true ]
+joe: [ name: 'Joe', age: 27 ]  -- object
 
 people: [  -- an array of objects
     [ name: 'Joe', age: 27 ]
@@ -147,12 +147,13 @@ people: [  -- an array of objects
 
 #### Copy-on-write
 
-Collections are immutable and may be modified using the [spread operator](#spread-and-rest) (copy-on-write).
+Collections may be extended or modified using the [spread operator](#spread-and-rest) (copy-on-write).
 
 ```lua
-array-2: [array..., 4, 5]
+joe-2: [ joe..., name: 'Joey' ]  -- object
 
-more-people: [ people...
+people-2: [  -- array
+  people...
   [ name: 'Jimmy', age: 12 ]
 ]
 ```
