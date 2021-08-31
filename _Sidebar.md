@@ -16,6 +16,7 @@
     - [Changes](https://github.com/kesh-lang/kesh/wiki/Documentation#changes)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
+    - [Unenumerable fields](https://github.com/kesh-lang/kesh/wiki/Documentation#unenumerable-fields)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Variadic](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic)
