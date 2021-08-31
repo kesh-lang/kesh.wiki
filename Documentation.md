@@ -218,7 +218,7 @@ joe: [
 ]
 ```
 
-#### Copy-on-write
+#### Changes
 
 Similarly, collections may be extended or modified using the [spread operator](#spread-and-rest).
 
