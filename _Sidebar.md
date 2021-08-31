@@ -13,7 +13,7 @@
     - [Delegation](https://github.com/kesh-lang/kesh/wiki/Documentation#delegation)
     - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
-    - [Copy-on-write](https://github.com/kesh-lang/kesh/wiki/Documentation#copy-on-write)
+    - [Changes](https://github.com/kesh-lang/kesh/wiki/Documentation#changes)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
     - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
