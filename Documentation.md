@@ -222,7 +222,7 @@ joe: [
 
 #### Changes
 
-Similarly, collections may be extended or modified using the [spread operator](#spread-and-rest).
+Similarly, collections may be copied and changed using the [spread operator](#spread-and-rest).
 
 ```lua
 joe-updated: [ joe..., name: 'Joey' ]  -- object
@@ -230,7 +230,7 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
-Collections can also be [mutable](#mutation), but this is opt-in and explicit.
+Collections or individual fields may also be made [mutable](#mutation), but this is opt-in and explicit.
 
 #### Non-enumerable fields
 
