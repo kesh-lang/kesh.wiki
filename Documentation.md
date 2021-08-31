@@ -232,7 +232,9 @@ people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 
 Collection keys may be specified using inline expressions ([blocks](#blocks)).
 
-This allows secret [symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
+This allows secret [symbols](#symbols) to be used as keys.
+
+The field will be non-enumerable. To access the field, the identifier holding the symbol must be in scope.
 
 ```lua
 talent: @('hidden talent')  -- secret symbol
@@ -262,7 +264,7 @@ person.{ talent }
 
 #### Unenumerable fields
 
-A global [symbol](#symbols) makes the field unenumerable, but still accessible by dot notation.
+A global [symbol](#symbols) will also make the field unenumerable. It is still accessible by dot notation.
 
 ```lua
 joe: [
