@@ -32,7 +32,7 @@ A block is a sequence of expressions with lexical scope and variable shadowing.
 
 It evaluates to the value of its last evaluated expression.
 
-Blocks are used for [modules](#modules), [functions](#functions), [computed keys](#computed-keys), [field accessor](#field-accessor), [string interpolation](#strings) and wherever compound or inline expressions are needed.
+Blocks are used for [string interpolation](#strings), [computed keys](#computed-keys), [field accessor](#field-accessor), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
 For example, a block can be used to produce a value inside a temporary local scope.
 
@@ -350,7 +350,7 @@ invincible: (collection) -> [ collection..., name: 'invincible' ]  -- concatenat
 favorite-color: (color) -> (collection) -> [ collection..., color: color ]  -- currying
 
 logged: (function) -> (...arguments) -> {  -- variadic parameters with the rest operator
-    -- logging
+    -- perform logging here
     function.apply(this, arguments...)  -- function application with the spread operator
 }
 ```
