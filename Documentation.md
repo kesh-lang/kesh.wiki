@@ -351,7 +351,7 @@ favorite-color: (color) -> (collection) -> [ collection..., color: color ]  -- c
 
 logged: (function) -> (...arguments) -> {  -- variadic parameters with the rest operator
     -- logging
-    function.apply(this, arguments...)
+    function.apply(this, arguments...)  -- function application with the spread operator
 }
 ```
 
