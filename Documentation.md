@@ -128,9 +128,9 @@ position.lon  --> -0.7419
 
 Collection is the fundamental data structure, representing both linear and associative values.
 
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#nothing) is a collection.
-
 Unlike Lua's tables, a collection must be _either_ linear (array) or associative (object).
+
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#nothing) is a collection.
 
 Valid keys are identifiers, strings, whole numbers and symbols. Arrays are 0-indexed by default.
 
