@@ -561,7 +561,7 @@ oracle.query('What is the answer to the ultimate question of life, the universe,
 The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and features to be enabled or disabled.
 
 ```lua
-#kesh 2021 strict + foo
+#kesh 2021 + strict
 ```
 
 Binding the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
@@ -569,7 +569,7 @@ Binding the source code to a specific version enables the language to evolve wit
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable.
 
 ```lua
-#!/usr/bin/env kesh 2021 strict + foo
+#!/usr/bin/env kesh 2021 + strict
 ```
 
 This serves two purposes, as the file can now be easily made executable on *nix systems.
@@ -583,7 +583,7 @@ The `mutation` directive enables rebinding of names.
 Names in lexical scope may be marked as writable with `let` and bound to a new value with `set`.
 
 ```lua
-#kesh 2021 mutation
+#kesh 2021 + mutation
 
 let mutable
 set mutable: true
@@ -594,7 +594,7 @@ set mutable: true
 Fields of a collection that are marked as writable may be bound to new values using dot notation.
 
 ```lua
-#kesh 2021 mutation
+#kesh 2021 + mutation
 
 joe: [ let name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
@@ -603,7 +603,7 @@ set joe.name: 'Joseph'
 Alternatively, the entire collection may be marked as mutable using the `*` unary operator.
 
 ```lua
-#kesh 2021 mutation
+#kesh 2021 + mutation
 
 joe: *[ name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
@@ -617,7 +617,7 @@ The `fp` directive enables operators that facilitate functional programming.
 #### Composition operators
 
 ```lua
-#kesh 2021 fp
+#kesh 2021 + fp
 
 square >> negate >> print  -- forward function composition
 print << negate << square  -- backward function composition
@@ -628,7 +628,7 @@ print << negate << square  -- backward function composition
 The pipe `|>` operator allows values to be piped into expressions using the blank `_` operator.
 
 ```lua
-#kesh 2021 fp
+#kesh 2021 + fp
 
 answer: 20
     |> sum(_, 20)
