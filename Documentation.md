@@ -591,7 +591,7 @@ set mutable: true
 
 #### Collection fields
 
-Fields of a collection that are marked as writable may be bound to new values using dot notation.
+Similarly, fields of a collection that are marked as writable may be bound to new values using dot notation.
 
 ```lua
 #kesh 2021 + mutation
