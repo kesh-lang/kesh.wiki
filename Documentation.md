@@ -230,6 +230,8 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
+Collections can also be [mutable](#mutation), but this is opt-in and explicit.
+
 #### Non-enumerable fields
 
 Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still [accessible](#field-accessor) by dot notation.
