@@ -225,10 +225,7 @@ Similarly, collections may be extended or modified using the [spread operator](#
 ```lua
 joe-updated: [ joe..., name: 'Joey' ]  -- object
 
-people-updated: [  -- array
-    people...
-    [ name: 'Jimmy', age: 12 ]
-]
+people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
 #### Computed keys
