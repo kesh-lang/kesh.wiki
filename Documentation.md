@@ -116,7 +116,8 @@ If no name is specified and the value is provided by an identifier, that identif
 
 ```lua
 lat: 51.9972
-position: (lat, lon: -0.7419)  --> (lat: 51.9972, lon: -0.7419)
+position: (lat, lon: -0.7419)
+--> (lat: 51.9972, lon: -0.7419)
 
 position.0    --> 51.9972
 position.lat  --> 51.9972
@@ -201,7 +202,8 @@ joe: person [
     name: 'Joe'
 ]
 
-joe.say 'Hi!'  --> "Joe says: Hi!"
+joe.say 'Hi!'
+--> "Joe says: Hi!"
 ```
 
 #### Concatenation
@@ -230,16 +232,16 @@ people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 
 #### Non-enumerable fields
 
-Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still accessible by dot notation.
+Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still [accessible](#field-accessor) by dot notation.
 
 ```lua
-joe: [
+person: [
     name: 'Joe'
     @cool: true
 ]
 
-object.keys(joe)  --> ['name']
-joe.@cool  --> true
+object.keys(person)
+--> ['name']
 ```
 
 #### Computed keys
@@ -251,7 +253,7 @@ This allows secret [symbols](#symbols) to be used as keys. To access the field, 
 ```lua
 secret: @('hidden talent')  -- secret symbol
 
-joe: [
+person: [
     name: 'Joe'
     { secret }: 'I can moonwalk!'
 ]
@@ -270,7 +272,10 @@ people.0
 person.name
 --> 'Joe'
 
-person.{ talent }
+person.@cool
+--> true
+
+person.{ secret }
 --> 'I can moonwalk!'
 ```
 
@@ -319,7 +324,8 @@ A `return` keyword is also provided for early termination.
 ```lua
 sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
 
-sum(1, 2, 3)  --> 6
+sum(1, 2, 3)
+--> 6
 ```
 
 ### Multiple return values
@@ -500,11 +506,8 @@ A collection type may be used as a prototype, as it is both a type definition an
 
 joe: #human [ name: 'Joe' ]
 
-joe of #human
---> true
-
-joe of #primate
---> true
+joe of #human    --> true
+joe of #primate  --> true
 ```
 
 ### Protocols
