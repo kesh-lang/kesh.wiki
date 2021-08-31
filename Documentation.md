@@ -294,7 +294,7 @@ A tuple or a collection may be unpacked ([destructured](https://developer.mozill
 
 Functions are first-class citizens with closure.
 
-All functions have an arity of 1. That single argument can of course be a tuple of multiple values.
+All functions have an arity of 1. That single argument can of course be a tuple of zero or multiple values.
 
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
