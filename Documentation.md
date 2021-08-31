@@ -286,8 +286,15 @@ person.{ secret }
 A tuple or a collection may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
 ```lua
-(lat, lon): position
-[first, ...rest]: [1, 2, 3]
+(lat, lon): position  -- tuple
+[first, ...rest]: [1, 2, 3]  -- array
+[name: name, age: age]: person  -- object (needs a shorthand syntax)
+```
+
+Named fields may be renamed.
+
+```lua
+(lat as latitude, lon as longitude): position
 ```
 
 ## Functions
