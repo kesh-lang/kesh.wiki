@@ -228,20 +228,32 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
-#### Computed keys
+#### Non-enumerable fields
 
-Collection keys may be specified using inline expressions ([blocks](#blocks)).
-
-This allows secret [symbols](#symbols) to be used as keys.
-
-The field will be non-enumerable. To access the field, the identifier holding the symbol must be in scope.
+Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still accessible by dot notation.
 
 ```lua
-talent: @('hidden talent')  -- secret symbol
+joe: [
+    name: 'Joe'
+    @cool: true
+]
+
+object.keys(joe)  --> ['name']
+joe.@cool  --> true
+```
+
+#### Computed keys
+
+Collection keys may also be specified using inline expressions ([blocks](#blocks)).
+
+This allows secret [symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
+
+```lua
+secret: @('hidden talent')  -- secret symbol
 
 joe: [
     name: 'Joe'
-    { talent }: 'I can moonwalk!'
+    { secret }: 'I can moonwalk!'
 ]
 ```
 
@@ -260,20 +272,6 @@ person.name
 
 person.{ talent }
 --> 'I can moonwalk!'
-```
-
-#### Unenumerable fields
-
-A global [symbol](#symbols) will also make the field unenumerable. It is still accessible by dot notation.
-
-```lua
-joe: [
-    name: 'Joe'
-    @cool: true
-]
-
-object.keys(joe)  --> ['name']
-joe.@cool  --> true
 ```
 
 ### Unpacking
