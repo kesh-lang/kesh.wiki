@@ -263,7 +263,7 @@ person: [
 
 #### Field accessor
 
-The value of a collection's field is accessed using dot notation.
+Any enumerable field may be accessed using dot notation.
 
 Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
 
