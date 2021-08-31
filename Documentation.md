@@ -250,14 +250,14 @@ The value of a collection's field is accessed using dot notation.
 Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
 
 ```lua
+people.0
+--> [ name: 'Joe', age: 27 ]
+
 person.name
 --> 'Joe'
 
 person.{ talent }
 --> 'I can moonwalk!'
-
-people.0
---> [ name: 'Joe', age: 27 ]
 ```
 
 #### Unenumerable fields
