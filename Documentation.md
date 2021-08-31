@@ -226,8 +226,8 @@ Similarly, collections may be extended or modified using the [spread operator](#
 joe-updated: [ joe..., name: 'Joey' ]  -- object
 
 people-updated: [  -- array
-  people...
-  [ name: 'Jimmy', age: 12 ]
+    people...
+    [ name: 'Jimmy', age: 12 ]
 ]
 ```
 
@@ -240,7 +240,7 @@ This allows [secret symbols](#symbols) to be used as keys. To access the field, 
 ```lua
 talent: @('hidden talent')  -- secret symbol
 
-person: [
+joe: [
     name: 'Joe'
     { talent }: 'I can moonwalk!'
 ]
@@ -261,6 +261,20 @@ person.{ talent }
 
 people.0
 --> [ name: 'Joe', age: 27 ]
+```
+
+#### Unenumerable fields
+
+A global symbol makes the field unenumerable, but still accessible by dot notation.
+
+```lua
+joe: [
+    name: 'Joe'
+    @cool: true
+]
+
+object.keys(joe)  --> ['name']
+joe.@cool  --> true
 ```
 
 ### Unpacking
