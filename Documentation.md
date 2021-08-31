@@ -233,7 +233,7 @@ people-updated: [  -- array
 
 #### Computed keys
 
-Collection keys may also be specified using inline expressions ([blocks](#blocks)).
+Collection keys may be specified using inline expressions ([blocks](#blocks)).
 
 This allows [secret symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
 
