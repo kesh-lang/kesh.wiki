@@ -1,4 +1,4 @@
-**kesh** is what JavaScript might have looked like if it was designed today, with a syntax free of historical baggage.
+**kesh** is what JavaScript might have looked like if it was designed today, with a syntax that is free of historical baggage.
 
 <sub>Note: Everything (except immutable values) is subject to change.</sub>
 
