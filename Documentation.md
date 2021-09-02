@@ -2,7 +2,9 @@
 
 ## Expressions
 
-Everything is an expression. An expression produces a value.
+Everything is an expression.
+
+An expression produces a value.
 
 ## Values
 
