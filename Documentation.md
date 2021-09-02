@@ -250,7 +250,7 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
-Collections or individual fields can be made [mutable](#mutation), but this is opt-in and explicit.
+Collections or individual fields can also be made [mutable](#mutation), but this is opt-in and explicit.
 
 #### Non-enumerable fields
 
