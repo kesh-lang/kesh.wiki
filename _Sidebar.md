@@ -6,6 +6,7 @@
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
 * [Primitive data types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-data-types)
   + [Strings](https://github.com/kesh-lang/kesh/wiki/Documentation#strings)
+    - [Regular expressions](https://github.com/kesh-lang/kesh/wiki/Documentation#regular-expressions)
   + [Symbols](https://github.com/kesh-lang/kesh/wiki/Documentation#symbols)
 * [Composite data types](https://github.com/kesh-lang/kesh/wiki/Documentation#composite-data-types)
   + [Tuples](https://github.com/kesh-lang/kesh/wiki/Documentation#tuples)
