@@ -244,7 +244,7 @@ joe: [
 
 #### Changes
 
-Similarly, collections may be copied and changed using the [spread operator](#spread-and-rest).
+Similarly, collections may be copied and changed with the [spread operator](#spread-and-rest).
 
 ```lua
 joe-updated: [ joe..., name: 'Joey' ]  -- object
@@ -313,7 +313,7 @@ A tuple or a collection may be unpacked ([destructured](https://developer.mozill
 [name: name, age: age]: person  -- object (tbd: a shorthand syntax)
 ```
 
-Named fields may be renamed using the `as` keyword.
+Named fields may be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
@@ -645,7 +645,7 @@ joe: [ let name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 ```
 
-Alternatively, the entire collection may be marked as mutable using the `*` unary operator.
+Alternatively, the entire collection may be marked as mutable with the `*` unary operator.
 
 ```lua
 #kesh 2021 + mutation
@@ -670,7 +670,7 @@ print << negate << square  -- backward function composition
 
 #### Pipe operator
 
-The pipe `|>` operator allows values to be piped into expressions using the blank `_` operator.
+The pipe `|>` and blank `_` operators allow values to be piped into expressions.
 
 ```lua
 #kesh 2021 + fp
