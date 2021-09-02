@@ -51,8 +51,8 @@ This example is itself a block.
 
 There are four primitive data types:
 
-- Booleans
-- Numbers
+- [Booleans](https://github.com/kesh-lang/na#booleans)
+- [Numbers](https://github.com/kesh-lang/na#numbers)
 - [Strings](#strings)
 - [Symbols](#symbols)
 
