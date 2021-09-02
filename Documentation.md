@@ -270,7 +270,7 @@ object.keys(person)
 
 Collection keys can be specified using inline expressions ([blocks](#blocks)).
 
-This allows secret [symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
+This allows secret [symbols](#symbols) to be used as keys. To [access](#field-accessor) the field, the identifier holding the symbol must be in scope.
 
 ```lua
 secret: @('hidden talent')  -- secret symbol
