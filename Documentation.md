@@ -310,10 +310,10 @@ A tuple or a collection may be unpacked ([destructured](https://developer.mozill
 ```lua
 (lat, lon): position  -- tuple
 [first, ...rest]: [1, 2, 3]  -- array
-[name: name, age: age]: person  -- object (needs a shorthand syntax)
+[name: name, age: age]: person  -- object (tbd: a shorthand syntax)
 ```
 
-Named fields may be renamed.
+Named fields may be renamed using the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
