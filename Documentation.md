@@ -66,6 +66,8 @@ Single-quoted strings are literal (raw) strings.
 
 Double-quoted strings support escape sequences and interpolation.
 
+#### Interpolation
+
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
 
 ```lua
@@ -73,11 +75,17 @@ answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
 greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 ```
 
-Double-quoted strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions), enabling [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), among other things.
+#### Tagged
+
+Strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions). For example, `raw` may be used to create a string with interpolation but without escape sequences.
+
+```python
+path: raw"C:\Users\{ username }\Documents"
+```
 
 #### Regular expressions
 
-Regular expressions are [extended regular expressions](https://github.com/slevithan/XRegExp) compiled to native `RegExp` objects.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions that are compiled to native `RegExp` objects.
 
 ```lua
 hours: re'1[0-2]|0?[1-9]'
@@ -97,7 +105,7 @@ Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
-secret: @('unique, non-global symbol')
+secret: @('unique, non-global symbol')  -- can only be referenced by the name it is assigned to
 ```
 
 ## Composite data types
