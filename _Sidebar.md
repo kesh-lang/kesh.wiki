@@ -19,7 +19,7 @@
     - [Changes](https://github.com/kesh-lang/kesh/wiki/Documentation#changes)
     - [Non-enumerable fields](https://github.com/kesh-lang/kesh/wiki/Documentation#non-enumerable-fields)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
-    - [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
+  + [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
