@@ -77,7 +77,7 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 #### Tagged
 
-Strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
+Strings may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
 
 For example, the function `raw` may be used to create a string with interpolation but without escape sequences.
 
@@ -206,7 +206,7 @@ joe.foo.bar.baz
 
 An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
 
-This doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
+This method doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
 It also avoids the problematic `this`.
 
@@ -252,7 +252,7 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
-Collections or individual fields may also be made [mutable](#mutation), but this is opt-in and explicit.
+Collections or individual fields can be made [mutable](#mutation), but this is opt-in and explicit.
 
 #### Non-enumerable fields
 
@@ -270,7 +270,7 @@ object.keys(person)
 
 #### Computed keys
 
-Collection keys may also be specified using inline expressions ([blocks](#blocks)).
+Collection keys can be specified using inline expressions ([blocks](#blocks)).
 
 This allows secret [symbols](#symbols) to be used as keys. To access the field, the identifier holding the symbol must be in scope.
 
