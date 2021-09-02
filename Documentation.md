@@ -348,17 +348,6 @@ print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]
 
 A `return` keyword is also provided for early termination.
 
-### Variadic
-
-[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
-
-```lua
-sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
-
-sum(1, 2, 3)
---> 6
-```
-
 ### Multiple return values
 
 A function may return multiple values by simply returning a tuple.
@@ -369,6 +358,17 @@ sum-diff: (a, b) -> (a + b, a - b)
 (sum, diff): sum-diff(42, 100)
 sum   --> 142
 diff  --> 58
+```
+
+### Variadic
+
+[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
+
+```lua
+sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
+
+sum(1, 2, 3)
+--> 6
 ```
 
 ### Modifiers
