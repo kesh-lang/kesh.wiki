@@ -77,7 +77,9 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 #### Tagged
 
-Strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions). For example, `raw` may be used to create a string with interpolation but without escape sequences.
+Strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
+
+For example, the function `raw` may be used to create a string with interpolation but without escape sequences.
 
 ```python
 path: raw"C:\Users\{ username }\Documents"
