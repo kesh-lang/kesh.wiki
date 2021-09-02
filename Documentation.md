@@ -90,9 +90,9 @@ path: raw"C:\Users\{ username }\Documents"
 [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions that are compiled to native `RegExp` objects.
 
 ```lua
-hours: re'1[0-2]|0?[1-9]'
-minutes: re'(?<minutes>[0-5][0-9])'
-time: re"\b { hours } : { minutes } \b"
+hours: rx'1[0-2]|0?[1-9]'
+minutes: rx'(?<minutes>[0-5][0-9])'
+time: rx"\b { hours } : { minutes } \b"
 ```
 
 ### Symbols
