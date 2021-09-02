@@ -601,7 +601,7 @@ query('What is the answer to the ultimate question of life, the universe, and ev
 
 ## Directives
 
-The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and features to be enabled or disabled.
+The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any features to be enabled or disabled.
 
 ```lua
 #kesh 2021 + strict
