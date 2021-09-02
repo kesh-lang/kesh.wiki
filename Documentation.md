@@ -73,6 +73,16 @@ answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
 greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 ```
 
+Double-quoted strings may also be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions), enabling [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp), among other things.
+
+```lua
+hours: re'1[0-2]|0?[1-9]'
+minutes: re'(?<minutes>[0-5][0-9])'
+time: re"\b { hours } : { minutes } \b"
+```
+
+Regular expressions are [extended regular expressions](https://github.com/slevithan/XRegExp) compiled to native `RegExp` objects.
+
 ### Symbols
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique.
