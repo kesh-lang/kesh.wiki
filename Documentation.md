@@ -593,9 +593,9 @@ The built-in `import` function imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
-oracle: import 'oracle.kesh'
+(query): import 'oracle.kesh'
 
-oracle.query('What is the answer to the ultimate question of life, the universe, and everything?')
+query('What is the answer to the ultimate question of life, the universe, and everything?')
 --> 42
 ```
 
