@@ -1,7 +1,5 @@
 **kesh** is what JavaScript might have looked like if it was designed today, with a syntax that is free of historical baggage.
 
-<sub>Note: Everything (except immutable values) is subject to change.</sub>
-
 ## Expressions
 
 Everything is an expression. An expression produces a value.
@@ -678,3 +676,5 @@ answer: 20
     |> _ + 2
 --> 42
 ```
+
+<sub>Note: Everything (except immutable values) is subject to change.</sub>
