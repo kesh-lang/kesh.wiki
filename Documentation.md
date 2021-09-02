@@ -256,7 +256,7 @@ Collections or individual fields may also be made [mutable](#mutation), but this
 
 #### Non-enumerable fields
 
-Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still [accessible](#field-accessor) by dot notation.
+Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still accessible by [dot notation](#field-accessor).
 
 ```lua
 person: [
