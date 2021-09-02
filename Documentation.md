@@ -132,7 +132,7 @@ something: (42)  --> 42
 nothing: ()      --> #nothing
 ```
 
-A tuple of 2+ values is the grouping of those values. Its values are accessed using dot notation, either by index or by name.
+A tuple of 2+ values is the grouping of those values. Its values are accessed using [dot notation](#field-accessor), either by index or by name.
 
 If no name is specified and the value is provided by an identifier, that identifier is used as the value's name.
 
@@ -283,9 +283,9 @@ person: [
 ]
 ```
 
-#### Field accessor
+### Field accessor
 
-A collection's field may be accessed using dot notation.
+A tuple or collection's field may be accessed using dot notation.
 
 Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
 
