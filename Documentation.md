@@ -628,7 +628,7 @@ Names in lexical scope may be marked as writable with `let` and bound to a new v
 ```lua
 #kesh 2021 + mutation
 
-let mutable
+let mutable  --> #nothing
 set mutable: true
 ```
 
