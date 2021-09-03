@@ -254,7 +254,7 @@ Collections or individual fields can also be made [mutable](#mutation), but this
 
 #### Non-enumerable fields
 
-Using a [symbol](#symbols) as a field's key will make the field non-enumerable. It is still accessible by [dot notation](#field-accessor).
+Using a [symbol](#symbols) as a field's key will make the field non-enumerable.
 
 ```lua
 person: [
@@ -264,6 +264,13 @@ person: [
 
 object.keys(person)
 --> ['name']
+```
+
+It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuple) have a `@length` key returning its number of values.
+
+```lua
+position.@length
+--> 2
 ```
 
 #### Computed keys
