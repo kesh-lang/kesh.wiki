@@ -17,7 +17,7 @@
     - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
     - [Changes](https://github.com/kesh-lang/kesh/wiki/Documentation#changes)
-    - [Non-enumerable fields](https://github.com/kesh-lang/kesh/wiki/Documentation#non-enumerable-fields)
+    - [Hidden fields](https://github.com/kesh-lang/kesh/wiki/Documentation#hidden-fields)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
   + [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
