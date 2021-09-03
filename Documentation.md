@@ -254,7 +254,7 @@ Collections or individual fields can also be made [mutable](#mutation), but this
 
 #### Hidden fields
 
-Using a [symbol](#symbols) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/propertyIsEnumerable).
+Using a [symbol](#symbols) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties).
 
 ```lua
 person: [
