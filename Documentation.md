@@ -252,7 +252,7 @@ people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 
 Collections or individual fields can also be made [mutable](#mutation), but this is opt-in and explicit.
 
-#### Non-enumerable fields
+#### Hidden fields
 
 Using a [symbol](#symbols) as a field's key will make the field non-enumerable.
 
