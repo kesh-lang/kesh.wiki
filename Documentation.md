@@ -266,7 +266,7 @@ object.keys(person)
 --> ['name']
 ```
 
-It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuple) have a `@length` key returning the number of values in the tuple.
+It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuples) have a `@length` key returning the number of values in the tuple.
 
 ```lua
 person.@cool      --> true
