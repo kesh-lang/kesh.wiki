@@ -488,7 +488,7 @@ Due to the underlying ECMAScript runtime, a function's rest parameter results in
 
 ## Type system
 
-**kesh** inherits TypeScript's gradual and structural type system, with certain differences.
+**kesh** builds on TypeScript's gradual and structural type system, with certain differences.
 
 ### Type definition
 
