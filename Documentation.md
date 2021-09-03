@@ -269,8 +269,8 @@ object.keys(person)
 It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuple) have a `@length` key returning the number of values in the tuple.
 
 ```lua
-position.@length
---> 2
+person.@cool      --> true
+position.@length  --> 2
 ```
 
 #### Computed keys
