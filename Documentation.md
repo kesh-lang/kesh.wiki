@@ -421,7 +421,7 @@ To prevent this (no pun intended), only functions defined directly on a collecti
 
 In all other functions, `this` refers to the enclosing scope's `this` (like [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)).
 
-A warning should be raised when using a method containing `this` in a way that may cause problems.
+A warning should be raised when using a method referencing `this` in a way that may cause problems.
 
 ## Conditionals
 
