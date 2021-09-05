@@ -314,14 +314,19 @@ A tuple or a collection may be unpacked ([destructured](https://developer.mozill
 
 ```lua
 (lat, lon): position  -- tuple
-[first, ...rest]: [1, 2, 3]  -- array
-[name: name, age: age]: person  -- object (tbd: a shorthand syntax)
 ```
 
 Named fields may be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
+```
+
+A syntax for unpacking of collection values has not been decided.
+
+```lua
+[first, ...rest]: [1, 2, 3]  -- array (implicit array indexes, explicit object keys?)
+[name, age]: person          -- object (implicit object keys, explicit array indexes?)
 ```
 
 ## Functions
