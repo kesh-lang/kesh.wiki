@@ -382,7 +382,7 @@ Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en
 ```lua
 person: [
     name: 'Joe'
-    speak(): () => "Hi, I'm { this.name }."
+    speak: () => "Hi, I'm { this.name }."
 ]
 ```
 
