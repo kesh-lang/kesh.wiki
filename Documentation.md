@@ -318,7 +318,7 @@ Tuple values are unpacked by name (`lat` and `lon` reference named values of `po
 (lat, lon): position  -- tuple
 ```
 
-Fields may be renamed with the `as` keyword, allowing also unnamed values to be unpacked.
+Fields may be renamed with the `as` keyword, allowing also values to be unpacked by index.
 
 ```lua
 (lat as latitude, lon as longitude): position
