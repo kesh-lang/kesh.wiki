@@ -630,7 +630,7 @@ query('What is the answer to the ultimate question of life, the universe, and ev
 -- this is a line comment
 ```
 
-Compiler warnings may be silenced using a `#hush` comment.
+Compiler warnings may be silenced using a comment containing `#hush`.
 
 ```lua
 noisy code  -- #hush
