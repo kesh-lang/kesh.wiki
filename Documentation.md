@@ -206,7 +206,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This method doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the problematic `this`.
+It also avoids the problematic [`this`](#this).
 
 ```lua
 person: (definition) -> {
@@ -413,6 +413,14 @@ black-knight.speak()
 --> "I'm invincible!"
 ```
 
+### This
+
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an interesting feature of ECMAScript's prototypal inheritance that can often lead to problems.
+
+To prevent this (no pun intended), only functions defined directly on a collection ([methods](https://en.wikipedia.org/wiki/Method_(computer_programming))) receive a `this`. In all other functions, `this` refers to the enclosing scope's `this` (like [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this#arrow_functions)), which may be the global scope.
+
+A warning should be raised whenever `this` is used within a function that's not a method.
+
 ## Conditionals
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
@@ -612,6 +620,18 @@ The built-in `import` function imports another module's exported values.
 
 query('What is the answer to the ultimate question of life, the universe, and everything?')
 --> 42
+```
+
+## Comments
+
+```lua
+-- this is a line comment
+```
+
+Compiler warnings may be silenced using a `#hush` comment.
+
+```lua
+() -> { this }  -- #hush
 ```
 
 ## Directives
