@@ -312,17 +312,20 @@ person.{ secret }
 
 A tuple or a collection may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
+Fields are unpacked by name (`lat` and `lon` are named values of `position`).
+
 ```lua
 (lat, lon): position  -- tuple
 ```
 
-Named fields may be renamed with the `as` keyword.
+Fields may be renamed with the `as` keyword, allowing also unnamed values to be unpacked.
 
 ```lua
 (lat as latitude, lon as longitude): position
+(0 as latitude, 1 as longitude): position
 ```
 
-A syntax for unpacking of collection values has not been decided.
+A syntax for unpacking of collection values has not been decided yet.
 
 ```lua
 [first, ...rest]: [1, 2, 3]  -- array (implicit array indexes, explicit object keys?)
