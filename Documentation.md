@@ -310,7 +310,7 @@ person.{ secret }
 
 ### Unpacking
 
-A tuple or a collection may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
+A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
 Fields are unpacked by name (`lat` and `lon` are named values of `position`).
 
