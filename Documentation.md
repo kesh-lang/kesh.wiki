@@ -633,7 +633,7 @@ query('What is the answer to the ultimate question of life, the universe, and ev
 Compiler warnings may be silenced using a `#hush` comment.
 
 ```lua
-naughty code here  -- #hush
+naughty code  -- #hush
 ```
 
 ## Directives
