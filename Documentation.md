@@ -421,8 +421,6 @@ To prevent this (no pun intended), only functions defined directly on a collecti
 
 In all other functions, `this` refers to the enclosing scope's `this` (like [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)), which may be the global scope.
 
-A warning should be raised whenever `this` is used within a function that's not a method.
-
 ## Conditionals
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
@@ -633,7 +631,7 @@ query('What is the answer to the ultimate question of life, the universe, and ev
 Compiler warnings may be silenced using a `#hush` comment.
 
 ```lua
-() -> { this }  -- #hush
+naughty code here  -- #hush
 ```
 
 ## Directives
