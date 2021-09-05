@@ -419,7 +419,7 @@ black-knight.speak()
 
 To prevent this (no pun intended), `this` is only allowed within functions defined directly on a collection ([methods](https://en.wikipedia.org/wiki/Method_(computer_programming))).
 
-Further, code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global`.
+Further, code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
 
 A warning should be raised when using a method referencing `this` in a way that may cause problems.
 
