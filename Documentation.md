@@ -392,7 +392,7 @@ Fat arrow functions (`=>`) are [function expressions](https://developer.mozilla.
 
 Code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
 
-A warning should be raised when using a method referencing `this` in a way that may cause problems.
+The compiler should warn when using a method referencing `this` in a way that may cause problems.
 
 ### Modifiers
 
