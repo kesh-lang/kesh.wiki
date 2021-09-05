@@ -429,7 +429,7 @@ ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 
 ### Equality
 
-Using `:` as the naming operator means `=` is free to be used as the equality operator, [as it should be](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
+Using `:` as the naming operator means `=` is free to be used as the equality operator, which [makes more sense](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Assignment_versus_equality).
 
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
