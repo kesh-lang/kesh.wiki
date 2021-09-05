@@ -204,7 +204,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This method doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the problematic [`this`](#fat-arrow-functions).
+It also avoids the problematic [`this`](#fat-functions).
 
 ```lua
 person: (definition) -> {
@@ -382,13 +382,13 @@ sum(1, 2, 3)
 --> 6
 ```
 
-### Fat arrow functions
+### Fat functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
 To prevent this (no pun intended), regular functions (`->`) do not have a binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
 
-Fat arrow functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
 
 Code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
 
