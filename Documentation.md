@@ -315,7 +315,7 @@ A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructure
 Tuple values are unpacked by name (`lat` and `lon` reference named values of `position`).
 
 ```lua
-(lat, lon): position  -- tuple
+(lat, lon): position
 ```
 
 Fields may be renamed with the `as` keyword, also allowing values to be unpacked by index.
