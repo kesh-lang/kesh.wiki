@@ -24,7 +24,7 @@
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
   + [Variadic functions](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic-functions)
-  + [Fat arrow functions](https://github.com/kesh-lang/kesh/wiki/Documentation#fat-arrow-functions)
+  + [Fat functions](https://github.com/kesh-lang/kesh/wiki/Documentation#fat-functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
 * [Conditionals](https://github.com/kesh-lang/kesh/wiki/Documentation#conditionals)
 * [Operators](https://github.com/kesh-lang/kesh/wiki/Documentation#operators)
