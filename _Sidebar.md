@@ -44,6 +44,7 @@
 * [Modules](https://github.com/kesh-lang/kesh/wiki/Documentation#modules)
   + [Exports](https://github.com/kesh-lang/kesh/wiki/Documentation#exports)
   + [Imports](https://github.com/kesh-lang/kesh/wiki/Documentation#imports)
+* [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
 * [Directives](https://github.com/kesh-lang/kesh/wiki/Documentation#directives)
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Documentation#mutation)
     - [Block names](https://github.com/kesh-lang/kesh/wiki/Documentation#block-names)
