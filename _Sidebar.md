@@ -25,6 +25,7 @@
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
   + [Variadic](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
+  + [This](https://github.com/kesh-lang/kesh/wiki/Documentation#this)
 * [Conditionals](https://github.com/kesh-lang/kesh/wiki/Documentation#conditionals)
 * [Operators](https://github.com/kesh-lang/kesh/wiki/Documentation#operators)
   + [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
