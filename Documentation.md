@@ -371,17 +371,6 @@ sum   --> 142
 diff  --> 58
 ```
 
-### Variadic functions
-
-[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
-
-```lua
-sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
-
-sum(1, 2, 3)
---> 6
-```
-
 ### Fat functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
@@ -393,6 +382,17 @@ Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en
 Code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
 
 The compiler should warn when using a method referencing `this` in a way that may cause problems.
+
+### Variadic functions
+
+[Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
+
+```lua
+sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
+
+sum(1, 2, 3)
+--> 6
+```
 
 ### Modifiers
 
