@@ -377,7 +377,7 @@ diff  --> 58
 
 To prevent this (no pun intended), regular functions (`->`) do not have a binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
 
-Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note that the semantic meaning differs from ECMAScript.
 
 ```lua
 person: [
