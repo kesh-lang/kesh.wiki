@@ -4,8 +4,6 @@
 
 Everything is an expression.
 
-An expression produces a value.
-
 ## Values
 
 Values are immutable by default.
@@ -373,7 +371,7 @@ sum   --> 142
 diff  --> 58
 ```
 
-### Variadic
+### Variadic functions
 
 [Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
 
@@ -384,6 +382,18 @@ sum(1, 2, 3)
 --> 6
 ```
 
+### Fat arrow functions
+
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
+
+To prevent this (no pun intended), regular functions (`->`) do not have a binding to `this` (that is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)).
+
+When `this` is required, for example in collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), fat arrow functions (`=>`) can be used. They are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`.
+
+Further, code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
+
+A warning should be raised when using a method referencing `this` in a way that may cause problems.
+
 ### Modifiers
 
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
@@ -393,7 +403,7 @@ invincible: (collection) -> [ collection..., name: 'invincible' ]  -- concatenat
 
 favorite-color: (color) -> (collection) -> [ collection..., color: color ]  -- currying
 
-logged: (function) -> (...arguments) -> {  -- variadic parameters with the rest operator
+logged: (function) => (...arguments) -> {  -- variadic parameters with the rest operator
     -- perform logging here
     function.apply(this, arguments...)  -- function application with the spread operator
 }
@@ -403,7 +413,7 @@ logged: (function) -> (...arguments) -> {  -- variadic parameters with the rest 
 black-knight: invincible favorite-color('blue') [
     name: 'The Black Knight'
     color: 'black'
-    speak: logged () -> "I'm { this.name }!"
+    speak: logged () => "I'm { this.name }!"
 ]
 
 black-knight.color
@@ -412,16 +422,6 @@ black-knight.color
 black-knight.speak()
 --> "I'm invincible!"
 ```
-
-### This
-
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
-
-To prevent this (no pun intended), `this` is only allowed within functions defined directly on a collection ([methods](https://en.wikipedia.org/wiki/Method_(computer_programming))).
-
-Further, code is always evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
-
-A warning should be raised when using a method referencing `this` in a way that may cause problems.
 
 ## Conditionals
 
