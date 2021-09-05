@@ -658,13 +658,15 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 The `mutation` directive enables rebinding of names.
 
+```lua
+#kesh 2021 + mutation
+```
+
 #### Block names
 
 Names in lexical scope may be marked as writable with `let` and bound to a new value with `set`.
 
 ```lua
-#kesh 2021 + mutation
-
 let mutable  --> #nothing
 set mutable: true
 ```
@@ -674,8 +676,6 @@ set mutable: true
 Similarly, writable collection fields may be bound to new values using dot notation.
 
 ```lua
-#kesh 2021 + mutation
-
 joe: [ let name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 ```
@@ -683,8 +683,6 @@ set joe.name: 'Joseph'
 Alternatively, the entire collection may be marked as mutable with the `*` unary operator.
 
 ```lua
-#kesh 2021 + mutation
-
 joe: *[ name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 set joe.nickname: 'Joe'
@@ -694,11 +692,13 @@ set joe.nickname: 'Joe'
 
 The `fp` directive enables operators that facilitate functional programming.
 
+```lua
+#kesh 2021 + fp
+```
+
 #### Composition operators
 
 ```lua
-#kesh 2021 + fp
-
 square >> negate >> print  -- forward function composition
 print << negate << square  -- backward function composition
 ```
@@ -708,8 +708,6 @@ print << negate << square  -- backward function composition
 The pipe `|>` and blank `_` operators allow values to be piped into expressions.
 
 ```lua
-#kesh 2021 + fp
-
 answer: 20
     |> sum(_, 20)
     |> _ + 2
