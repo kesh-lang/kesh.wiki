@@ -417,7 +417,7 @@ black-knight.speak()
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an interesting feature of ECMAScript that can often lead to problems.
 
-To prevent this (no pun intended), only functions defined directly on a collection ([methods](https://en.wikipedia.org/wiki/Method_(computer_programming))) are provided with a `this`. In all other functions, `this` refers to the enclosing scope's `this` (like [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this#arrow_functions)), which may be the global scope.
+To prevent this (no pun intended), only functions defined directly on a collection (as [methods](https://en.wikipedia.org/wiki/Method_(computer_programming))) are provided with a `this`. In all other functions, `this` refers to the enclosing scope's `this` (like [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)), which may be the global scope.
 
 A warning should be raised whenever `this` is used within a function that's not a method.
 
