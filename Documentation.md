@@ -415,7 +415,7 @@ black-knight.speak()
 
 ### This
 
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [interesting](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
 To prevent this (no pun intended), `this` is only allowed within functions defined directly on a collection ([methods](https://en.wikipedia.org/wiki/Method_(computer_programming))).
 
