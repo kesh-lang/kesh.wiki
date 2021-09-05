@@ -620,7 +620,7 @@ The built-in `import` function imports another module's exported values.
 -- file: seeker.kesh
 (query): import 'oracle.kesh'
 
-query('What is the answer to the ultimate question of life, the universe, and everything?')
+query 'What is the answer to the ultimate question of life, the universe, and everything?'
 --> 42
 ```
 
