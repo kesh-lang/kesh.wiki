@@ -320,7 +320,7 @@ person.{ secret }
 
 ### Unpacking
 
-<sup>Note: This section is up for debate.</sup>
+<sup>Note: This section is up for debate. Unpacking is hard.</sup>
 
 A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
