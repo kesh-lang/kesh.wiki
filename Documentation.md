@@ -320,7 +320,6 @@ Fields may be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
-(0 as latitude, 1 as longitude): position
 ```
 
 A syntax for unpacking of collection values has not been decided yet.
