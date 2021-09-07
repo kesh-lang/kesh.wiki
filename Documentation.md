@@ -319,7 +319,7 @@ A tuple is unpacked by name if its values are named, and by index if its values 
 (name, age): ('Joe', 27)
 ```
 
-Fields may be renamed with the `as` keyword.
+Named values may be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
