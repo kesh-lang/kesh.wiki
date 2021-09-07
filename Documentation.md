@@ -288,7 +288,7 @@ person: [
 ]
 ```
 
-#### Shorthand name
+#### Shorthand names
 
 Shorthand names allow the creation of fields from existing named values without having to repeat the name.
 
