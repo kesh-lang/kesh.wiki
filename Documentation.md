@@ -215,7 +215,7 @@ person: (definition) -> {
     
     say: (words) -> man.talk "{ name } says: { words }"
     
-    [ name: name, say: say ]  -- public fields
+    [ :name, :say ]  -- public fields
 }
 
 joe: person [
@@ -422,7 +422,7 @@ Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_sy
 ```lua
 invincible: (collection) -> [ collection..., name: 'invincible' ]  -- concatenation with the spread operator
 
-favorite-color: (color) -> (collection) -> [ collection..., color: color ]  -- currying
+favorite-color: (color) -> (collection) -> [ collection..., :color ]  -- currying
 
 logged: (function) => (...arguments) -> {  -- variadic parameters with the rest operator
     -- perform logging here
