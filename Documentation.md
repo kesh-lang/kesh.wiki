@@ -316,7 +316,7 @@ Tuple values are unpacked by name if named, otherwise by index.
 (lat, lon): position
 ```
 
-Fields may be renamed with the `as` keyword, also allowing values to be unpacked by index.
+Fields may be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
