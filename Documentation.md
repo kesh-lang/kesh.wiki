@@ -310,7 +310,7 @@ person.{ secret }
 
 A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
-Tuple values are unpacked by name (`lat` and `lon` reference named values of `position`).
+Tuple values are unpacked by name if named, otherwise by index.
 
 ```lua
 (lat, lon): position
@@ -336,22 +336,24 @@ Functions are first-class citizens with closure.
 
 All functions have an arity of 1. That single argument can of course be a tuple of zero or multiple values.
 
+The definition of a function's parameters is always a tuple, [unpacking](#unpacking) the argument (by name if named, otherwise by index).
+
+```lua
+sum: (a, b) -> a + b
+
+sum(35, 7)  -- conceptually: sum (35, 7)
+--> 42
+```
+
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 Function application is right associative.
 
-The definition of a function's parameters is always a tuple, [unpacking](#unpacking) the argument.
-
 ```lua
-sum: (a, b) -> a + b  -- one-liner
-
-greet: (person) -> {  -- block
+greet: (person) -> {
     greeting: 'Hey' if person.friend else 'Hello'
     "{ greeting }, { person.name }!"
 }
-
-sum(35, 7)  -- conceptually: sum (35, 7)
---> 42
 
 print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]))
 --> 'Hey, Joe!'
