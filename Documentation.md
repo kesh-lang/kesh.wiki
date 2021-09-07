@@ -269,7 +269,7 @@ object.keys(person)
 It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
 
 ```lua
-person.@cool      --> true
+person.@cool    --> true
 position.@size  --> 2
 ```
 
