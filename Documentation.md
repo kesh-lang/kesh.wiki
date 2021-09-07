@@ -204,7 +204,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This method doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the problematic [`this`](#fat-functions).
+It also avoids the problematic [`this`](#heavy-functions).
 
 ```lua
 person: (definition) -> {
@@ -372,13 +372,13 @@ sum   --> 142
 diff  --> 58
 ```
 
-### Fat functions
+### Heavy functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
 To prevent this (no pun intended), regular functions (`->`) do not have a binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
 
-Fat functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
+Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
 
 ```lua
 person: [
