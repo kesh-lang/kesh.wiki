@@ -329,7 +329,7 @@ A tuple is unpacked by name if its values are named, and by index if its values 
 (name, age): ('Joe', 27)
 ```
 
-A collection is unpacked by index by default (as an array). Named values (of an object) may be unpacked using [shorthand names](#shorthand-name).
+A collection is unpacked by index by default (as an array). Named values may be unpacked using [shorthand names](#shorthand-name).
 
 ```lua
 [one, two, ...rest]: [1, 2, 3, 4]
