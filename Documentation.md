@@ -404,7 +404,7 @@ person: [
 
 All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
 
-The compiler should warn when using a heavy method in a way that may cause problems.
+The compiler should warn when using a heavy function in a way that may cause problems.
 
 ### Variadic functions
 
