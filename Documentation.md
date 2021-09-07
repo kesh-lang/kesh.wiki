@@ -327,8 +327,13 @@ Fields may be renamed with the `as` keyword.
 A syntax for unpacking of collection values has not been decided yet.
 
 ```lua
-[first, ...rest]: [1, 2, 3]  -- array  (implicit array indexes, explicit object keys?)
-[name, age]: person          -- object (implicit object keys, explicit array indexes?)
+-- implicit array indexes, explicit object keys?
+[one, two, ...rest]: [1, 2, 3]
+[ :name, :age, ...rest ]: person  -- shorthand syntax?
+
+-- explicit array indexes (pattern matching), implicit object keys?
+[0: one, two, ...rest]: [1, 2, 3]  -- only the first index required?
+[ name, age, ...rest ]: person
 ```
 
 ## Functions
