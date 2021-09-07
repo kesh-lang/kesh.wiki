@@ -288,6 +288,16 @@ person: [
 ]
 ```
 
+### Shorthand name
+
+Shorthand names allow the creation of fields from existing named values without having to repeat the name.
+
+```lua
+name: 'Joe'
+age: 27
+person: [ :name, :age ]  -- equivalent to [ name: name, age: age ]
+```
+
 ### Field accessor
 
 A tuple or collection's field may be accessed using dot notation.
@@ -319,22 +329,17 @@ A tuple is unpacked by name if its values are named, and by index if its values 
 (name, age): ('Joe', 27)
 ```
 
-Named values may be renamed with the `as` keyword.
+A collection is unpacked by index by default (as an array). Named values (of an object) may be unpacked using [shorthand names](#shorthand-name).
+
+```lua
+[one, two, ...rest]: [1, 2, 3, 4]
+[ :name, :age, ...rest ]: person
+```
+
+Named values may also be renamed with the `as` keyword.
 
 ```lua
 (lat as latitude, lon as longitude): position
-```
-
-A syntax for unpacking of collection values has not been decided yet.
-
-```lua
--- implicit array indexes, explicit object keys?
-[one, two, ...rest]: [1, 2, 3]
-[ :name, :age, ...rest ]: person  -- shorthand syntax?
-
--- explicit array indexes (pattern matching), implicit object keys?
-[0: one, two, ...rest]: [1, 2, 3]  -- only the first index required?
-[ name, age, ...rest ]: person
 ```
 
 ## Functions
