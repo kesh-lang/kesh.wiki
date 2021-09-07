@@ -316,6 +316,7 @@ Tuple values are unpacked by name if named, otherwise by index.
 
 ```lua
 (lat, lon): position
+(name, age): ('Joe', 27)
 ```
 
 Fields may be renamed with the `as` keyword.
