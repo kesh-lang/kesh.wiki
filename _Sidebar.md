@@ -23,7 +23,7 @@
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
-  + [Fat functions](https://github.com/kesh-lang/kesh/wiki/Documentation#fat-functions)
+  + [Heavy functions](https://github.com/kesh-lang/kesh/wiki/Documentation#heavy-functions)
   + [Variadic functions](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic-functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
 * [Conditionals](https://github.com/kesh-lang/kesh/wiki/Documentation#conditionals)
