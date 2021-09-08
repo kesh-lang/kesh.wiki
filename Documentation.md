@@ -30,8 +30,6 @@ A block is a sequence of expressions with lexical scope and variable shadowing.
 
 It evaluates to the value of its last evaluated expression.
 
-Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field accessor](#field-accessor), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
-
 For example, a block can be used to produce a value inside a temporary local scope.
 
 ```lua
@@ -48,6 +46,8 @@ b       --> b is not defined (in this scope)
 ```
 
 This example is itself a block.
+
+Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field accessor](#field-accessor), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
 ## Primitive data types
 
