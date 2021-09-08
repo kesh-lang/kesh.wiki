@@ -218,7 +218,7 @@ joe.foo.bar.baz
 
 #### Composition
 
-An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory function](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)).
+An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)) [function](#functions).
 
 This method doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
