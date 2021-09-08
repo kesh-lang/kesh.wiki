@@ -153,7 +153,7 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 ### Collections
 
-Collection is the fundamental data structure, representing _either_ linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) or associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
+Collections also hold linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values. But unlike tuples, a value must be _either_ linear or associative.
 
 Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
