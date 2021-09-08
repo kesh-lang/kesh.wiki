@@ -163,8 +163,6 @@ Unlike tuple values, the individual values of a collection must be _either_ line
 
 Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
-
 ```lua
 numbers: [1, 2, 3]  -- array
 
@@ -181,6 +179,8 @@ The two can even be combined, as long as named values come after linear values.
 ```lua
 people: [joe, jane, everyone: true]  -- an array with a field
 ```
+
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
 
 #### Delegation
 
