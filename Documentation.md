@@ -121,7 +121,7 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-Tuples are used for the grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
+Tuples are used for basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
 
 A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#nothing).
 
@@ -153,7 +153,9 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 ### Collections
 
-Collections represent linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values. Unlike tuples, a value must be _either_ linear or associative.
+Collection is a data structure that represents linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
+
+Unlike tuple values, the individual values of a collection must be _either_ linear or associative. They can also be made [mutable](#mutation).
 
 Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
@@ -259,8 +261,6 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
-
-Collections or individual fields can also be made [mutable](#mutation), but this is opt-in and explicit.
 
 #### Hidden fields
 
