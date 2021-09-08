@@ -307,8 +307,6 @@ person: [ :name, :age ]  -- equivalent to [ name: name, age: age ]
 
 A tuple or collection's values may be accessed using dot notation.
 
-Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
-
 ```lua
 people.0
 --> [ name: 'Joe', age: 27 ]
@@ -318,7 +316,11 @@ person.name
 
 person.@cool
 --> true
+```
 
+Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
+
+```lua
 person.{ secret }
 --> 'I can moonwalk!'
 ```
