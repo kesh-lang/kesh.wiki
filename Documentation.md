@@ -305,7 +305,7 @@ person: [ :name, :age ]  -- equivalent to [ name: name, age: age ]
 
 ### Field accessor
 
-A tuple or collection's field may be accessed using dot notation.
+A tuple or collection's values may be accessed using dot notation.
 
 Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
 
