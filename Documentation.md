@@ -207,15 +207,6 @@ joe: human [
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
 
-The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
-
-Accessing a missing field will therefore not produce an error, but always return `#nothing`.
-
-```lua
-joe.foo.bar.baz
---> #nothing
-```
-
 #### Composition
 
 An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition_over_inheritance) within a [factory](https://en.wikipedia.org/wiki/Factory_(object-oriented_programming)) [function](#functions).
@@ -330,6 +321,15 @@ person.@cool
 
 person.{ secret }
 --> 'I can moonwalk!'
+```
+
+The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
+
+Accessing a missing field will therefore not produce an error, but always return `#nothing`.
+
+```lua
+person.foo.bar.baz
+--> #nothing
 ```
 
 ### Unpacking
