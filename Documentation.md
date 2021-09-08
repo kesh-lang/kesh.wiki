@@ -157,7 +157,7 @@ Collection is the fundamental data structure, representing _either_ linear ([arr
 
 Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.m.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
 
 ```lua
 numbers: [1, 2, 3]  -- array
