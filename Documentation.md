@@ -171,7 +171,7 @@ people: [  -- an array of objects
 The two can even be combined, as long as named values come after linear values.
 
 ```lua
-people: [joe, jane, everyone: true]  -- array with a property
+people: [joe, jane, everyone: true]  -- an array with a field
 ```
 
 #### Delegation
