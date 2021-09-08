@@ -134,13 +134,15 @@ A tuple of 2+ values is the grouping of those values. The values may be [named](
 
 If no name is specified, and the value is provided by an identifier, that identifier is used as the value's name.
 
-A tuple's values are accessed using [dot notation](#field-accessor), either by index or by name.
-
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)
 --> (lat: 51.9972, lon: -0.7419)
+```
 
+A tuple's values are accessed using [dot notation](#field-accessor), either by index or by name.
+
+```lua
 position.0    --> 51.9972
 position.lat  --> 51.9972
 position.1    --> -0.7419
