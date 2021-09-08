@@ -161,7 +161,7 @@ Collection is a more advanced data structure representing linear ([array](https:
 
 Unlike tuple values, the individual values of a collection must be _either_ linear or associative, and can also be made [mutable](#mutation).
 
-Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols). Arrays are 0-indexed.
+Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols). Arrays are collections with auto-indexed numeric keys.
 
 ```lua
 numbers: [1, 2, 3]  -- array
@@ -180,7 +180,7 @@ The two can even be combined, as long as named values come after linear values.
 people: [joe, jane, everyone: true]  -- an array with a field
 ```
 
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections with numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
 
 #### Delegation
 
