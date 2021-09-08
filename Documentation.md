@@ -332,14 +332,14 @@ person.{ secret }
 
 A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
 
-A tuple is unpacked by name if its values are named, and by index if its values are unnamed literals.
+Tuple values are unpacked by name if the tuple has a value of that name, otherwise by index.
 
 ```lua
 (lat, lon): position
 (name, age): ('Joe', 27)
 ```
 
-A collection is unpacked by index by default (as an array). Named values are unpacked using [shorthand names](#shorthand-names).
+Collection values are unpacked by index by default (as an array). Named values are unpacked using [shorthand names](#shorthand-names).
 
 ```lua
 [one, two, ...rest]: [1, 2, 3, 4]
