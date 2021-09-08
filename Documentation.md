@@ -318,7 +318,7 @@ person.@cool
 --> true
 ```
 
-Like computed keys, the key may be specified using an inline expression ([block](#blocks)).
+Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
 
 ```lua
 person.{ secret }
