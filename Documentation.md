@@ -655,6 +655,14 @@ query 'What is the answer to the ultimate question of life, the universe, and ev
 --> 42
 ```
 
+## Embedding
+
+It's possible to embed TypeScript/JavaScript within **kesh** using backticks.
+
+```lua
+exists: `('address' in person)`
+```
+
 ## Comments
 
 ```lua
@@ -665,14 +673,6 @@ Compiler warnings may be silenced using a comment containing `#hush`.
 
 ```lua
 noisy code  -- #hush
-```
-
-## Embedding
-
-It's possible to embed TypeScript/JavaScript within **kesh** using backticks.
-
-```lua
-exists: `('address' in person)`
 ```
 
 ## Directives
