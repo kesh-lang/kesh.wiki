@@ -130,9 +130,11 @@ something: (42)  --> 42
 nothing: ()      --> #nothing
 ```
 
-A tuple of 2+ values is the grouping of those values. Its values are accessed using [dot notation](#field-accessor), either by index or by name.
+A tuple of 2+ values is the grouping of those values. The values may be [named](#naming).
 
-If no name is specified and the value is provided by an identifier, that identifier is used as the value's name.
+If no name is specified, and the value is provided by an identifier, that identifier is used as the value's name.
+
+A tuple's values are accessed using [dot notation](#field-accessor), either by index or by name.
 
 ```lua
 lat: 51.9972
@@ -145,15 +147,15 @@ position.1    --> -0.7419
 position.lon  --> -0.7419
 ```
 
+As the example shows, a tuple can be _both_ linear and associative at the same time.
+
 ### Collections
 
-Collection is the fundamental data structure, representing both linear and associative values.
+Collection is the fundamental data structure, representing _either_ linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) or associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
 
-Unlike tuples, a collection must be _either_ linear (array) or associative (object).
+Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
-Valid keys are identifiers, strings, whole numbers and symbols. Arrays are 0-indexed by default.
-
-As in ECMAScript, arrays are collections with auto-indexed numeric keys, functions are (also) collections, and primitive values are automatically upgraded to collections when needed (autoboxing). In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections with auto-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically upgraded to collections when needed ([autoboxing](https://en.m.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing)). In **kesh**, even [the unit type](#nothing) is a collection.
 
 ```lua
 numbers: [1, 2, 3]  -- array
@@ -164,6 +166,12 @@ people: [  -- an array of objects
     [ name: 'Joe', age: 27 ]
     [ name: 'Jane', age: 30 ]
 ]
+```
+
+The two can even be combined, as long as named values come after linear values.
+
+```lua
+people: [joe, jane, everyone: true]  -- array with a property
 ```
 
 #### Delegation
@@ -657,6 +665,14 @@ Compiler warnings may be silenced using a comment containing `#hush`.
 
 ```lua
 noisy code  -- #hush
+```
+
+## Embedding
+
+It's possible to embed TypeScript/JavaScript within **kesh** using backticks.
+
+```lua
+exists: `('address' in person)`
 ```
 
 ## Directives
