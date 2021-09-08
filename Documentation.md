@@ -161,7 +161,7 @@ Collection is a more advanced data structure representing linear ([array](https:
 
 Unlike tuple values, the individual values of a collection must be _either_ linear or associative, and can also be made [mutable](#mutation).
 
-Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
+Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols). Arrays are 0-indexed.
 
 ```lua
 numbers: [1, 2, 3]  -- array
