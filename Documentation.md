@@ -216,9 +216,9 @@ This technique doesn't use prototypal inheritance, and allows fine grained contr
 It also avoids the problematic [`this`](#heavy-functions).
 
 ```lua
-person: (definition) -> {
-    name: definition.name
-    man: human(definition)  -- composition (private field)
+person: (spec) -> {
+    name: spec.name
+    man: human(spec)  -- composition (private field)
     
     say: (words) -> man.talk "{ name } says: { words }"
     
