@@ -34,8 +34,8 @@
 > A callable unit of computation
 
 - A function maps a parameter definition (in the shape of a _tuple_) to an expression (often in the shape of a _block_)
-- When applied to a value, a function's expression is evaluated
-  - First, the value is mapped to the parameter definition, making it available within the expression's scope
-  - A function may accept any number of values by using a tuple as the argument
+- When applied to a value (argument), the function's expression is evaluated
+  - First, the argument is unpacked into the parameter definition, creating name bindings within the function's scope
+  - A function may take any number of values (arguments) by using a tuple
   - A function application has closure
-- A function is also a collection, and is therefore a first-class citizen
+- A function is (also) a collection, and is therefore a first-class citizen
