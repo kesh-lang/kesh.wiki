@@ -55,6 +55,7 @@
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Documentation#functional-programming)
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Documentation#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Documentation#pipe-operator)
+    - [Recursive functions](https://github.com/kesh-lang/kesh/wiki/Documentation#recursive-functions)
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
