@@ -300,7 +300,7 @@ Shorthand names allow the creation of fields from existing named values without 
 ```lua
 name: 'Joe'
 age: 27
-person: [ :name, :age ]  -- equivalent to [ name: name, age: age ]
+person: [ :name, :age ]  -- syntax sugar for [ name: name, age: age ]
 ```
 
 ### Field accessor
