@@ -759,16 +759,4 @@ answer: 20
 --> 42
 ```
 
-#### Recursive functions
-
-Bonus tip! Here's a simple helper function for recursive functions ([source](https://stackoverflow.com/a/60323044)).
-
-```lua
-rec: (f) -> f (...xs) -> rec(f) (xs...)
-
-factorial: rec (f) -> (n) -> 1 if n < 2 else n * f(n - 1)
-factorial 5
---> 120
-```
-
 <sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
