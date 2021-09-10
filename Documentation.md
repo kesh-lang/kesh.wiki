@@ -666,7 +666,7 @@ query 'What is the answer to the ultimate question of life, the universe, and ev
 It's possible to embed TypeScript/JavaScript within **kesh** using backticks.
 
 ```lua
-exists: `('address' in person)`
+has-address: `('address' in person)`
 ```
 
 ## Comments
