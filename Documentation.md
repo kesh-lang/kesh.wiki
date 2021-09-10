@@ -405,7 +405,7 @@ diff  --> 58
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
-To prevent this (no pun intended), light functions (`->`) have no binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
+To prevent this(…), light functions (`->`) have no binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
 
 Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
 
