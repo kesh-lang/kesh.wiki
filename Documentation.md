@@ -741,16 +741,6 @@ The `fp` directive enables operators that facilitate functional programming.
 #kesh 2021 + fp
 ```
 
-Bonus tip! A simple helper function for recursive functions ([source](https://stackoverflow.com/a/60323044)):
-
-```lua
-rec: (f) -> f (...xs) -> rec(f) (xs...)
-
-factorial: rec (f) -> (n) -> 1 if n < 2 else n * factorial(n - 1)
-factorial 5
---> 120
-```
-
 #### Composition operators
 
 ```lua
@@ -767,6 +757,18 @@ answer: 20
     |> sum(_, 20)
     |> _ + 2
 --> 42
+```
+
+#### Recursive functions
+
+Bonus tip! Here's a simple helper function for recursive functions ([source](https://stackoverflow.com/a/60323044)).
+
+```lua
+rec: (f) -> f (...xs) -> rec(f) (xs...)
+
+factorial: rec (f) -> (n) -> 1 if n < 2 else n * factorial(n - 1)
+factorial 5
+--> 120
 ```
 
 <sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
