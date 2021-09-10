@@ -766,7 +766,7 @@ Bonus tip! Here's a simple helper function for recursive functions ([source](htt
 ```lua
 rec: (f) -> f (...xs) -> rec(f) (xs...)
 
-factorial: rec (f) -> (n) -> 1 if n < 2 else n * factorial(n - 1)
+factorial: rec (f) -> (n) -> 1 if n < 2 else n * f(n - 1)
 factorial 5
 --> 120
 ```
