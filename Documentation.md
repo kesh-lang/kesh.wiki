@@ -188,7 +188,7 @@ As in ECMAScript, arrays are collections with 0-indexed numeric keys, [functions
 
 As a prototype-based language, inheritance is achieved by [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
 
-Delegation is done by applying an existing collection to a collection literal, similar to how a [function](#functions) is applied to a value.
+Delegation is done by applying an existing collection to a collection literal, just like [function](#functions) application.
 
 ```lua
 primate: [
