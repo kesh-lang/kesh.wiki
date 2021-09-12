@@ -323,6 +323,9 @@ Like [computed keys](#computed-keys), the key may be specified using an inline e
 ```lua
 person.{ secret }
 --> 'I can moonwalk!'
+
+person.{ 'full name' }
+--> 'Joe Doe'
 ```
 
 The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
