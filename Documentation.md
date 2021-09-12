@@ -537,6 +537,8 @@ true and false
 true or false
 ```
 
+Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+
 ### Fallback
 
 `?` is the [fallback operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side evaluates to `#nothing`.
