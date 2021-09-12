@@ -391,6 +391,7 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 
 ```lua
 joe: [ name: 'Joe', friend: true ]
+
 greet joe  -- equivalent to: greet(joe)
 --> 'Hey, Joe!'
 ```
