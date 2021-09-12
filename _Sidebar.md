@@ -23,6 +23,7 @@
   + [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
+  + [Application](https://github.com/kesh-lang/kesh/wiki/Documentation#application)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
   + [Heavy functions](https://github.com/kesh-lang/kesh/wiki/Documentation#heavy-functions)
   + [Variadic functions](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic-functions)
