@@ -373,6 +373,11 @@ The definition of a function's parameters is always a tuple, [unpacking](#unpack
 
 ```lua
 sum: (a, b) -> a + b
+
+greet: (person) -> {
+    greeting: 'Hey' if person.friend else 'Hello'
+    "{ greeting }, { person.name }!"
+}
 ```
 
 ### Application
@@ -387,11 +392,6 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 Function application is right associative.
 
 ```lua
-greet: (person) -> {
-    greeting: 'Hey' if person.friend else 'Hello'
-    "{ greeting }, { person.name }!"
-}
-
 print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]))
 --> 'Hey, Joe!'
 ```
