@@ -259,6 +259,16 @@ joe-updated: [ joe..., name: 'Joey' ]  -- object
 people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 ```
 
+#### Shorthand names
+
+Shorthand names allow the creation of fields from existing named values without having to repeat the name.
+
+```lua
+name: 'Joe'
+age: 27
+person: [ :name, :age ]  -- syntax sugar for [ name: name, age: age ]
+```
+
 #### Hidden fields
 
 Using a [symbol](#symbols) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties).
@@ -293,16 +303,6 @@ person: [
     name: 'Joe'
     { secret }: 'I can moonwalk!'
 ]
-```
-
-#### Shorthand names
-
-Shorthand names allow the creation of fields from existing named values without having to repeat the name.
-
-```lua
-name: 'Joe'
-age: 27
-person: [ :name, :age ]  -- syntax sugar for [ name: name, age: age ]
 ```
 
 ### Field accessor
