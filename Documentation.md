@@ -33,7 +33,7 @@ It evaluates to the value of its last evaluated expression.
 For example, a block can be used to produce a value inside a temporary local scope.
 
 ```lua
-a: 10
+a: 1
 answer: {
     a: 35
     b: 7
@@ -41,7 +41,7 @@ answer: {
 }
 
 answer  --> 42
-a       --> 10
+a       --> 1
 b       --> b is not defined (in this scope)
 ```
 
