@@ -367,7 +367,7 @@ Named values may also be renamed with the `as` keyword.
 
 Functions are first-class citizens with closure.
 
-All functions have an arity of 1. That single argument can of course be a tuple of zero or multiple values.
+All functions have an arity of 1. That single parameter/argument can of course be a tuple of zero or multiple values.
 
 The definition of a function's parameters is always a tuple, [unpacking](#unpacking) the argument.
 
