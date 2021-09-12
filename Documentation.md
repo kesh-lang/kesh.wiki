@@ -28,7 +28,9 @@ Block is the fundamental unit of computation.
 
 A block is a sequence of expressions with lexical scoping and shadowing of names.
 
-It evaluates to the value of its last evaluated expression. Blocks can be used to produce a value inside a temporary local scope.
+It evaluates to the value of its last evaluated expression.
+
+For example, a block can be used to produce a value inside a temporary local scope.
 
 ```lua
 a: 10
