@@ -389,11 +389,16 @@ sum(35, 7)  -- conceptually: sum (35, 7)
 
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
+```lua
+joe: [ name: 'Joe', friend: true ]
+greet joe  -- equivalent to: greet(joe)
+--> 'Hey, Joe!'
+```
+
 Function application is right associative.
 
 ```lua
-print greet [ name: 'Joe', friend: true ]  -- equivalent to: print(greet([ … ]))
---> 'Hey, Joe!'
+print greet joe  -- equivalent to: print(greet(joe))
 ```
 
 A `return` keyword is also provided for early termination.
