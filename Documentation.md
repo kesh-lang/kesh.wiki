@@ -20,7 +20,7 @@ Here, the name `answer` is bound to the value `42`. The name is a constant rathe
 
 Names are bound within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
-It is possible to [rebind](#mutation) a name, but this is opt-in and explicit.
+It is possible to rebind ([mutate](#mutation)) a name, but this is opt-in and explicit.
 
 ## Blocks
 
