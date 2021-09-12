@@ -159,9 +159,11 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 Collection is a more advanced data structure representing linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
 
-Unlike tuple values, the individual values of a collection must be _either_ linear or associative, and can also be made [mutable](#mutation).
+Unlike tuple values, the individual values of a collection must be _either_ linear (array) or associative (object), and can also be made [mutable](#mutation).
 
-Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols). Arrays are collections with auto-indexed numeric keys.
+Valid names (keys) are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
+
+An array is simply a collection of unnamed values.
 
 ```lua
 numbers: [1, 2, 3]  -- array
@@ -174,7 +176,7 @@ people: [  -- an array of objects
 ]
 ```
 
-The two can even be combined, as long as named values come after linear values.
+The two may even be combined, as long as named values come after linear values.
 
 ```lua
 people: [joe, jane, everyone: true]  -- an array with a field
