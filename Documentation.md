@@ -26,9 +26,7 @@ It is possible to [rebind](#mutation) a name, but this is opt-in and explicit.
 
 Block is the fundamental unit of computation.
 
-A block is a sequence of expressions with lexical scope and variable shadowing.
-
-It evaluates to the value of its last evaluated expression.
+A block is a sequence of expressions, with lexical scoping and shadowing of names, that evaluates to the value of its last evaluated expression.
 
 For example, a block can be used to produce a value inside a temporary local scope.
 
