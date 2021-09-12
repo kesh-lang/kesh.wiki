@@ -159,7 +159,7 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 Collection is a more advanced data structure representing linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
 
-Unlike tuple values, the individual values of a collection must be _either_ linear (array) or associative (object), and can also be made [mutable](#mutation).
+Unlike tuple values, the individual values of a collection must be _either_ linear (array) or associative (object).
 
 Valid names (keys) are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
