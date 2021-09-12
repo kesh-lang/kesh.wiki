@@ -182,7 +182,7 @@ The two may even be combined, as long as named values come after linear values.
 people: [joe, jane, everyone: true]  -- an array with a field
 ```
 
-As in ECMAScript, arrays are collections with numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections with 0-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
 
 #### Delegation
 
