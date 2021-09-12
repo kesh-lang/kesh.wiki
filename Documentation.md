@@ -163,7 +163,7 @@ Unlike tuple values, the individual values of a collection must be _either_ line
 
 Valid names (keys) are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
-An array is simply a collection of unnamed values.
+An array is simply a collection whose values are unnamed.
 
 ```lua
 numbers: [1, 2, 3]  -- array
