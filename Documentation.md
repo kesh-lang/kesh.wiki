@@ -373,7 +373,11 @@ The definition of a function's parameters is always a tuple, [unpacking](#unpack
 
 ```lua
 sum: (a, b) -> a + b
+```
 
+### Application
+
+```lua
 sum(35, 7)  -- conceptually: sum (35, 7)
 --> 42
 ```
