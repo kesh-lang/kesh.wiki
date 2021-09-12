@@ -18,7 +18,7 @@ answer: 42
 
 Here, the name `answer` is bound to the value `42`. The name is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
-Name binding is done within [blocks](#blocks) and [composite data type](#composite-data-types) literals.
+Names are bound within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
 It is possible to [rebind](#mutation) a name, but this is opt-in and explicit.
 
