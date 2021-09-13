@@ -176,7 +176,7 @@ people: [  -- an array of objects
 ]
 ```
 
-The two may even be combined, as long as linear values and named values are consecutive. What comes first determine the type.
+The two may be combined, as long as linear values and named values are consecutive. What comes first determine the type.
 
 ```lua
 people: [ joe, jane, processed: true ]  -- an array with a field
