@@ -179,8 +179,8 @@ people: [  -- an array of objects
 The two may be combined, as long as linear values and named values are consecutive. The first field determines the type.
 
 ```lua
-people: [ joe, jane, processed: true ]  -- an array with a named value
-group:  [ name: 'Friends', joe, jane ]  -- an object containing linear values
+people: [ joe, jane, processed: true ]  -- an array with a named field
+group:  [ name: 'Friends', joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
