@@ -176,10 +176,12 @@ people: [  -- an array of objects
 ]
 ```
 
-The two may even be combined, as long as named values come after linear values.
+The two may even be combined, as long as linear values and named values are consecutive. What comes first determine the type.
 
 ```lua
-people: [joe, jane, everyone: true]  -- an array with a field
+people: [ joe, jane, processed: true ]  -- an array with a field
+group:  [ name: 'Friends', joe, jane ]  -- an object containing linear values
+array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
 As in ECMAScript, arrays are collections with 0-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
