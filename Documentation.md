@@ -99,13 +99,9 @@ time: re"\b { hours } : { minutes } \b"
 
 ### Symbols
 
-[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique.
+[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
-Symbols are either global (named) or secret (anonymous).
-
-The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers).
-
-Secret symbols may be given an optional string description.
+The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers). Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
@@ -433,7 +429,7 @@ person: [
 ]
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to `global` ([`globalThis`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](#globals).
 
 The compiler should warn when using a heavy function in a way that may cause problems.
 
@@ -750,6 +746,18 @@ Alternatively, the entire collection may be marked as mutable with the `*` unary
 joe: *[ name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 set joe.nickname: 'Joe'
+```
+
+### Globals
+
+The `global` directive enables access to the [global object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) ([`global`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
+
+```lua
+#kesh 2021 + mutation + global
+
+set global.answer: 42
+answer
+--> 42
 ```
 
 ### Functional programming
