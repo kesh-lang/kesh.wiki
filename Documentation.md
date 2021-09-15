@@ -737,7 +737,7 @@ set mutable: true
 
 #### Collection fields
 
-Similarly, writable collections may be mutated using dot notation.
+Similarly, writable collections may be mutated (its names redefined) using dot notation.
 
 ```lua
 joe: [ let name: 'Joe', age: 27 ]
