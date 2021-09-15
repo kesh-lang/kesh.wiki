@@ -680,7 +680,7 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
 has-address: `('address' in person)`
 ```
 
-[Tagging](#tagging) (combined with [compiler extensions](#extensions)) enable the embedding of other programming languages at compile time.
+[Tagging](#tagged) (combined with [compiler extensions](#extensions)) enable the embedding of other programming languages at compile time.
 
 ### Regular expressions
 
@@ -693,7 +693,7 @@ example-1: re`(?im)^[a-z]+$`  -- leading mode modifier
 example-2: re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-Tagged strings are more feature rich, but require the `XRegExp` module, which will be implicitly [imported](#imports) at runtime.
+Strings are more feature rich, but require the `XRegExp` module, which will be implicitly [imported](#imports) at runtime.
 
 ```lua
 hours: re'1[0-2]|0?[1-9]'
