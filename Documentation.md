@@ -696,8 +696,11 @@ Multiline code use three backticks, similar to multiline strings.
 Backticks compile down to native [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 
 ```lua
-example-1: re`(?im)^[a-z]+$`  -- leading mode modifier
-example-2: re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+re`(?im)^[a-z]+$`  -- leading mode modifier
+```
+
+```lua
+re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
 Strings are more feature rich, but require the `XRegExp` module, which will be implicitly [imported](#imports) at runtime.
