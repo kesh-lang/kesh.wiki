@@ -159,9 +159,9 @@ Collection is a more advanced data structure representing linear ([array](https:
 
 Unlike tuple values, individual collection values must be _either_ linear or associative.
 
-Valid names (keys) are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
+Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
-An array is simply a collection whose values are unnamed.
+An array is simply a collection of unnamed values, implicitly assigned 0-indexed numeric keys.
 
 ```lua
 numbers: [1, 2, 3]  -- array
@@ -174,7 +174,7 @@ people: [  -- an array of objects
 ]
 ```
 
-The two may be combined, as long as linear values and named values are consecutive. The first field determines the type.
+The two may be combined, as long as linear values and associative values are consecutive. The first field determines the type.
 
 ```lua
 people: [ joe, jane, processed: true ]  -- an array with a named field
@@ -182,7 +182,7 @@ group:  [ name: 'Friends', joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
-As in ECMAScript, arrays are collections with 0-indexed numeric keys, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and primitive values are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
 
 #### Delegation
 
