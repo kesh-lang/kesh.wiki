@@ -680,6 +680,13 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
 has-address: `('address' in person)`
 ```
 
+Multiline code use three backticks, similar to multiline strings.
+
+    ```
+    let message: string = 'Hello, World!';
+    console.log(message);
+    ```
+
 [Tagged](#tagged) backticks (combined with [extensions](#extensions)) enable the embedding of other programming languages at compile time.
 
 ### Regular expressions
