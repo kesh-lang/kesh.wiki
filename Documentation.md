@@ -16,11 +16,11 @@ Values may be named using the `:` operator.
 answer: 42
 ```
 
-Here, the name `answer` is bound to the value `42`. The name is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
+Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. The name is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
-Names are bound within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
+Names are defined within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
-It is possible to rebind ([mutate](#mutation)) a name, but this is opt-in and explicit.
+It is possible to redefine ([mutate](#mutation)) a name, but this is opt-in and explicit.
 
 ## Blocks
 
@@ -708,7 +708,7 @@ The language core is small by design. Any additional language features must be e
 #kesh 2021 + strict
 ```
 
-Binding the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
+Tying the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
 
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable.
 
@@ -720,7 +720,7 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 ### Mutation
 
-The `mutation` directive enables rebinding of names.
+The `mutation` directive allows names to be redefined.
 
 ```lua
 #kesh 2021 + mutation
@@ -728,7 +728,7 @@ The `mutation` directive enables rebinding of names.
 
 #### Block names
 
-Names in lexical scope may be marked as writable with `let` and bound to a new value with `set`.
+Names in lexical scope may be marked as writable with `let` and redefined with `set`.
 
 ```lua
 let mutable  --> #nothing
@@ -737,7 +737,7 @@ set mutable: true
 
 #### Collection fields
 
-Similarly, writable collection fields may be bound to new values using dot notation.
+Similarly, writable collection fields may be redefined using dot notation.
 
 ```lua
 joe: [ let name: 'Joe', age: 27 ]
