@@ -101,7 +101,9 @@ time: re"\b { hours } : { minutes } \b"
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
-The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers). Secret symbols may be given an optional string description.
+The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers).
+
+Secret symbols may be given an optional string description.
 
 ```lua
 global: @foo
