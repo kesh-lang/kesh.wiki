@@ -87,16 +87,6 @@ For example, the function `raw` may be used to create a string with interpolatio
 path: raw"C:\Users\{ username }\Documents"
 ```
 
-#### Regular expressions
-
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions that are compiled to native `RegExp` objects.
-
-```lua
-hours: re'1[0-2]|0?[1-9]'
-minutes: re'(?<minutes>[0-5][0-9])'
-time: re"\b { hours } : { minutes } \b"
-```
-
 ### Symbols
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
@@ -678,12 +668,37 @@ query 'What is the answer to the ultimate question of life, the universe, and ev
 --> 42
 ```
 
-## Embedding
+## Embedded languages
 
-It's possible to embed TypeScript/JavaScript within **kesh** using backticks.
+Bacticks enable other programming languages to be embedded within **kesh**.
+
+### TypeScript
+
+Code within backticks is evaluated as TypeScript/JavaScript by default.
 
 ```lua
 has-address: `('address' in person)`
+```
+
+[Tagging](#tagging) (combined with [compiler extensions](#extensions)) enable the embedding of other programming languages at compile time.
+
+### Regular expressions
+
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions tagged with `re`.
+
+Backticks compile down to native [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+
+```lua
+example-1: re`(?im)^[a-z]+$`  -- leading mode modifier
+example-2: re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+```
+
+Tagged strings are more feature rich, but require the `XRegExp` module, which will be implicitly [imported](#imports) at runtime.
+
+```lua
+hours: re'1[0-2]|0?[1-9]'
+minutes: re'(?<minutes>[0-5][0-9])'
+time: re"\b { hours } : { minutes } \b"  -- interpolation
 ```
 
 ## Comments
@@ -698,7 +713,7 @@ Compiler warnings may be silenced using a comment containing `#hush`.
 noisy code  -- #hush
 ```
 
-## Directives
+## Extensions
 
 The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any features to be enabled or disabled.
 
