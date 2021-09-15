@@ -174,7 +174,7 @@ people: [  -- an array of objects
 ]
 ```
 
-The two may be combined, as long as linear values and associative values are consecutive. The first field determines the type.
+The two may be mixed, as long as linear values and associative values are consecutive. The first field determines the type.
 
 ```lua
 people: [ joe, jane, processed: true ]  -- an array with a named field
