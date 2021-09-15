@@ -701,18 +701,6 @@ minutes: re'(?<minutes>[0-5][0-9])'
 time: re"\b { hours } : { minutes } \b"  -- interpolation
 ```
 
-## Comments
-
-```lua
--- this is a line comment
-```
-
-Compiler warnings may be silenced using a comment containing `#hush`.
-
-```lua
-noisy code  -- #hush
-```
-
 ## Extensions
 
 The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any features to be enabled or disabled.
@@ -801,6 +789,18 @@ answer: 20
     |> sum(_, 20)
     |> _ + 2
 --> 42
+```
+
+## Comments
+
+```lua
+-- this is a line comment
+```
+
+Compiler warnings may be silenced using a comment containing `#hush`.
+
+```lua
+noisy code  -- #hush
 ```
 
 <sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
