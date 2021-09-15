@@ -3,9 +3,9 @@
 > The binding of an identifier (name or key) to a value
 
 - A _name_ is as specified in [na](https://github.com/kesh-lang/na#names)
-  - Names are defined in blocks and tuples
+  - Names are used in blocks and tuples
 - A _key_ may be a name, a string, a whole number or a symbol
-  - Keys are defined in collections
+  - Keys are used in collections
 
 ### `()` Tuples
 
