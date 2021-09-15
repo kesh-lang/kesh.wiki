@@ -691,9 +691,9 @@ Multiline code use three backticks, similar to multiline strings.
 
 ### Regular expressions
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `re`.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `re`.
 
-Backticks compile down to native [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
+Backticks compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
 re`(?im)^[a-z]+$`  -- leading mode modifier
