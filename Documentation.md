@@ -20,7 +20,7 @@ Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding)
 
 Names are defined within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
-It is possible to redefine ([mutate](#mutation)) a name, but this is opt-in and explicit.
+It is possible to [redefine](#mutation) a name, but this is opt-in and explicit.
 
 ## Blocks
 
@@ -633,7 +633,7 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 
 ### Special types
 
-- `#unknown` (or just `#`)
+- `#unknown`
 - `#anything` (or `#any`)
 - `#nothing` (or `#none`)
 - `#never`
@@ -720,7 +720,7 @@ This serves two purposes, as the file can now be easily made executable on *nix 
 
 ### Mutation
 
-The `mutation` directive allows names to be redefined.
+The `mutation` directive allows names to be redefined and collections to be mutated.
 
 ```lua
 #kesh 2021 + mutation
@@ -731,13 +731,13 @@ The `mutation` directive allows names to be redefined.
 Names in lexical scope may be marked as writable with `let` and redefined with `set`.
 
 ```lua
-let mutable  --> #nothing
+let mutable: #boolean
 set mutable: true
 ```
 
 #### Collection fields
 
-Similarly, writable collection fields may be redefined using dot notation.
+Similarly, writable collections may be mutated using dot notation.
 
 ```lua
 joe: [ let name: 'Joe', age: 27 ]
