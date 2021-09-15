@@ -680,7 +680,7 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
 has-address: `('address' in person)`
 ```
 
-[Tagging](#tagged) (combined with [compiler extensions](#extensions)) enable the embedding of other programming languages at compile time.
+[Tagged](#tagged) backticks (combined with [extensions](#extensions)) enable the embedding of other programming languages at compile time.
 
 ### Regular expressions
 
