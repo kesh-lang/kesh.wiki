@@ -157,7 +157,7 @@ Tuples are used for the basic grouping of values, [grouping](https://developer.m
 
 Collection is a more advanced data structure representing linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
 
-Unlike tuple values, the individual values of a collection must be _either_ linear or associative.
+Unlike tuple values, individual collection values must be _either_ linear or associative.
 
 Valid names (keys) are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
