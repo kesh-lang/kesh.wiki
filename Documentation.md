@@ -300,13 +300,16 @@ person: [
 A tuple or collection's values may be accessed using dot notation.
 
 ```lua
-people.0
+people.0  -- number
 --> [ name: 'Joe', age: 27 ]
 
-person.name
+person.name  -- name
 --> 'Joe'
 
-person.@cool
+person.'full name'  -- string
+--> 'Joe Doe'
+
+person.@cool  -- symbol
 --> true
 ```
 
@@ -315,9 +318,6 @@ Like [computed keys](#computed-keys), the key may be specified using an inline e
 ```lua
 person.{ secret }
 --> 'I can moonwalk!'
-
-person.{ 'full name' }
---> 'Joe Doe'
 ```
 
 The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
