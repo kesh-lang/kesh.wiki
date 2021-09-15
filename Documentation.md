@@ -670,7 +670,7 @@ query 'What is the answer to the ultimate question of life, the universe, and ev
 
 ## Embedded languages
 
-Bacticks enable other programming languages to be embedded within **kesh**.
+Backticks enable other programming languages to be embedded within **kesh**.
 
 ### TypeScript
 
