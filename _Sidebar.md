@@ -62,7 +62,7 @@
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
-`:`   [Definition](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-definition)  
+`:`   [Definitions](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-definitions)  
 `()` [Tuples](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-tuples)  
 `[]` [Collections](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-collections)  
 `{}` [Blocks](https://github.com/kesh-lang/kesh/wiki/Language-primitives#-blocks)  
