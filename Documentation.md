@@ -684,7 +684,7 @@ has-address: `('address' in person)`
 
 ### Regular expressions
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within strings or backticks tagged with `re`.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `re`.
 
 Backticks compile down to native [regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions).
 
