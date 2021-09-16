@@ -392,8 +392,6 @@ Function application is right associative.
 print greet joe  -- equivalent to: print(greet(joe))
 ```
 
-A `return` keyword is also provided for early termination.
-
 ### Multiple return values
 
 A function may return multiple values by simply returning a tuple.
@@ -773,6 +771,17 @@ The `global` directive enables access to the [global object](https://developer.m
 set global.answer: 42
 answer
 --> 42
+```
+
+### Return
+
+The `return` directive enables the `return` keyword for early termination of [functions](#functions).
+
+```lua
+sqrt: (number) -> {
+    if (number < 0) { return }
+    -- calculate the square root of number
+}
 ```
 
 ### Functional programming
