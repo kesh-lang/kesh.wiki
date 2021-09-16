@@ -781,7 +781,7 @@ The `return` directive enables the `return` keyword for early termination of [fu
 #kesh 2021 + return
 
 sqrt: (number) -> {
-    if (number < 0) { return }
+    if (number < 0) return
     -- calculate the square root of number
 }
 ```
