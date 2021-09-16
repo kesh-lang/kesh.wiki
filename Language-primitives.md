@@ -1,4 +1,4 @@
-### `:`  Names
+### `:`  Definitions
 
 > The binding of an identifier (name or key) to a value
 
