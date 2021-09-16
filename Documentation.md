@@ -699,7 +699,7 @@ re`(?im)^[a-z]+$`  -- leading mode modifier
 re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-Tagged [strings](#tagged) are more feature rich, but require the `XRegExp` module, which will be [imported](#imports) at runtime.
+Tagged [strings](#strings) are more feature rich, but require the `XRegExp` module, which will be [imported](#imports) at runtime.
 
 ```lua
 hours: re'1[0-2]|0?[1-9]'
