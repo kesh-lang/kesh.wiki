@@ -23,8 +23,8 @@
 > A data structure of either linear or associative values
 
 - Values are bound to keys within a collection
-- A value that is given a key is a `field`
-- A value that is not given a key is an `item`
+- A value that is given a key is a _field_
+- A value that is not given a key is an _item_
   - A consecutive sequence of items are implicitly keyed using whole numbers, in ascending order, starting from `0`
 - If a collection begins with a field, it is an `Object`
   - Item(s) must follow field(s)
