@@ -7,6 +7,15 @@
 - A _key_ may be a name, a string, a whole number or a symbol
   - Keys are used in collections
 
+### `{}` Blocks
+
+> A finite sequence of expressions
+
+- When evaluated, it produces the value of its last evaluated expression
+- Values may be _named_ within the block
+- Names are lexically scoped at the block level
+- A file is a module is a block
+
 ### `()` Tuples
 
 > A finite sequence (or grouping) of values
@@ -31,15 +40,6 @@
 - If a collection begins with an item, it is an `Array`
   - Field(s) must follow item(s)
 - A collection may be the prototype of another collection through delegation
-
-### `{}` Blocks
-
-> A finite sequence of expressions
-
-- When evaluated, it produces the value of its last evaluated expression
-- Values may be _named_ within the block
-- Names are lexically scoped at the block level
-- A file is a module is a block
 
 ### `->` Functions
 
