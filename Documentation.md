@@ -668,24 +668,22 @@ query 'What is the answer to the ultimate question of life, the universe, and ev
 
 ## Embedded languages
 
-Backticks enable other programming languages to be embedded within **kesh**.
+Backticks enable compiled programming languages to be embedded within **kesh**.
 
 ### TypeScript
 
 Code within backticks is evaluated as TypeScript/JavaScript by default.
 
 ```lua
-has-address: `('address' in person)`
-```
-
-Multiline code use three backticks, similar to multiline strings.
-
+    has-address: `('address' in person)`
+    
     ```
     let message: string = 'Hello, World!';
     console.log(message);
     ```
+```
 
-[Tagged](#tagged) backticks (combined with [extensions](#extensions)) enable the embedding of other programming languages at compile time.
+[Tagged](#tagged) backticks (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
 
 ### Regular expressions
 
@@ -701,7 +699,7 @@ re`(?im)^[a-z]+$`  -- leading mode modifier
 re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-[Strings](#strings) are more feature rich, but require the `XRegExp` module, which will be implicitly [imported](#imports) at runtime.
+[Tagged strings](#tagged) are more feature rich, but require the `XRegExp` module, which will be [imported](#imports) at runtime.
 
 ```lua
 hours: re'1[0-2]|0?[1-9]'
