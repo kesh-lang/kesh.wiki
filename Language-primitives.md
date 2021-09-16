@@ -1,4 +1,4 @@
-### `:`  Definitions
+### `:`  Names
 
 > The binding of an identifier (name or key) to a value
 
@@ -12,7 +12,7 @@
 > A finite sequence of expressions
 
 - When evaluated, it produces the value of its last evaluated expression
-- Values may be named (defined) within the block
+- Values may be _named_ within the block
 - Names are lexically scoped at the block level
 - A file is a module is a block
 
@@ -24,7 +24,7 @@
 - A 1-tuple represents the value itself
 - An n-tuple of 2 or more values represents the sequence of those values
   - Values are implicitly indexed using whole numbers, in ascending order starting from `0`
-  - Values may also be named (defined), in addition to their index
+  - Values may also be named, in addition to their index
   - If a value is provided by an existing name, that name becomes the value's name in the tuple, unless a name is explicitly given
 
 ### `[]` Collections
