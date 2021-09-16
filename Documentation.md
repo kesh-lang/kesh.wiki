@@ -763,7 +763,7 @@ set joe.nickname: 'Joe'
 
 ### Globals
 
-The `global` directive enables access to the [global object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) ([`global`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/globalThis)).
+The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
 
 ```lua
 #kesh 2021 + mutation + global
@@ -778,6 +778,8 @@ answer
 The `return` directive enables the `return` keyword for early termination of [functions](#functions).
 
 ```lua
+#kesh 2021 + return
+
 sqrt: (number) -> {
     if (number < 0) { return }
     -- calculate the square root of number
