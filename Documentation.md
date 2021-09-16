@@ -656,7 +656,7 @@ query: () -> answer
 
 ### Imports
 
-The built-in `import` function imports another module's exported values.
+The `import` function imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
