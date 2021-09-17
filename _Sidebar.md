@@ -19,7 +19,7 @@
     - [Shorthand names](https://github.com/kesh-lang/kesh/wiki/Documentation#shorthand-names)
     - [Hidden fields](https://github.com/kesh-lang/kesh/wiki/Documentation#hidden-fields)
     - [Computed keys](https://github.com/kesh-lang/kesh/wiki/Documentation#computed-keys)
-  + [Field accessor](https://github.com/kesh-lang/kesh/wiki/Documentation#field-accessor)
+  + [Field access](https://github.com/kesh-lang/kesh/wiki/Documentation#field-access)
   + [Unpacking](https://github.com/kesh-lang/kesh/wiki/Documentation#unpacking)
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Application](https://github.com/kesh-lang/kesh/wiki/Documentation#application)
