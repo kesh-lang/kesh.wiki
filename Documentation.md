@@ -566,6 +566,8 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #colorful: [ color: #string ]          -- object
 #circle: [ radius: #number ]
 #colorful-circle: #colorful & #circle  -- intersection
+
+#greet: (name: #string) -> #string     -- function
 ```
 
 ### Type conversion
