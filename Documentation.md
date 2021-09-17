@@ -47,7 +47,7 @@ b       --> b is not defined (in this scope)
 
 This example is itself a block.
 
-Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field accessor](#field-accessor), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
+Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
 ## Primitive data types
 
@@ -130,7 +130,7 @@ position: (lat, lon: -0.7419)
 --> (lat: 51.9972, lon: -0.7419)
 ```
 
-A tuple's values are accessed using [dot notation](#field-accessor), either by index or by name.
+A tuple's values are accessed using [dot notation](#field-access), either by index or by name.
 
 ```lua
 position.0    --> 51.9972
@@ -273,7 +273,7 @@ object.keys(person)
 --> ['name']
 ```
 
-It is still accessible by [dot notation](#field-accessor). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
+It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
 
 ```lua
 person.@cool    --> true
@@ -284,7 +284,7 @@ position.@size  --> 2
 
 Collection keys can be specified using inline expressions ([blocks](#blocks)).
 
-This allows secret [symbols](#symbols) to be used as keys. To [access](#field-accessor) the field, the identifier holding the symbol must be in scope.
+This allows secret [symbols](#symbols) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
 
 ```lua
 secret: @('hidden talent')  -- secret symbol
@@ -295,7 +295,7 @@ person: [
 ]
 ```
 
-### Field accessor
+### Field access
 
 A tuple or collection's values may be accessed using dot notation.
 
