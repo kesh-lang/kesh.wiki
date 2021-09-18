@@ -576,14 +576,18 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #greet: (name: #string) -> #string     -- function
 ```
 
-### Type conversion
+### Type annotation
 
-To cast a value to a primitive data type, simply apply the type to the value as if it was a function.
+Types may be assigned to names before a value is assigned.
 
 ```lua
-boolean: #boolean 42   --> true
-number:  #number '42'  --> 42
-string:  #string 42    --> '42'
+joe: #person
+```
+
+It's possible to assign a type, then a value, in one go.
+
+```lua
+joe: #person: [ name: 'Joe', age: 27 ]
 ```
 
 ### Type assertion
@@ -641,6 +645,17 @@ The top type is `#unknown` and the bottom type is `#never`.
 #### Nothing
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+
+### Type conversion
+
+To cast a value to a primitive data type, simply apply the type to the value as if it was a function.
+
+```lua
+boolean: #boolean 42   --> true
+number:  #number '42'  --> 42
+string:  #string 42    --> '42'
+symbol:  #symbol 42    --> @('42')
+```
 
 ## Modules
 
