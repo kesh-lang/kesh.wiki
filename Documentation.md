@@ -113,7 +113,7 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#none).
+A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
 ```lua
 something: (42)  --> 42
@@ -141,7 +141,7 @@ position.lon  --> -0.7419
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
 
-Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#none) and more.
+Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
 
 ### Collections
 
@@ -172,7 +172,7 @@ group:  [ name: 'Friends', joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
-As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#none) is a collection.
+As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
 
 #### Delegation
 
@@ -320,7 +320,7 @@ person.{ secret }
 --> 'I can moonwalk!'
 ```
 
-The bottom prototype is the unit type [`#none`](#none), a collection that only ever returns itself.
+The bottom prototype is the unit type [`#none`](#nothing), a collection that only ever returns itself.
 
 Accessing a missing field will therefore not produce an error, but always return `#none`.
 
