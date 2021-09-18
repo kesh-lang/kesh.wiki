@@ -36,6 +36,7 @@
   + [Spread and rest](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest)
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
   + [Type definition](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definition)
+  + [Type annotation](https://github.com/kesh-lang/kesh/wiki/Documentation#type-annotation)
   + [Type conversion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-conversion)
   + [Type assertion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-assertion)
   + [Collection types](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-types)
