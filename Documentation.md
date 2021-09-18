@@ -590,14 +590,6 @@ It's possible to assign a type, then a value, in one go.
 joe: #person: [ name: 'Joe', age: 27 ]
 ```
 
-### Type assertion
-
-The `assume` operator works just like TypeScript's [`as`](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html#type-assertions), informing the compiler about the type of a value.
-
-```lua
-canvas: document.getElementById('main_canvas') assume #HTMLCanvasElement
-```
-
 ### Collection types
 
 A collection type may be used as a prototype, as it is both a type definition and an actual collection.
