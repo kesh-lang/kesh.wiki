@@ -113,11 +113,11 @@ Due to the underlying ECMAScript runtime, composite data types are reference typ
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#nothing`](#nothing).
+A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#none).
 
 ```lua
 something: (42)  --> 42
-nothing: ()      --> #nothing
+nothing: ()      --> #none
 ```
 
 A tuple of 2+ values is the grouping of those values. The values may be [named](#naming).
@@ -141,7 +141,7 @@ position.lon  --> -0.7419
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
 
-Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
+Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#none) and more.
 
 ### Collections
 
@@ -172,7 +172,7 @@ group:  [ name: 'Friends', joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
-As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#none) is a collection.
 
 #### Delegation
 
@@ -320,13 +320,20 @@ person.{ secret }
 --> 'I can moonwalk!'
 ```
 
-The bottom prototype is the unit type [`#nothing`](#nothing), a collection that only ever returns itself.
+The bottom prototype is the unit type [`#none`](#none), a collection that only ever returns itself.
 
-Accessing a missing field will therefore not produce an error, but always return `#nothing`.
+Accessing a missing field will therefore not produce an error, but always return `#none`.
 
 ```lua
-person.foo.bar.baz
---> #nothing
+person.foo.bar
+--> #none
+```
+
+To have a missing field produce an error, the `!.` accessor may be used.
+
+```lua
+person.foo!.bar
+--> an error if person.foo is not defined
 ```
 
 ### Unpacking
@@ -510,7 +517,6 @@ Arithmetic operators coerce their operands to `#number` by default.
 ```lua
 true + true  --> 2
 4 + '2'      --> 6
-nothing + 1  --> NaN
 ```
 
 (Strings should be concatenated using [interpolation](#strings).)
@@ -529,7 +535,7 @@ Operands must evaluate to `#boolean`, there's no implicit [truthy](https://devel
 
 ### Fallback
 
-`?` is the [fallback operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side evaluates to `#nothing`.
+`?` is the [fallback operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side evaluates to `#none`.
 
 ```lua
 title: page.title ? 'Default title'
@@ -622,19 +628,19 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
 ### Special types
 
 - `#unknown`
-- `#anything` (or `#any`)
-- `#nothing` (or `#none`)
+- `#any`
+- `#none`
 - `#never`
 
 The top type is `#unknown` and the bottom type is `#never`.
 
 #### Anything
 
-`#anything` is equivalent to TypeScript's `any` and should only be used as a last resort.
+`#any` is equivalent to TypeScript's `any` and should only be used as a last resort.
 
 #### Nothing
 
-The unit type is `#nothing`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
 ## Modules
 
