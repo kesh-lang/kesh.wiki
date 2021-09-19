@@ -640,7 +640,7 @@ joe of #primate  --> true
 
 ### Protocols
 
-On the other hand, a collection type could be just a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
+On the other hand, a collection type could simply be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
 
 ```lua
 #walker-talker: [
