@@ -546,7 +546,7 @@ title: page.title ? 'Default title'
 When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
-has-title: page.title?
+if (page.title?) { … }
 ```
 
 ### Spread and rest
