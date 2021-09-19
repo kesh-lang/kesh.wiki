@@ -54,6 +54,7 @@
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Documentation#mutation)
     - [Block names](https://github.com/kesh-lang/kesh/wiki/Documentation#block-names)
     - [Collection fields](https://github.com/kesh-lang/kesh/wiki/Documentation#collection-fields)
+    - [Mutable collections](https://github.com/kesh-lang/kesh/wiki/Documentation#mutable-collections)
   + [Globals](https://github.com/kesh-lang/kesh/wiki/Documentation#globals)
   + [Return](https://github.com/kesh-lang/kesh/wiki/Documentation#return)
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Documentation#functional-programming)
