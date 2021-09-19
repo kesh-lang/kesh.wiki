@@ -533,12 +533,20 @@ true or false
 
 Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
-### Fallback
+### Existential
 
-`?` is the [fallback operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), providing a default value in case the left-hand side evaluates to `#none`.
+`?` is the [existential operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
+
+When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
 
 ```lua
 title: page.title ? 'Default title'
+```
+
+When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
+
+```lua
+has-title: page.title?
 ```
 
 ### Spread and rest
