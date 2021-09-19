@@ -617,7 +617,14 @@ canvas: document.getElementById('main_canvas')#HTMLCanvasElement
 
 Collection types may be used as prototypes, as they are both type definitions and actual collections.
 
+Fields may be marked as optional using the [existential](#existential) operator `?`.
+
 ```lua
+#primate: [
+    tail: #boolean
+    name?: #string
+]
+
 #human: #primate [
     tail: false  -- literal type
     name: #string
@@ -627,15 +634,6 @@ joe: #human [ name: 'Joe' ]
 
 joe of #human    --> true
 joe of #primate  --> true
-```
-
-Fields may be marked as optional using the [existential](#existential) operator `?`.
-
-```lua
-#primate: [
-    tail: #boolean
-    name?: #string
-]
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
