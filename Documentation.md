@@ -80,7 +80,7 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 #### Multiline
 
-Single- and double-quoted strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
+Multiline single- and double-quoted strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
 
 ```lua
 hello: '''
