@@ -484,10 +484,10 @@ Conditionals are either the traditional `if…then…else…` construct or the t
 The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this.
 
 ```lua
-traditional: if (age < 13) {
+traditional: if age < 13 {
     'kid'
 }
-else if (age < 20) {
+else if age < 20 {
     'teenager'
 }
 else {
@@ -547,7 +547,7 @@ Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://dev
 When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
-if (page.title? and page.author?) { … }
+if page.title? and page.author? { … }
 ```
 
 When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
@@ -852,7 +852,7 @@ The `return` directive enables the `return` keyword for early termination of [fu
 #kesh 2021 + return
 
 sqrt: (number) -> {
-    if (number < 0) return
+    if number < 0 { return }
     -- calculate the square root of number
 }
 ```
