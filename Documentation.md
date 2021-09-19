@@ -531,22 +531,22 @@ true and false
 true or false
 ```
 
-Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The existential operator makes this easy.
 
 ### Existential
 
 `?` is the [existential operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
 
-When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
-
-```lua
-title: page.title ? 'Default title'
-```
-
 When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
 if (page.title?) { … }
+```
+
+When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
+
+```lua
+title: page.title ? 'Default title'
 ```
 
 ### Spread and rest
