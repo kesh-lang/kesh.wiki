@@ -68,6 +68,20 @@ Single-quoted strings are literal (raw) strings.
 
 Double-quoted strings support escape sequences and interpolation.
 
+#### Multiline
+
+Single- and double-quoted strings can be made multiline with three quote marks.
+
+```lua
+hello: '''
+       Hello,
+       world!
+     '''
+--> '  Hello,\n  world!\n'
+```
+
+Multiline strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
+
 #### Interpolation
 
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
@@ -86,20 +100,6 @@ For example, the function `raw` may be used to create a string with interpolatio
 ```python
 path: raw"C:\Users\{ username }\Documents"
 ```
-
-#### Multiline
-
-Single- and double-quoted strings can be made multiline with three quote marks.
-
-```lua
-hello: '''
-       Hello,
-       world!
-     '''
---> '  Hello,\n  world!\n'
-```
-
-Multiline strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
 
 ### Symbols
 
