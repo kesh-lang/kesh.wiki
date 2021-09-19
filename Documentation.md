@@ -785,7 +785,7 @@ set joe.name: 'Joseph'
 
 #### Mutable collections
 
-Alternatively, the entire collection may be marked as mutable with the `*` unary operator.
+The entire collection may be marked as mutable with the `*` unary operator.
 
 ```lua
 joe: *[ name: 'Joe', age: 27 ]
