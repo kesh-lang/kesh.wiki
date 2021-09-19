@@ -607,7 +607,7 @@ joe: #person: [ name: 'Joe', age: 27 ]
 
 ### Type assertion
 
-To specify a more/less specific type than what the compiler assumes, attach it to the end of the value.
+To specify a more/less specific type than what the compiler assumes, tag it to the value.
 
 ```lua
 canvas: document.getElementById('main_canvas')#HTMLCanvasElement
