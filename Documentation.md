@@ -87,6 +87,20 @@ For example, the function `raw` may be used to create a string with interpolatio
 path: raw"C:\Users\{ username }\Documents"
 ```
 
+#### Multiline
+
+Single- and double-quoted strings can be made multiline with three quote marks.
+
+```lua
+hello: '''
+       Hello,
+       world!
+     '''
+--> '  Hello,\n  world!\n'
+```
+
+Multiline strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
+
 ### Symbols
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
@@ -710,24 +724,24 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
 
 ### Regular expressions
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `re`.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `r`.
 
 Backticks compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
-re`(?im)^[a-z]+$`  -- leading mode modifier
+r`(?im)^[a-z]+$`  -- leading mode modifier
 ```
 
 ```lua
-re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+r('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
 Tagged [strings](#strings) are more feature rich, but require the `XRegExp` module, which will be [imported](#imports) at runtime.
 
 ```lua
-hours: re'1[0-2]|0?[1-9]'
-minutes: re'(?<minutes>[0-5][0-9])'
-time: re"\b { hours } : { minutes } \b"  -- interpolation
+hours: r'1[0-2]|0?[1-9]'
+minutes: r'(?<minutes>[0-5][0-9])'
+time: r"\b { hours } : { minutes } \b"  -- interpolation
 ```
 
 ## Extensions
