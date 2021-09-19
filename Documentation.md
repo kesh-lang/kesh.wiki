@@ -755,6 +755,8 @@ The directive may also take the form of a [shebang](https://en.wikipedia.org/wik
 
 This serves two purposes, as the file can now be easily made executable on *nix systems.
 
+Alternatively, a configuration file may specify the project-wide language version and features.
+
 ### Mutation
 
 The `mutation` directive allows names to be redefined and collections to be mutated.
