@@ -343,13 +343,6 @@ person.foo.bar
 --> #none
 ```
 
-To have a missing field produce an error, the `!.` accessor may be used.
-
-```lua
-person.foo!.bar
---> an error if person.foo is not defined
-```
-
 ### Unpacking
 
 A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
