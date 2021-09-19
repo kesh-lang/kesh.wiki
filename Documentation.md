@@ -20,7 +20,7 @@ Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding)
 
 Names are defined within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
-It is possible to [redefine](#mutation) a name, but this is opt-in and explicit.
+It is possible to redefine a name, but this is [opt-in](#mutation) and explicit.
 
 ## Blocks
 
