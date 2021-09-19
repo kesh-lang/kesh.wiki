@@ -200,7 +200,7 @@ primate: [
 ]
 
 human: primate [
-    tail: false  -- shadowed field
+    tail: false  -- overridden value
     walks: true
     talks: true
 ]
