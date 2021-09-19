@@ -32,7 +32,7 @@
   + [Equality](https://github.com/kesh-lang/kesh/wiki/Documentation#equality)
   + [Arithmetic](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic)
   + [Logical](https://github.com/kesh-lang/kesh/wiki/Documentation#logical)
-  + [Fallback](https://github.com/kesh-lang/kesh/wiki/Documentation#fallback)
+  + [Existential](https://github.com/kesh-lang/kesh/wiki/Documentation#existential)
   + [Spread and rest](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest)
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
   + [Type definition](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definition)
