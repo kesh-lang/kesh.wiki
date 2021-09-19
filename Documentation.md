@@ -18,7 +18,7 @@ answer: 42
 
 Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. This is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
-Names are defined within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
+Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections).
 
 It is possible to redefine a name, but this is [opt-in](#mutation) and explicit.
 
@@ -162,7 +162,7 @@ Collection is a more advanced data structure representing linear ([array](https:
 
 Unlike tuple values, individual collection values must be _either_ linear or associative.
 
-Valid keys are [names](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
+Valid keys are [names](https://github.com/kesh-lang/na#names), [strings](#strings), whole [numbers](https://github.com/kesh-lang/na#numbers) and [symbols](#symbols).
 
 An array is simply a collection of unnamed values, implicitly assigned 0-indexed numeric keys.
 
