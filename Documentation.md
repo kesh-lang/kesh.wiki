@@ -605,15 +605,28 @@ It's possible to assign a type, then a value, in one go.
 joe: #person: [ name: 'Joe', age: 27 ]
 ```
 
+### Type assertion
+
+To specify a more/less specific type than what the compiler assumes, attach it to the end of the value.
+
+```lua
+canvas: document.getElementById('main_canvas')#HTMLCanvasElement
+```
+
 ### Collection types
 
-A collection type may be used as a prototype, as it is both a type definition and an actual collection.
+A collection type specify object fields, which may be marked as optional using `?`.
 
 ```lua
 #primate: [
     tail: #boolean
+    name?: #string
 ]
+```
 
+Collection types may also be used as prototypes, as they are both type definitions and actual collections.
+
+```lua
 #human: #primate [
     tail: false  -- literal type
     name: #string
@@ -634,6 +647,21 @@ On the other hand, a collection type could be just a [protocol](https://en.wikip
     walk: (meter: #number) -> #string
     talk: (words: #string) -> #string
 ]
+```
+
+### Generics
+
+Generics work as expected.
+
+```lua
+#box<#type>: [
+  contents: #type
+]
+
+number: #box<#number>: [ contents: 42 ]
+string: #box<#string>: [ contents: 'hello' ]
+
+identity: <#type>(x: #type) -> #type { x }
 ```
 
 ### Special types
