@@ -112,7 +112,7 @@ global: @foo
 secret: @('unique, non-global symbol')  -- can only be referenced by the name it is assigned to
 ```
 
-Symbols are used as [hidden fields](#hidden-fields) in collections.
+Symbols are used as [hidden fields](#hidden-fields) of collections.
 
 ## Composite data types
 
