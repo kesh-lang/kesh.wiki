@@ -629,7 +629,7 @@ joe of #human    --> true
 joe of #primate  --> true
 ```
 
-Fields may be marked as optional using `?`.
+Fields may be marked as optional using the [exsistential](#existential) operator `?`.
 
 ```lua
 #primate: [
