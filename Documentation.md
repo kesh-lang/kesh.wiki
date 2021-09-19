@@ -667,10 +667,10 @@ Generics generally work as expected, using parens `(#t)` instead of angle bracke
 number: #box(#number): [ contents: 42 ]
 string: #box(#string): [ contents: 'hello' ]
 
-#generic-identity(#type): (x: #type) -> #type
+#identity(#type): (x: #type) -> #type
 
 identity: (#type)(x: #type) -> #type { x }
-number-id: #generic-identity(#number): identity
+number-id: #identity(#number): identity
 
 number-id 42  --> 42
 ```
