@@ -345,7 +345,7 @@ person.foo.bar
 
 ### Unpacking
 
-A [tuple](#tuples) or a [collection](#collections) may be unpacked ([destructured](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment)), with support for [rest parameters](#spread-and-rest).
+A [tuple](#tuples) or a [collection](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
 Tuple values are unpacked by name if the tuple has a value of that name, otherwise by index.
 
