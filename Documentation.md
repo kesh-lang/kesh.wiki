@@ -657,7 +657,7 @@ Alternatively, a collection type could simply be a [protocol](https://en.wikiped
 
 ### Generics
 
-Generics generally work as expected, using parens `()` instead of angle brackets `()`.
+Generics generally work as expected, using parens `()` instead of angle brackets `<>`.
 
 ```lua
 #box(#type): [
