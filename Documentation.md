@@ -540,7 +540,7 @@ Operands must evaluate to `#boolean`, there's no implicit [truthy](https://devel
 When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
-if (page.title?) { … }
+if (page.title? and page.author?) { … }
 ```
 
 When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
