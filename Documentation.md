@@ -657,20 +657,20 @@ Alternatively, a collection type could simply be a [protocol](https://en.wikiped
 
 ### Generics
 
-Generics generally work as expected.
+Generics generally work as expected, using parens `()` instead of angle brackets `()`.
 
 ```lua
-#box<#type>: [
+#box(#type): [
     contents: #type
 ]
 
-number: #box<#number>: [ contents: 42 ]
-string: #box<#string>: [ contents: 'hello' ]
+number: #box(#number): [ contents: 42 ]
+string: #box(#string): [ contents: 'hello' ]
 
-#generic-identity<#type>: (x: #type) -> #type
+#generic-identity(#type): (x: #type) -> #type
 
-identity: <#type>(x: #type) -> #type { x }
-number-id: #generic-identity<#number>: identity
+identity: (#type)(x: #type) -> #type { x }
+number-id: #generic-identity(#number): identity
 ```
 
 ### Special types
