@@ -34,6 +34,7 @@ For example, a block can be used to produce a value inside a temporary local sco
 
 ```lua
 a: 1
+
 answer: {
     a: 35
     b: 7
