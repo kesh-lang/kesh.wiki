@@ -669,7 +669,10 @@ Generics generally work as expected.
 number: #box<#number>: [ contents: 42 ]
 string: #box<#string>: [ contents: 'hello' ]
 
+#generic-identity<#type>: (x: #type) -> #type
+
 identity: <#type>(x: #type) -> #type { x }
+number-id: #generic-identity<#number>: identity
 ```
 
 ### Special types
