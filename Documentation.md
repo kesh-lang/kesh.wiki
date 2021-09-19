@@ -671,6 +671,8 @@ string: #box(#string): [ contents: 'hello' ]
 
 identity: (#type)(x: #type) -> #type { x }
 number-id: #generic-identity(#number): identity
+
+number-id 42  --> 42
 ```
 
 ### Special types
