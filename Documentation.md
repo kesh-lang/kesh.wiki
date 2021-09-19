@@ -68,6 +68,15 @@ Single-quoted strings are literal (raw) strings.
 
 Double-quoted strings support escape sequences and interpolation.
 
+#### Interpolation
+
+Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
+
+```lua
+answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
+greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
+```
+
 #### Multiline
 
 Single- and double-quoted strings can be made multiline with three quote marks.
@@ -81,15 +90,6 @@ hello: '''
 ```
 
 Multiline strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
-
-#### Interpolation
-
-Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
-
-```lua
-answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
-greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
-```
 
 #### Tagged
 
