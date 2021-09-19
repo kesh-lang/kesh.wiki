@@ -71,7 +71,7 @@ Double-quoted strings support escape sequences and interpolation.
 
 #### Interpolation
 
-Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the string.
+Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string.
 
 ```lua
 answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
