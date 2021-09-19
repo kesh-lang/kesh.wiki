@@ -705,7 +705,7 @@ Backticks enable compiled programming languages to be embedded within **kesh**.
 Code within backticks is evaluated as TypeScript/JavaScript by default.
 
 ```lua
-    has-friends: `('friends' in person)`
+    has-friends: `'friends' in person`
     
     ```
     let message: string = 'Hello, world!';
