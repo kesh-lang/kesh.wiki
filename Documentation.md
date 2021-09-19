@@ -759,7 +759,7 @@ Alternatively, a configuration file may specify the project-wide language versio
 
 ### Mutation
 
-The `mutation` directive allows names to be redefined and collections to be mutated.
+The `mutation` directive allows block names to be redefined and collections to be mutated.
 
 ```lua
 #kesh 2021 + mutation
@@ -767,10 +767,10 @@ The `mutation` directive allows names to be redefined and collections to be muta
 
 #### Block names
 
-Names in lexical scope may be marked as writable with `let` and redefined with `set`.
+Names in lexical scope may be marked as writable with `var` and redefined with `set`.
 
 ```lua
-let mutable: #boolean
+var mutable: #boolean
 set mutable: true
 ```
 
@@ -779,7 +779,7 @@ set mutable: true
 Similarly, writable collections may be mutated (its names redefined) using dot notation.
 
 ```lua
-joe: [ let name: 'Joe', age: 27 ]
+joe: [ var name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 ```
 
