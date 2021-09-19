@@ -80,7 +80,7 @@ greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 
 #### Multiline
 
-Single- and double-quoted strings are made multiline with three quote marks.
+Single- and double-quoted strings are made multiline with three quotation marks.
 
 ```lua
 hello: '''
