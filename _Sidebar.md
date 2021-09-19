@@ -8,6 +8,7 @@
   + [Strings](https://github.com/kesh-lang/kesh/wiki/Documentation#strings)
     - [Interpolation](https://github.com/kesh-lang/kesh/wiki/Documentation#interpolation)
     - [Tagged](https://github.com/kesh-lang/kesh/wiki/Documentation#tagged)
+    - [Multiline](https://github.com/kesh-lang/kesh/wiki/Documentation#multiline)
   + [Symbols](https://github.com/kesh-lang/kesh/wiki/Documentation#symbols)
 * [Composite data types](https://github.com/kesh-lang/kesh/wiki/Documentation#composite-data-types)
   + [Tuples](https://github.com/kesh-lang/kesh/wiki/Documentation#tuples)
