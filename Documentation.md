@@ -648,7 +648,7 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 
 ### Protocols
 
-A collection type could also simply be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
+Alternatively, a collection type could simply be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
 
 ```lua
 #walker-talker: [
