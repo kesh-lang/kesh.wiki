@@ -783,6 +783,8 @@ joe: [ var name: 'Joe', age: 27 ]
 set joe.name: 'Joseph'
 ```
 
+#### Mutable collections
+
 Alternatively, the entire collection may be marked as mutable with the `*` unary operator.
 
 ```lua
