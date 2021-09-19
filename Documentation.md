@@ -615,16 +615,7 @@ canvas: document.getElementById('main_canvas')#HTMLCanvasElement
 
 ### Collection types
 
-A collection type specify object fields, which may be marked as optional using `?`.
-
-```lua
-#primate: [
-    tail: #boolean
-    name?: #string
-]
-```
-
-Collection types may also be used as prototypes, as they are both type definitions and actual collections.
+Collection types may be used as prototypes, as they are both type definitions and actual collections.
 
 ```lua
 #human: #primate [
@@ -636,6 +627,23 @@ joe: #human [ name: 'Joe' ]
 
 joe of #human    --> true
 joe of #primate  --> true
+```
+
+Fields may be marked as optional using `?`.
+
+```lua
+#primate: [
+    tail: #boolean
+    name?: #string
+]
+```
+
+An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
+
+```lua
+#string-array: [
+    #number: #string
+]
 ```
 
 ### Protocols
@@ -655,7 +663,7 @@ Generics work as expected.
 
 ```lua
 #box<#type>: [
-  contents: #type
+    contents: #type
 ]
 
 number: #box<#number>: [ contents: 42 ]
