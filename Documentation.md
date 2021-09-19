@@ -10,7 +10,7 @@ Values are immutable by default.
 
 ## Naming
 
-Values may be named using the `:` operator.
+Values may be [named](https://github.com/kesh-lang/na#names) using the `:` operator.
 
 ```lua
 answer: 42
@@ -104,7 +104,7 @@ path: raw"C:\Users\{ username }\Documents"
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
-The naming rules of global symbols are the same as for [identifiers](https://github.com/kesh-lang/na#identifiers). Secret symbols may be given a string description.
+The naming rules of global symbols are the same as for [names](#naming). Secret symbols may be given a string description.
 
 ```lua
 global: @foo
@@ -162,7 +162,7 @@ Collection is a more advanced data structure representing linear ([array](https:
 
 Unlike tuple values, individual collection values must be _either_ linear or associative.
 
-Valid keys are [identifiers](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
+Valid keys are [names](#naming), [strings](#strings), whole numbers and [symbols](#symbols).
 
 An array is simply a collection of unnamed values, implicitly assigned 0-indexed numeric keys.
 
