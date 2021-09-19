@@ -659,7 +659,7 @@ Alternatively, a collection type could simply be a [protocol](https://en.wikiped
 
 ### Generics
 
-Generics work as expected.
+Generics generally work as expected.
 
 ```lua
 #box<#type>: [
