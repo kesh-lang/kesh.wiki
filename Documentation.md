@@ -474,7 +474,7 @@ black-knight.speak()
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
 
-The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this.
 
 ```lua
 traditional: if (age < 13) {
@@ -531,7 +531,7 @@ true and false
 true or false
 ```
 
-Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The existential operator makes this easy.
+Operands must evaluate to `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator makes this easy.
 
 ### Existential
 
