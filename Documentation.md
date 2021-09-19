@@ -16,7 +16,7 @@ Values may be named using the `:` operator.
 answer: 42
 ```
 
-Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. The name is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
+Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. This is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
 Names are defined within [blocks](#blocks) or [composite data type](#composite-data-types) literals.
 
