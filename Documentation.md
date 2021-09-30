@@ -802,7 +802,7 @@ r`(?im)^[a-z]+$`  -- leading mode modifier
 r('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-[Tagged string literal](#tagged) are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
+[Tagged string literals](#tagged) are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
 
 ```lua
 hours: r'1[0-2]|0?[1-9]'
