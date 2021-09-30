@@ -724,7 +724,7 @@ The primitive types are (also) collections with fields.
 
 #### Type conversion
 
-In fact, they are [functions](#function) performing type conversion.
+In fact, they are [functions](#functions) performing type conversion.
 
 ```lua
 boolean: #boolean 42   --> true
