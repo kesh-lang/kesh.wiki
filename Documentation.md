@@ -319,7 +319,7 @@ person: [
 
 #### Tagged collections
 
-Similar to [tagged string literals](#tagged), a collection literal may be tagged to create new kinds of collections.
+Similar to [tagged string literals](#tagged), a collection literal may be tagged to support other kinds of collections.
 
 **kesh** supports all of ECMAScript's collections – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
