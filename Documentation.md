@@ -367,13 +367,13 @@ person.foo.bar
 
 ### Unpacking
 
-A [tuple](#tuples) or a [collection](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
+[Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
 Tuple values are unpacked by name if the tuple has a value of that name, otherwise by index.
 
 ```lua
 (lat, lon): position
-(name, age): ('Joe', 27)
+(name, age): ("Joe", 27)
 ```
 
 Collection values are unpacked by index by default (as an array). Named values are unpacked using [shorthand names](#shorthand-names).
