@@ -173,11 +173,11 @@ An array is simply a collection of unnamed values, implicitly assigned 0-indexed
 ```lua
 numbers: [1, 2, 3]  -- array
 
-joe: [ name: 'Joe', age: 27 ]  -- object
+joe: [ name: "Joe", age: 27 ]  -- object
 
 people: [  -- an array of objects
-    [ name: 'Joe', age: 27 ]
-    [ name: 'Jane', age: 30 ]
+    [ name: "Joe", age: 27 ]
+    [ name: "Jane", age: 30 ]
 ]
 ```
 
@@ -185,7 +185,7 @@ The two may be mixed, as long as linear values and associative values are consec
 
 ```lua
 people: [ joe, jane, processed: true ]  -- an array with a named field
-group:  [ name: 'Friends', joe, jane ]  -- an object with linear values
+group:  [ name: "Friends", joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
@@ -209,7 +209,7 @@ human: primate [
 ]
 
 joe: human [
-    name: 'Joe'
+    name: "Joe"
 ]
 --> [ name: 'Joe', tail: false, walks: true, talks: true ]
 ```
@@ -235,11 +235,11 @@ person: (spec) -> {
 }
 
 joe: person [
-    name: 'Joe'
+    name: "Joe"
 ]
 
-joe.say 'Hi!'
---> "Joe says: Hi!"
+joe.say "Hi!"
+--> 'Joe says: Hi!'
 ```
 
 #### Concatenation
@@ -252,7 +252,7 @@ This is achieved by using the [spread operator](#spread-and-rest) to copy all en
 joe: [
     primate...
     human...
-    name: 'Joe'
+    name: "Joe"
 ]
 ```
 
@@ -261,9 +261,9 @@ joe: [
 Similarly, collections may be copied and changed with the [spread operator](#spread-and-rest).
 
 ```lua
-joe-updated: [ joe..., name: 'Joey' ]  -- object
+joe-updated: [ joe..., name: "Joey" ]  -- object
 
-people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
+people-updated: [ people..., [ name: "Jimmy", age: 12 ] ]  -- array
 ```
 
 #### Shorthand names
@@ -271,7 +271,7 @@ people-updated: [ people..., [ name: 'Jimmy', age: 12 ] ]  -- array
 Shorthand names allow the creation of fields from existing named values without having to repeat the name.
 
 ```lua
-name: 'Joe'
+name: "Joe"
 age: 27
 person: [ :name, :age ]  -- syntax sugar for [ name: name, age: age ]
 ```
@@ -282,7 +282,7 @@ Using a [symbol](#symbols) as a field's key will make the field [non-enumerable]
 
 ```lua
 person: [
-    name: 'Joe'
+    name: "Joe"
     @cool: true
 ]
 
@@ -307,8 +307,8 @@ This allows secret [symbols](#symbols) to be used as keys. To [access](#field-ac
 secret: @('hidden talent')  -- secret symbol
 
 person: [
-    name: 'Joe'
-    { secret }: 'I can moonwalk!'
+    name: "Joe"
+    { secret }: "I can moonwalk!"
 ]
 ```
 
@@ -382,7 +382,7 @@ The definition of a function's parameters is always a tuple, [unpacking](#unpack
 sum: (a, b) -> a + b
 
 greet: (person) -> {
-    greeting: 'Hey' if person.friend else 'Hello'
+    greeting: "Hey" if person.friend else "Hello"
     "{ greeting }, { person.name }!"
 }
 ```
@@ -397,7 +397,7 @@ sum(32, 10)  -- conceptually: sum (32, 10)
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: [ name: 'Joe', friend: true ]
+joe: [ name: "Joe", friend: true ]
 
 greet joe  -- equivalent to: greet(joe)
 --> 'Hey, Joe!'
@@ -431,7 +431,7 @@ Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/
 
 ```lua
 person: [
-    name: 'Joe'
+    name: "Joe"
     speak: () => "Hi, I'm { this.name }."
 ]
 ```
@@ -456,7 +456,7 @@ sum(1, 2, 3)
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [ collection..., name: 'invincible' ]  -- concatenation with the spread operator
+invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation with the spread operator
 
 favorite-color: (color) -> (collection) -> [ collection..., :color ]  -- currying
 
@@ -468,8 +468,8 @@ logged: (function) => (...arguments) -> {  -- variadic parameters with the rest 
 
 ```lua
 black-knight: invincible favorite-color('blue') [
-    name: 'The Black Knight'
-    color: 'black'
+    name: "The Black Knight"
+    color: "black"
     speak: logged () => "I'm { this.name }!"
 ]
 
@@ -556,7 +556,7 @@ if page.title? and page.author? { … }
 When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
 
 ```lua
-title: page.title ? 'Default title'
+title: page.title ? "Default title"
 ```
 
 ### Spread and rest
@@ -605,7 +605,7 @@ joe: #person
 It's possible to assign a type, then a value, in one go.
 
 ```lua
-joe: #person: [ name: 'Joe', age: 27 ]
+joe: #person: [ name: "Joe", age: 27 ]
 ```
 
 ### Type assertion
@@ -633,7 +633,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
     name: #string
 ]
 
-joe: #human [ name: 'Joe' ]
+joe: #human [ name: "Joe" ]
 
 joe of #human    --> true
 joe of #primate  --> true
@@ -734,7 +734,7 @@ The `import` function imports another module's exported values.
 -- file: seeker.kesh
 (query): import 'oracle.kesh'
 
-query 'What is the answer to the ultimate question of life, the universe, and everything?'
+query "What is the answer to the ultimate question of life, the universe, and everything?"
 --> 42
 ```
 
@@ -750,7 +750,7 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
     has-friends: `'friends' in person`
     
     ```
-    let message: string = 'Hello, world!';
+    let message: string = "Hello, world!";
     console.log(message);
     ```
 ```
@@ -821,8 +821,8 @@ set mutable: true
 Collection fields may also be marked as variable, and redefined using dot notation.
 
 ```lua
-joe: [ var name: 'Joe', age: 27 ]
-set joe.name: 'Joseph'
+joe: [ var name: "Joe", age: 27 ]
+set joe.name: "Joseph"
 ```
 
 #### Mutable collections
@@ -830,9 +830,9 @@ set joe.name: 'Joseph'
 The entire collection may be marked as mutable with the `*` unary operator.
 
 ```lua
-joe: *[ name: 'Joe', age: 27 ]
-set joe.name: 'Joseph'
-set joe.nickname: 'Joe'
+joe: *[ name: "Joe", age: 27 ]
+set joe.name: "Joseph"
+set joe.nickname: "Joe"
 ```
 
 ### Globals
