@@ -291,7 +291,7 @@ person: [
     @cool: true
 ]
 
-Object.keys(person)
+#collection.keys person
 --> ['name']
 ```
 
@@ -712,14 +712,15 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
-### Primitive types
+### Built-in types
 
-The primitive types are (also) collections with fields.
+The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
 #number.max-safe-integer       --> 9007199254740991
 #string.fromCharCode(72, 105)  --> 'Hi'
 #symbol.for('size')            --> @size
+#collection.values(joe)        --> ['Joe', 27]
 ```
 
 #### Type conversion
@@ -727,10 +728,11 @@ The primitive types are (also) collections with fields.
 In fact, they are [functions](#functions) performing type conversion.
 
 ```lua
-boolean: #boolean 42   --> true
-number:  #number '42'  --> 42
-string:  #string 42    --> '42'
-symbol:  #symbol 42    --> @('42')
+boolean:    #boolean 42     --> true
+number:     #number '42'    --> 42
+string:     #string 42      --> '42'
+symbol:     #symbol 42      --> @('42')
+collection: #collection 42  --> #number[ 42 ]
 ```
 
 ## Modules
