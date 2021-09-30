@@ -720,6 +720,7 @@ The built-in data types are (also) collections with constants and helper functio
 #number.max-safe-integer       --> 9007199254740991
 #string.fromCharCode(72, 105)  --> 'Hi'
 #symbol.for('size')            --> @size
+#tuple.names(position)         --> ['lat', 'lon']
 #collection.values(joe)        --> ['Joe', 27]
 ```
 
@@ -732,6 +733,7 @@ boolean:    #boolean 42     --> true
 number:     #number '42'    --> 42
 string:     #string 42      --> '42'
 symbol:     #symbol 42      --> @('42')
+tuple:      #tuple 42       --> 42
 collection: #collection 42  --> #number[ 42 ]
 ```
 
