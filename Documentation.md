@@ -319,9 +319,9 @@ person: [
 
 #### Tagged collections
 
-Similar to [tagged string literals](#tagged), a collection literal may be tagged to support other kinds of collections.
+A collection literal may be tagged to enable other kinds of collections, similar to [tagged string literals](#tagged).
 
-**kesh** supports all of ECMAScript's collections – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
+All of ECMAScript's collections are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
 ```lua
 players: set[joe, jane]
