@@ -46,7 +46,7 @@
   + [Special types](https://github.com/kesh-lang/kesh/wiki/Documentation#special-types)
     - [Anything](https://github.com/kesh-lang/kesh/wiki/Documentation#anything)
     - [Nothing](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing)
-  + [Primitive types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-types)
+  + [Built-in types](https://github.com/kesh-lang/kesh/wiki/Documentation#built-in-types)
     - [Type conversion](https://github.com/kesh-lang/kesh/wiki/Documentation#type-conversion)
 * [Modules](https://github.com/kesh-lang/kesh/wiki/Documentation#modules)
   + [Exports](https://github.com/kesh-lang/kesh/wiki/Documentation#exports)
