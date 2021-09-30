@@ -712,9 +712,19 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
-### Type conversion
+### Primitive types
 
-To cast a value to a primitive data type, simply apply the type to the value as if it was a function.
+The primitive types `#number`, `#string` and `#symbol` are (also) collections with fields.
+
+```lua
+#number.max-safe-integer
+#string.fromCharCode(52, 50)
+#symbol.for('size')
+```
+
+#### Type conversion
+
+In fact, they are [functions](#function) performing type conversion.
 
 ```lua
 boolean: #boolean 42   --> true
