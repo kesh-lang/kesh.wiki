@@ -777,7 +777,7 @@ Untagged code literals are evaluated as TypeScript/JavaScript.
     has-friends: `'friends' in person`
     
     ```
-    let message: string = "Hello, world!";
+    let message: string = 'Hello, world!';
     console.log(message);
     ```
 ```
