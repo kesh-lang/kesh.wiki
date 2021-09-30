@@ -714,7 +714,7 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 
 ### Primitive types
 
-The primitive types `#number`, `#string` and `#symbol` are (also) collections with fields.
+The primitive types are (also) collections with fields.
 
 ```lua
 #number.max-safe-integer
