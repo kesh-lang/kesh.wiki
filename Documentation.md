@@ -717,9 +717,9 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The primitive types are (also) collections with fields.
 
 ```lua
-#number.max-safe-integer
-#string.fromCharCode(52, 50)
-#symbol.for('size')
+#number.max-safe-integer       --> 9007199254740991
+#string.fromCharCode(72, 105)  --> 'Hi'
+#symbol.for('size')            --> @size
 ```
 
 #### Type conversion
