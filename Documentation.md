@@ -773,6 +773,8 @@ query "What is the answer to the ultimate question of life, the universe, and ev
 
 Compiled programming languages can be embedded within **kesh** using code literals (` `` `).
 
+Tagged code literals (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
+
 ### TypeScript
 
 Untagged code literals are evaluated as TypeScript/JavaScript.
@@ -786,13 +788,11 @@ Untagged code literals are evaluated as TypeScript/JavaScript.
     ```
 ```
 
-[Tagged](#tagged) code literals (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
-
 ### Regular expressions
 
 [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within `r` tagged code or string literals.
 
-[Tagged code literals](#embedded-languages) compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
+Tagged code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
 r`(?im)^[a-z]+$`  -- leading mode modifier
