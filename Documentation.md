@@ -372,7 +372,7 @@ person.foo.bar
 Tuple values are unpacked by name if the tuple has a value of that name, otherwise by index.
 
 ```lua
-(lat, lon): position
+(lon, lat): position
 (name, age): ("Joe", 27)
 ```
 
