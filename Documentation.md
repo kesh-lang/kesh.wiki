@@ -317,6 +317,20 @@ person: [
 ]
 ```
 
+#### Tagged collections
+
+Similar to [tagged string literals](#tagged), a collection literal may be tagged to create new kinds of collections.
+
+**kesh** supports all of ECMAScript's collections – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
+
+```lua
+players: set[joe, jane]
+points: map[
+    { joe }: 32
+    { jane }: 10
+]
+```
+
 ### Field access
 
 A tuple or collection's values may be accessed using dot notation.
