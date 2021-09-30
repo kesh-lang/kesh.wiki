@@ -78,7 +78,7 @@ Double-quoted strings support escape sequences and interpolation.
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string.
 
 ```lua
-answer: "The answer is { 35 + 7 }"  --> 'The answer is 42'
+answer: "The answer is { 32 + 10 }"  --> 'The answer is 42'
 greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
 ```
 
@@ -390,7 +390,7 @@ greet: (person) -> {
 ### Application
 
 ```lua
-sum(35, 7)  -- conceptually: sum (35, 7)
+sum(32, 10)  -- conceptually: sum (32, 10)
 --> 42
 ```
 
