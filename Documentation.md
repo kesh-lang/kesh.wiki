@@ -291,7 +291,7 @@ person: [
     @cool: true
 ]
 
-object.keys(person)
+Object.keys(person)
 --> ['name']
 ```
 
