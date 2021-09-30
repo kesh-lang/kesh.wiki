@@ -780,8 +780,6 @@ Tagged code literals (combined with [extensions](#extensions)) enable the embedd
 Untagged code literals are evaluated as TypeScript/JavaScript.
 
 ```lua
-    has-friends: `'friends' in person`
-    
     ```
     let message: string = 'Hello, world!';
     console.log(message);
