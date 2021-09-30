@@ -69,9 +69,9 @@ Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_
 
 ### Strings
 
-Single-quoted strings are literal (raw) strings.
+Single-quoted string literals are raw strings.
 
-Double-quoted strings support escape sequences and [interpolation](#interpolation).
+Double-quoted string literals support escape sequences and [interpolation](#interpolation).
 
 ```lua
 single: 'raw string'
@@ -80,23 +80,11 @@ double: "\"escaped\" string"
 
 #### Interpolation
 
-Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string.
+Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string literal.
 
 ```lua
 answer: "The answer is { 32 + 10 }"  --> 'The answer is 42'
 greeting: "Hey, { joe.name }!"      --> 'Hey, Joe!'
-```
-
-#### Multiline
-
-Multiline single- and double-quoted strings follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
-
-```lua
-hello: '''
-       Hello,
-       world!
-     '''
---> '  Hello,\n  world!\n'
 ```
 
 #### Tagged
@@ -107,6 +95,20 @@ For example, the function `raw` may be used to create a string with interpolatio
 
 ```python
 path: raw"C:\Users\{ username }\Documents"
+```
+
+See also [embedded languages](#embedded-languages) and [regular expressions](#regular-expressions).
+
+#### Multiline
+
+Multiline single- and double-quoted string literals follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
+
+```lua
+hello: '''
+       Hello,
+       world!
+     '''
+--> '  Hello,\n  world!\n'
 ```
 
 ### Symbols
@@ -745,11 +747,11 @@ query "What is the answer to the ultimate question of life, the universe, and ev
 
 ## Embedded languages
 
-Backticks enable compiled programming languages to be embedded within **kesh**.
+Compiled programming languages can be embedded within **kesh** using code literals (` `` `).
 
 ### TypeScript
 
-Code within backticks is evaluated as TypeScript/JavaScript by default.
+Untagged code literals are evaluated as TypeScript/JavaScript.
 
 ```lua
     has-friends: `'friends' in person`
@@ -760,13 +762,13 @@ Code within backticks is evaluated as TypeScript/JavaScript by default.
     ```
 ```
 
-[Tagged](#tagged) backticks (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
+[Tagged](#tagged) code literals (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
 
 ### Regular expressions
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within backticks or strings tagged with `r`.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are [XRegExp](https://github.com/slevithan/XRegExp) expressions within `r` tagged code or string literals.
 
-Backticks compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
+[Tagged code literals](#embedded-languages) compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
 r`(?im)^[a-z]+$`  -- leading mode modifier
@@ -776,7 +778,7 @@ r`(?im)^[a-z]+$`  -- leading mode modifier
 r('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-Tagged [strings](#strings) are more feature rich, but require the `XRegExp` module to be automatically [imported](#imports) at runtime.
+[Tagged string literal](#tagged) are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
 
 ```lua
 hours: r'1[0-2]|0?[1-9]'
