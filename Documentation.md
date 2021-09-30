@@ -572,7 +572,7 @@ When used as a binary operator, it functions as the [nullish coalescing operator
 title: page.title ? "Default title"
 ```
 
-When used as a unary operator _after_ a value, it evaluates to `false` if it evaluates to `#none`, and `true` for any other value.
+When used as a unary operator _after_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
 if page.title? and page.author? { … }
