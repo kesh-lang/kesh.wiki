@@ -326,8 +326,8 @@ All of ECMAScript's collections are supported – [indexed](https://developer.mo
 ```lua
 players: set[joe, jane]
 points: map[
-    { joe }: 32
-    { jane }: 10
+    [joe, 32]
+    [jane, 10]
 ]
 ```
 
