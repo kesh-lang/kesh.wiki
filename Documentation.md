@@ -30,16 +30,20 @@ A block is a sequence of expressions with lexical scoping and shadowing of names
 
 It evaluates to the value of its last evaluated expression.
 
-For example, a block can be used to produce a value inside a temporary local scope.
-
 ```lua
-a: 1
-
-answer: {
+{
     a: 35
     b: 7
     a + b
 }
+--> 42
+```
+
+For example, a block can be used to produce a value inside a temporary local scope.
+
+```lua
+a: 1
+answer: { a: 35, b: 7, a + b }
 
 answer  --> 42
 a       --> 1
