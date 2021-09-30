@@ -104,11 +104,9 @@ See also [embedded languages](#embedded-languages) and [regular expressions](#re
 Multiline single- and double-quoted string literals follow the syntax rules of [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
 
 ```lua
-hello: '''
-       Hello,
-       world!
-     '''
---> '  Hello,\n  world!\n'
+hello: '''Hello,
+          world!'''
+--> 'Hello,\nworld!'
 ```
 
 ### Symbols
