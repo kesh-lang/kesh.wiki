@@ -564,18 +564,18 @@ Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://dev
 
 ### Existential
 
-`?` is the [existential operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
+`?` is the existential operator.
 
-When used as a unary operator _behind_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
-
-```lua
-if page.title? and page.author? { … }
-```
-
-When used as a binary operator, it provides a default value in case the left operand evaluates to `#none`.
+When used as a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
 
 ```lua
 title: page.title ? "Default title"
+```
+
+When used as a unary operator _behind_ a value, it evaluates to `false` if it evaluates to `#none`, and `true` for any other value.
+
+```lua
+if page.title? and page.author? { … }
 ```
 
 ### Spread and rest
