@@ -677,7 +677,7 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ### Generics
 
-Generics generally work as expected, using parens `(#t)` instead of angle brackets `<#t>`.
+Generics generally work as expected, using parens `(#type)` instead of angle brackets `<#type>`.
 
 ```lua
 #box(#type): [
@@ -687,9 +687,9 @@ Generics generally work as expected, using parens `(#t)` instead of angle bracke
 number: #box(#number): [ contents: 42 ]
 string: #box(#string): [ contents: 'hello' ]
 
-#identity(#type): (x: #type) -> #type
+#identity(#t): (x: #t) -> #t
 
-identity: (#type)(x: #type) -> #type { x }
+identity: (#t)(x: #t) -> #t { x }
 number-id: #identity(#number): identity
 
 number-id 42  --> 42
