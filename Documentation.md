@@ -71,7 +71,12 @@ Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_
 
 Single-quoted strings are literal (raw) strings.
 
-Double-quoted strings support escape sequences and interpolation.
+Double-quoted strings support escape sequences and [interpolation](#interpolation).
+
+```lua
+single: 'raw string'
+double: "\"escaped\" string"
+```
 
 #### Interpolation
 
