@@ -32,8 +32,8 @@ It evaluates to the value of its last evaluated expression.
 
 ```lua
 {
-    a: 35
-    b: 7
+    a: 32
+    b: 10
     a + b
 }
 --> 42
@@ -43,7 +43,7 @@ For example, a block can be used to produce a value inside a temporary local sco
 
 ```lua
 a: 1
-answer: { a: 35, b: 7, a + b }
+answer: { a: 32, b: 10, a + b }
 
 answer  --> 42
 a       --> 1
