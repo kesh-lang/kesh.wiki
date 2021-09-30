@@ -101,7 +101,7 @@ hello: '''
 
 #### Tagged
 
-Strings may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
+String literals may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
 
 For example, the function `raw` may be used to create a string with interpolation but without escape sequences.
 
