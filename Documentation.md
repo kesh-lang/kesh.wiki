@@ -661,9 +661,7 @@ joe of #primate  --> true
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
 
 ```lua
-#string-array: [
-    #number: #string
-]
+#string-array: [ #number: #string ]
 ```
 
 ### Protocols
