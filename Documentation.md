@@ -792,7 +792,7 @@ Untagged code literals are evaluated as TypeScript/JavaScript.
 
 [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within `r` tagged code or string literals.
 
-Tagged code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
+Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
 r`(?im)^[a-z]+$`  -- leading mode modifier
@@ -802,7 +802,7 @@ r`(?im)^[a-z]+$`  -- leading mode modifier
 r('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-[Tagged string literals](#tagged) are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
+String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
 
 ```lua
 hours: r'1[0-2]|0?[1-9]'
