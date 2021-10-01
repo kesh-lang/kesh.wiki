@@ -163,7 +163,7 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
 
-Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](https://github.com/tc39/proposal-record-tuple), they would be value types.
+Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](https://github.com/tc39/proposal-record-tuple), they would have value semantics.
 
 ### Collections
 
