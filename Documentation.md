@@ -129,8 +129,6 @@ There are two composite data types:
 - [Tuples](#tuples)
 - [Collections](#collections)
 
-Due to the underlying ECMAScript runtime, composite data types are reference types.
-
 ### Tuples
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
@@ -165,6 +163,8 @@ As the example shows, a tuple can be _both_ linear and associative at the same t
 
 Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
 
+Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](https://github.com/tc39/proposal-record-tuple), they would be value types.
+
 ### Collections
 
 Collection is a more advanced data structure representing linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
@@ -194,7 +194,7 @@ group:  [ name: "Friends", joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
-As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection.
+As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
 
 #### Delegation
 
