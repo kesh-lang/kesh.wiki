@@ -838,10 +838,10 @@ The `mutation` directive allows block names to be redefined and collections to b
 
 #### Block names
 
-Names in lexical scope may be marked as variable with `var` and redefined with `set`.
+Names in lexical scope may be marked as variable with `let` and redefined with `set`.
 
 ```lua
-var mutable: #boolean
+let mutable: #boolean
 set mutable: true
 ```
 
@@ -850,7 +850,7 @@ set mutable: true
 Collection fields may also be marked as variable, and redefined using dot notation.
 
 ```lua
-joe: [ var name: "Joe", age: 27 ]
+joe: [ let name: "Joe", age: 27 ]
 set joe.name: "Joseph"
 ```
 
