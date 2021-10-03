@@ -244,14 +244,13 @@ This technique doesn't use prototypal inheritance, and allows fine grained contr
 It also avoids the problematic [`this`](#heavy-functions).
 
 ```lua
-person: (spec) -> {
+person: (spec) ->
     name: spec.name
     man: human(spec)  -- private field (composition)
     
     say: (words) -> man.talk "{ name } says: { words }"
     
     [ :name, :say ]  -- public fields (shorthand names)
-}
 
 joe: person [
     name: "Joe"
@@ -414,10 +413,9 @@ The definition of a function's parameters is always a tuple, [unpacking](#unpack
 ```lua
 sum: (a, b) -> a + b
 
-greet: (person) -> {
+greet: (person) ->
     greeting: "Hey" if person.friend else "Hello"
     "{ greeting }, { person.name }!"
-}
 ```
 
 ### Application
@@ -459,9 +457,8 @@ diff  --> 58
 The `*` symbol indicates that a function has side effects. It will not implicitly return its last evaluated expression.
 
 ```lua
-big-red-button: () -> *{
+big-red-button: () -> *
     missile.launch()
-}
 ```
 
 The [`return`](#return) keyword should be used to explicitly return a value.
@@ -490,7 +487,7 @@ The compiler should warn when using a heavy function in a way that may cause pro
 [Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
 
 ```lua
-sum: (...numbers) -> { numbers.reduce (acc, num) -> acc + num }
+sum: (...numbers) -> numbers.reduce (acc, num) -> acc + num
 
 sum(1, 2, 3)
 --> 6
@@ -505,10 +502,9 @@ invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenat
 
 favorite-color: (color) -> (collection) -> [ collection..., :color ]  -- currying
 
-logged: (function) => (...arguments) -> {  -- variadic parameters with the rest operator
-    -- perform logging here
+logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
+    -- todo: perform logging
     function.apply(this, arguments...)  -- function application with the spread operator
-}
 ```
 
 ```lua
@@ -532,15 +528,12 @@ Conditionals are either the traditional `if…then…else…` construct or the t
 The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this.
 
 ```lua
-traditional: if age < 13 {
+traditional: if age < 13 ->
     'kid'
-}
-else if age < 20 {
+else if age < 20 ->
     'teenager'
-}
-else {
+else ->
     'adult'
-}
 
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
@@ -601,7 +594,7 @@ title: page.title ? "Default title"
 When used as a unary operator _after_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
-if page.title? and page.author? { … }
+if page.title? and page.author? -> …
 ```
 
 ### Spread and rest
@@ -610,7 +603,7 @@ if page.title? and page.author? { … }
 
 ```lua
 spread: [ items..., item ]
-rest: (...arguments) -> {}
+rest: (...arguments) -> print arguments
 ```
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only, and a function's rest parameter produces an array collection, not a tuple.
@@ -909,10 +902,9 @@ The `return` directive enables the `return` keyword for explicit or early termin
 ```lua
 #kesh 2021 + return
 
-sqrt: (number) -> {
-    if number < 0 { return }
+sqrt: (number) ->
+    if number < 0 -> return
     -- calculate the square root of number
-}
 ```
 
 ### Functional programming
