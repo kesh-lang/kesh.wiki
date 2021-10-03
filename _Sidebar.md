@@ -26,6 +26,7 @@
 * [Functions](https://github.com/kesh-lang/kesh/wiki/Documentation#functions)
   + [Application](https://github.com/kesh-lang/kesh/wiki/Documentation#application)
   + [Multiple return values](https://github.com/kesh-lang/kesh/wiki/Documentation#multiple-return-values)
+  + [Side-effecting functions](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions)
   + [Heavy functions](https://github.com/kesh-lang/kesh/wiki/Documentation#heavy-functions)
   + [Variadic functions](https://github.com/kesh-lang/kesh/wiki/Documentation#variadic-functions)
   + [Modifiers](https://github.com/kesh-lang/kesh/wiki/Documentation#modifiers)
