@@ -454,7 +454,7 @@ diff  --> 58
 
 ### Side-effecting functions
 
-The `*` symbol indicates that a function has side effects. It will not implicitly return its last evaluated expression.
+The `*` symbol indicates that a function has side effects. It will _not_ implicitly return its last evaluated expression.
 
 ```lua
 big-red-button: () -> *
