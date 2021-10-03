@@ -890,7 +890,7 @@ answer
 
 ### Return
 
-The `return` directive enables the `return` keyword for early termination of [functions](#functions).
+The `return` directive enables the `return` keyword for explicit or early termination of [functions](#functions).
 
 ```lua
 #kesh 2021 + return
