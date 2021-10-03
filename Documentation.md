@@ -440,13 +440,25 @@ sum   --> 142
 diff  --> 58
 ```
 
+### Side-effecting functions
+
+The `*` symbol indicates that a function has side effects. It will not implicitly return its last evaluated expression.
+
+```lua
+big-red-button: () -> *{
+    missile.launch()
+}
+```
+
+The [`return`](#return) keyword should be used to explicitly return a value.
+
 ### Heavy functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
-To prevent this(…), lightweight functions (`->`) have no binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
+To prevent headache, lightweight functions (`->`) have no binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
 
-Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are most often used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
+Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are mainly used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
 
 ```lua
 person: [
