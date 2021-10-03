@@ -54,6 +54,20 @@ This example is itself a block.
 
 Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
+### Bracketless
+
+Blocks can also be entered using the `->` symbol and indentation.
+
+```lua
+answer: ->
+    a: 32
+    b: 10
+    a + b
+
+answer
+--> 42
+```
+
 ## Primitive data types
 
 There are four primitive data types:
