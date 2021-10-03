@@ -56,7 +56,7 @@ Blocks are used for [string interpolation](#interpolation), [computed keys](#com
 
 ### Bracketless
 
-Blocks can also be entered using the `->` symbol and indentation.
+Blocks can also be written without brackets, using the `->` symbol and indentation.
 
 ```lua
 answer: ->
