@@ -4,6 +4,7 @@
 * [Values](https://github.com/kesh-lang/kesh/wiki/Documentation#values)
 * [Naming](https://github.com/kesh-lang/kesh/wiki/Documentation#naming)
 * [Blocks](https://github.com/kesh-lang/kesh/wiki/Documentation#blocks)
+  + [Bracketless](https://github.com/kesh-lang/kesh/wiki/Documentation#bracketless)
 * [Primitive data types](https://github.com/kesh-lang/kesh/wiki/Documentation#primitive-data-types)
   + [Strings](https://github.com/kesh-lang/kesh/wiki/Documentation#strings)
     - [Interpolation](https://github.com/kesh-lang/kesh/wiki/Documentation#interpolation)
