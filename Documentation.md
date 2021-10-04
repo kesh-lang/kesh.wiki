@@ -459,6 +459,17 @@ sum   --> 142
 diff  --> 58
 ```
 
+### Side-effecting functions
+
+The `*` symbol can be used to indicate that a function has side effects.
+
+```lua
+big-red-button: () *->
+    missile.launch()
+```
+
+A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](#return) keyword may be used.
+
 ### Heavy functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
@@ -477,17 +488,6 @@ person: [
 All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](#globals).
 
 The compiler should warn when using a heavy function in a way that may cause problems.
-
-### Side-effecting functions
-
-The `*` symbol can be used to indicate that a function has side effects.
-
-```lua
-big-red-button: () *->
-    missile.launch()
-```
-
-A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](#return) keyword may be used.
 
 ### Variadic functions
 
