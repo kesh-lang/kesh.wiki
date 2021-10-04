@@ -605,7 +605,7 @@ When used as a unary operator _after_ a value, it evaluates to `false` if the va
 
 ```lua
 if page.title? and page.author?
-    -- …
+    -- page has title and author
 ```
 
 ### Spread and rest
