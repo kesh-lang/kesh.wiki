@@ -67,6 +67,7 @@
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Documentation#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Documentation#pipe-operator)
 * [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
+* [Reserved words](https://github.com/kesh-lang/kesh/wiki/Documentation#reserved-words)
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
