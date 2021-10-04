@@ -476,7 +476,7 @@ The compiler should warn when using a heavy function in a way that may cause pro
 The `*` symbol can be used to indicate that a function has side effects.
 
 ```lua
-big-red-button: () -> *
+big-red-button: () *->
     missile.launch()
 ```
 
