@@ -306,7 +306,7 @@ person: [
     @cool: true
 ]
 
-#collection.keys person
+collection.keys person
 --> ['name']
 ```
 
