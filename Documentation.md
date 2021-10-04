@@ -945,4 +945,11 @@ Compiler warnings may be silenced using a comment containing `#hush`.
 noisy code  -- #hush
 ```
 
+## Reserved words
+
+List of reserved words in **kesh**:
+
+```lua
+```
+
 <sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
