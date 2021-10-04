@@ -461,7 +461,7 @@ diff  --> 58
 
 ### Side-effecting functions
 
-The `*` symbol can be used to indicate that a function has side effects.
+Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with `*->`.
 
 ```lua
 big-red-button: () *->
