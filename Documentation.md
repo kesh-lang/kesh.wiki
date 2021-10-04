@@ -1,5 +1,7 @@
 **kesh** is what JavaScript might have looked like if it was designed today, without its historical baggage.
 
+<sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
+
 ## Expressions
 
 Everything is an expression.
@@ -951,5 +953,3 @@ List of reserved words in **kesh**:
 
 ```lua
 ```
-
-<sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
