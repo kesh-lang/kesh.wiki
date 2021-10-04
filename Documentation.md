@@ -473,14 +473,14 @@ The compiler should warn when using a heavy function in a way that may cause pro
 
 ### Side-effecting functions
 
-The `*` symbol indicates that a function has side effects. It will _not_ implicitly return its last evaluated expression.
+The `*` symbol can be used to indicate that a function has side effects.
 
 ```lua
 big-red-button: () -> *
     missile.launch()
 ```
 
-The [`return`](#return) keyword should be used to explicitly return a value.
+A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](#return) keyword may be used.
 
 ### Variadic functions
 
