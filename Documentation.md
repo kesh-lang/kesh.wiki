@@ -58,10 +58,10 @@ Blocks are used for [string interpolation](#interpolation), [computed keys](#com
 
 ### Bracketless
 
-Blocks can also be written without brackets, using the `->` symbol and indentation.
+Blocks can also be written without brackets, using only indentation.
 
 ```lua
-answer: ->
+answer:
     a: 32
     b: 10
     a + b
@@ -535,12 +535,15 @@ Conditionals are either the traditional `if…then…else…` construct or the t
 The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this.
 
 ```lua
-traditional: if age < 13 ->
+traditional: if age < 13 {
     'kid'
-else if age < 20 ->
+}
+else if age < 20 {
     'teenager'
-else ->
+}
+else {
     'adult'
+}
 
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
@@ -601,7 +604,9 @@ title: page.title ? "Default title"
 When used as a unary operator _after_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
-if page.title? and page.author? -> …
+if page.title? and page.author? {
+    -- …
+}
 ```
 
 ### Spread and rest
@@ -910,7 +915,7 @@ The `return` directive enables the `return` keyword for explicit or early termin
 #kesh 2021 + return
 
 sqrt: (number) ->
-    if number < 0 -> return
+    if number < 0 { return }
     -- calculate the square root of number
 ```
 
