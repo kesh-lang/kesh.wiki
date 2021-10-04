@@ -339,7 +339,12 @@ A collection literal may be tagged to enable other kinds of collections, similar
 All of ECMAScript's collections are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
 ```lua
-players: set[joe, jane]
+people: array[joe, jane]
+
+players: set[]
+players.add joe
+players.add jane
+
 points: map[
     [joe, 32]
     [jane, 10]
