@@ -206,7 +206,7 @@ The two may be mixed, as long as linear values and associative values are consec
 
 ```lua
 people: [ joe, jane, processed: true ]  -- an array with a named field
-group:  [ name: "Friends", joe, jane ]  -- an object with linear values
+group:  [ name: 'friends', joe, jane ]  -- an object with linear values
 array-like: [ length: 2, joe, jane ]    -- an array-like object
 ```
 
@@ -339,8 +339,6 @@ A collection literal may be tagged to enable other kinds of collections, similar
 All of ECMAScript's collections are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
 ```lua
-people: array[joe, jane]
-
 players: set[]
 players.add joe
 players.add jane
@@ -349,6 +347,8 @@ points: map[
     [joe, 32]
     [jane, 10]
 ]
+
+people: array[joe, jane]
 ```
 
 ### Field access
@@ -396,11 +396,16 @@ Tuple values are unpacked by name if the tuple has a value of that name, otherwi
 (name, age): ("Joe", 27)
 ```
 
-Collection values are unpacked by index by default (as an array). Named values are unpacked using [shorthand names](#shorthand-names).
+Collection values are unpacked by key.
 
 ```lua
-[one, two, ...rest]: [1, 2, 3, 4]
-[ :name, :age, ...rest ]: person
+[name, age, ...rest ]: person
+```
+
+Array values can be unpacked to a [tagged collection](#tagged-collection).
+
+```lua
+array[one, two, ...rest]: [1, 2, 3, 4]
 ```
 
 Named values may also be renamed with the `as` keyword.
