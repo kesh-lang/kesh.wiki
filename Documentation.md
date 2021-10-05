@@ -324,7 +324,7 @@ Similarly, collections may be copied and changed with the [spread operator](#spr
 ```lua
 joe-updated: [ joe..., name: "Joey" ]  -- object
 
-people-updated: [ people..., [ name: "Jimmy", age: 12 ] ]  -- array
+people-updated: array[ people..., [ name: "Jimmy", age: 12 ] ]
 ```
 
 #### Hidden fields
