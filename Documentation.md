@@ -183,34 +183,75 @@ Due to the underlying ECMAScript runtime, tuples are reference types.
 
 ### Collections
 
-Collection is a more advanced data structure representing linear ([array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array)) and associative ([object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)) values.
+Collection (`[]`) is a more advanced data structure for holding keyed and indexed values.
 
 Unlike tuple values, individual collection values must be _either_ linear or associative.
 
-Valid keys are [names](https://github.com/kesh-lang/na#names), [strings](#strings), whole [numbers](https://github.com/kesh-lang/na#numbers) and [symbols](#symbols).
+#### Objects
 
-An array is simply a collection of unnamed values, implicitly assigned 0-indexed numeric keys.
+The default collection type is equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
+
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
 ```lua
-numbers: [1, 2, 3]  -- array
+joe:  [ name: "Joe", age: 27 ]
+jane: [ name: "Jane", age: 30 ]
+```
 
-joe: [ name: "Joe", age: 27 ]  -- object
+If no key is specified, and the value is provided by an identifier, that identifier's name is used as the value's key.
 
-people: [  -- an array of objects
-    [ name: "Joe", age: 27 ]
-    [ name: "Jane", age: 30 ]
+```lua
+people: [joe, jane]
+--> [joe: joe, jane: jane]
+```
+
+As in ECMAScript, [arrays](#arrays) are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
+
+Due to the underlying ECMAScript runtime, name and number keys are stored as strings.
+
+#### Arrays
+
+Similar to [tagged string literals](#tagged), the `[]` literal can be extended to support a wide range of collection types.
+
+An array is a collection whose values are implicitly assigned 0-indexed numeric keys.
+
+```lua
+people: array[joe, jane] -- array of objects
+--> [joe, jane]
+
+people.1
+--> jane
+```
+
+If the values are all literals, the `array` tag may be dropped, as there is no ambiguity with the object type.
+
+```lua
+numbers: [1, 2, 3]
+```
+
+[Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) have all the familiar prototype methods from ECMAScript.
+
+```lua
+numbers.join(', ')
+--> '1, 2, 3'
+```
+
+#### Other types
+
+All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
+
+```lua
+players: set[]
+players.add joe
+players.add jane
+
+points: map[
+    [joe, 32]  -- [key, value] where the key can be of any type
+    [jane, 10]
 ]
 ```
 
-The two may be mixed, as long as linear values and associative values are consecutive. The first field determines the type.
-
-```lua
-people: [ joe, jane, processed: true ]  -- an array with a named field
-group:  [ name: 'friends', joe, jane ]  -- an object with linear values
-array-like: [ length: 2, joe, jane ]    -- an array-like object
-```
-
-As in ECMAScript, arrays are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
+Due to the underlying ECMAScript runtime, only indexed types and the [object](#objects) type support inheritance.
 
 #### Delegation
 
@@ -329,23 +370,6 @@ secret: @('hidden talent')  -- secret symbol
 person: [
     name: "Joe"
     { secret }: "I can moonwalk!"
-]
-```
-
-#### Tagged collections
-
-A collection literal may be tagged to enable other kinds of collections, similar to [tagged string literals](#tagged).
-
-All of ECMAScript's collections are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
-
-```lua
-players: set[]
-players.add joe
-players.add jane
-
-points: map[
-    [joe, 32]
-    [jane, 10]
 ]
 ```
 
@@ -646,29 +670,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #greet: (name: #string) -> #string     -- function
 ```
 
-### Type annotation
-
-Types may be assigned to names before a value is assigned.
-
-```lua
-joe: #person
-```
-
-It's possible to assign a type, then a value, in one go.
-
-```lua
-joe: #person: [ name: "Joe", age: 27 ]
-```
-
-### Type assertion
-
-To specify a more/less specific type than what the compiler assumes, tag it to the value.
-
-```lua
-canvas: document.getElementById('main_canvas')#HTMLCanvasElement
-```
-
-### Collection types
+#### Collection
 
 Collection types may be used as prototypes, as they are both type definitions and actual collections.
 
@@ -695,6 +697,28 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 
 ```lua
 #string-array: [ #number: #string ]
+```
+
+### Type annotation
+
+Types may be assigned to names before a value is assigned.
+
+```lua
+joe: #person
+```
+
+It's possible to assign a type, then a value, in one go.
+
+```lua
+joe: #person: [ name: "Joe", age: 27 ]
+```
+
+### Type assertion
+
+To specify a more/less specific type than what the compiler assumes, tag it to the value.
+
+```lua
+canvas: document.getElementById('main_canvas')#HTMLCanvasElement
 ```
 
 ### Protocols
