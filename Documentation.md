@@ -38,7 +38,7 @@ It evaluates to the value of its last evaluated expression.
     b: 10
     a + b
 }
---> 42
+--> #number 42
 ```
 
 For example, a block can be used to produce a value inside a temporary local scope.
@@ -47,8 +47,8 @@ For example, a block can be used to produce a value inside a temporary local sco
 a: 1
 answer: { a: 32, b: 10, a + b }
 
-answer  --> 42
-a       --> 1
+answer  --> #number 42
+a       --> #number 1
 b       --> b is not defined (in this scope)
 ```
 
@@ -67,7 +67,7 @@ answer:
     a + b
 
 answer
---> 42
+--> #number 42
 ```
 
 ## Primitive data types
@@ -99,8 +99,8 @@ double: "\"escaped\" string"
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string literal.
 
 ```lua
-answer: "The answer is { 32 + 10 }"  --> 'The answer is 42'
-greeting: "Hey, { joe.name }!"       --> 'Hey, Joe!'
+answer: "The answer is { 32 + 10 }"  --> #string 'The answer is 42'
+greeting: "Hey, { joe.name }!"       --> #string 'Hey, Joe!'
 ```
 
 #### Tagged
@@ -122,7 +122,7 @@ Multiline single- and double-quoted string literals follow the same rules as [Ju
 ```lua
 hello: '''Hello,
           world!'''
---> 'Hello,\nworld!'
+--> #string 'Hello,\nworld!'
 ```
 
 ### Symbols
@@ -152,7 +152,7 @@ Tuple is a [simple yet very versatile data structure](https://gist.github.com/jo
 A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
 ```lua
-something: (42)  --> 42
+something: (42)  --> #number 42
 nothing: ()      --> #none
 ```
 
@@ -163,16 +163,16 @@ If no name is specified, and the value is provided by an identifier, that identi
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)
---> (lat: 51.9972, lon: -0.7419)
+--> #tuple (lat: 51.9972, lon: -0.7419)
 ```
 
 A tuple's values are accessed using [dot notation](#field-access), either by index or by name.
 
 ```lua
-position.0    --> 51.9972
-position.lat  --> 51.9972
-position.1    --> -0.7419
-position.lon  --> -0.7419
+position.0    --> #number 51.9972
+position.lat  --> #number 51.9972
+position.1    --> #number -0.7419
+position.lon  --> #number -0.7419
 ```
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
@@ -204,7 +204,7 @@ If no key is specified, and the value is provided by an identifier, that identif
 
 ```lua
 people: [joe, jane]
---> [joe: joe, jane: jane]
+--> #collection [joe: joe, jane: jane]
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are stored as strings.
@@ -217,7 +217,7 @@ An array is a collection whose values are implicitly assigned 0-indexed numeric 
 
 ```lua
 people: array[joe, jane] -- array of objects
---> [joe, jane]
+--> #array [joe, jane]
 ```
 
 If the values are all literals, the `array` tag may be dropped, as there is no ambiguity with the object type.
@@ -230,7 +230,7 @@ numbers: [1, 2, 3]
 
 ```lua
 numbers.join(', ')
---> '1, 2, 3'
+--> #string '1, 2, 3'
 ```
 
 #### Other types
@@ -270,7 +270,7 @@ human: primate [
 joe: human [
     name: "Joe"
 ]
---> [ name: 'Joe', tail: false, walks: true, talks: true ]
+--> #collection [ name: 'Joe', tail: false, walks: true, talks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -297,10 +297,10 @@ joe: person [
 ]
 
 joe
---> [name: 'Joe', say: (words) -> { … }]
+--> #collection [name: 'Joe', say: (words) -> { … }]
 
 joe.say "Hi!"
---> 'Joe says: Hi!'
+--> #string 'Joe says: Hi!'
 ```
 
 #### Concatenation
@@ -338,14 +338,14 @@ person: [
 ]
 
 collection.keys person
---> ['name']
+--> #array ['name']
 ```
 
 It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
 
 ```lua
-person.@cool    --> true
-position.@size  --> 2
+person.@cool    --> #boolean true
+position.@size  --> #number 2
 ```
 
 #### Computed keys
@@ -369,23 +369,23 @@ A tuple or collection's values may be accessed using dot notation.
 
 ```lua
 people.0  -- number
---> [ name: 'Joe', age: 27 ]
+--> #collection [ name: 'Joe', age: 27 ]
 
 person.name  -- name
---> 'Joe'
+--> #string 'Joe'
 
 person.'full name'  -- string
---> 'Joe Doe'
+--> #string 'Joe Doe'
 
 person.@cool  -- symbol
---> true
+--> #boolean true
 ```
 
 Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
 
 ```lua
 person.{ secret }
---> 'I can moonwalk!'
+--> #string 'I can moonwalk!'
 ```
 
 The bottom prototype is the unit type [`#none`](#nothing), a collection that only ever returns itself.
@@ -446,7 +446,7 @@ greet: [name, friend] ->
 
 ```lua
 sum(32, 10)  -- conceptually: sum (32, 10)
---> 42
+--> #number 42
 ```
 
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
@@ -455,7 +455,7 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 joe: [ name: "Joe", friend: true ]
 
 greet joe  -- equivalent to: greet(joe)
---> 'Hey, Joe!'
+--> #string 'Hey, Joe!'
 ```
 
 Function application is right associative.
@@ -472,8 +472,8 @@ A function may return multiple values by simply returning a tuple.
 sum-diff: (a, b) -> (sum: a + b, diff: a - b)
 
 (sum, diff): sum-diff(42, 100)
-sum   --> 142
-diff  --> 58
+sum   --> #number 142
+diff  --> #number 58
 ```
 
 ### Side-effecting functions
@@ -514,7 +514,7 @@ The compiler should warn when using a heavy function in a way that may cause pro
 sum: (...numbers) -> numbers.reduce (acc, num) -> acc + num
 
 sum(1, 2, 3)
---> 6
+--> #number 6
 ```
 
 ### Modifiers
@@ -539,10 +539,10 @@ black-knight: invincible favorite-color('blue') [
 ]
 
 black-knight.color
---> 'blue'
+--> #string 'blue'
 
 black-knight.speak()
---> "I'm invincible!"
+--> #string "I'm invincible!"
 ```
 
 ## Conditionals
@@ -574,15 +574,15 @@ Using `:` as the naming operator means `=` is free to be used as the equality op
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-answer = 42    --> true (strict equality)
-answer ≠ '42'  --> true (strict inequality)
+answer = 42    --> #boolean true (strict equality)
+answer ≠ '42'  --> #boolean true (strict inequality)
 ```
 
 Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with type coercion of operands.
 
 ```lua
-answer ~= '42'  --> true (loose equality)
-answer ~≠ '42'  --> false (loose inequality)
+answer ~= '42'  --> #boolean true (loose equality)
+answer ~≠ '42'  --> #boolean false (loose inequality)
 ```
 
 ### Arithmetic
@@ -590,8 +590,8 @@ answer ~≠ '42'  --> false (loose inequality)
 Arithmetic operators coerce their operands to `#number` by default.
 
 ```lua
-true + true  --> 2
-4 + '2'      --> 6
+true + true  --> #number 2
+4 + '2'      --> #number 6
 ```
 
 (Strings should be concatenated using [interpolation](#strings).)
@@ -679,8 +679,8 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 joe: #human [ name: "Joe" ]
 
-joe of #human    --> true
-joe of #primate  --> true
+joe of #human    --> #boolean true
+joe of #primate  --> #boolean true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
@@ -739,7 +739,7 @@ string: #box(#string): [ contents: 'hello' ]
 identity: (#t)(x: #t) -> #t { x }
 number-id: #identity(#number): identity
 
-number-id 42  --> 42
+number-id 42  --> #number 42
 ```
 
 ### Special types
@@ -764,11 +764,11 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
-#number.max-safe-integer       --> 9007199254740991
-#string.fromCharCode(72, 105)  --> 'Hi'
-#symbol.for('size')            --> @size
-#tuple.names(position)         --> ['lat', 'lon']
-#collection.values(joe)        --> ['Joe', 27]
+#number.max-safe-integer       --> #number 9007199254740991
+#string.fromCharCode(72, 105)  --> #string 'Hi'
+#symbol.for('size')            --> #symbol @size
+#tuple.names(position)         --> #array ['lat', 'lon']
+#collection.values(joe)        --> #array ['Joe', 27]
 ```
 
 #### Type conversion
@@ -776,11 +776,11 @@ The built-in data types are (also) collections with constants and helper functio
 In fact, they are [functions](#functions) performing type conversion.
 
 ```lua
-boolean:    #boolean 42     --> true
-number:     #number '42'    --> 42
-string:     #string 42      --> '42'
-symbol:     #symbol 42      --> @('42')
-tuple:      #tuple 42       --> 42
+boolean:    #boolean 42     --> #boolean true
+number:     #number '42'    --> #number 42
+string:     #string 42      --> #string '42'
+symbol:     #symbol 42      --> #symbol @('42')
+tuple:      #tuple 42       --> #number 42
 collection: #collection 42  --> #number[ 42 ]
 ```
 
@@ -813,7 +813,7 @@ The `import` function imports another module's exported values.
 (query): import 'oracle.kesh'
 
 query "What is the answer to the ultimate question of life, the universe, and everything?"
---> 42
+--> #number 42
 ```
 
 ## Embedded languages
@@ -920,7 +920,7 @@ The `global` directive enables access to the (mutable) [`global` collection](htt
 
 set global.answer: 42
 answer
---> 42
+--> #number 42
 ```
 
 ### Return
@@ -959,7 +959,7 @@ The pipe `|>` and blank `_` operators allow values to be piped into expressions.
 answer: 20
     |> sum(_, 20)
     |> _ + 2
---> 42
+--> #number 42
 ```
 
 ## Comments
