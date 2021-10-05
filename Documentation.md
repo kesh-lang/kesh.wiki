@@ -464,7 +464,7 @@ diff  --> 58
 
 ### Side-effecting functions
 
-Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with `*->`.
+Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
 
 ```lua
 big-red-button: () *->
