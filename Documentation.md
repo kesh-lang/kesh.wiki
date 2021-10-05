@@ -418,7 +418,7 @@ Functions are first-class citizens with closure.
 
 All functions have an arity of 1. That single parameter/argument can of course be a tuple of zero or multiple values.
 
-The definition of a function's parameters is always a tuple, [unpacking](#unpacking) the argument.
+The definition of a function's parameters must be a tuple or a collection, [unpacking](#unpacking) the argument.
 
 ```lua
 sum: (a, b) -> a + b
