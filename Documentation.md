@@ -243,8 +243,8 @@ players.add joe
 players.add jane
 
 points: map[
-    [joe, 32]  -- [key, value] where the key can be of any type
-    [jane, 10]
+    (joe, 32)  -- (key, value) where the key can be of any type
+    (jane, 10)
 ]
 ```
 
