@@ -414,7 +414,7 @@ Collection values are unpacked by key.
 [name, age, ...rest ]: person
 ```
 
-Array values can be unpacked to an [array](#arrays) literal.
+Similarly, indexed collections can be unpacked by index.
 
 ```lua
 array[one, two, ...rest]: [1, 2, 3, 4]
