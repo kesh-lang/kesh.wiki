@@ -187,6 +187,8 @@ Collection is a more advanced data structure for holding keyed and indexed value
 
 Unlike tuple values, individual collection values must be _either_ linear or associative.
 
+As in ECMAScript, [arrays](#arrays) are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
+
 #### Objects
 
 The default collection type is equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
@@ -204,8 +206,6 @@ If no key is specified, and the value is provided by an identifier, that identif
 people: [joe, jane]
 --> [joe: joe, jane: jane]
 ```
-
-As in ECMAScript, [arrays](#arrays) are collections, [functions](#functions) are (also) collections, and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
 
 Due to the underlying ECMAScript runtime, name and number keys are stored as strings.
 
