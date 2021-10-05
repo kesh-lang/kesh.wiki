@@ -402,7 +402,7 @@ Collection values are unpacked by key.
 [name, age, ...rest ]: person
 ```
 
-Array values can be unpacked to a [tagged collection](#tagged-collection).
+Array values can be unpacked to a [tagged collection](#tagged-collections).
 
 ```lua
 array[one, two, ...rest]: [1, 2, 3, 4]
