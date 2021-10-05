@@ -149,7 +149,7 @@ There are two composite data types:
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
+A tuple of one unnamed value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
 ```lua
 something: (42)  --> #number 42
@@ -158,9 +158,12 @@ nothing: ()      --> #none
 
 A tuple of 2+ values is the grouping of those values. The values may be [named](#naming).
 
-If no name is specified, and the value is provided by an identifier, that identifier is used as the value's name.
+If no name is specified, and the value is provided by an identifier, that identifier's name is used as the value's name.
 
 ```lua
+thing: (something)
+--> #tuple (something: 42)
+
 lat: 51.9972
 position: (lat, lon: -0.7419)
 --> #tuple (lat: 51.9972, lon: -0.7419)
@@ -216,11 +219,11 @@ Similar to [tagged string literals](#tagged), the `[]` literal can be extended t
 An array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
 ```lua
-people: array[joe, jane] -- array of objects
+people: arr[joe, jane] -- array of objects
 --> #array [joe, jane]
 ```
 
-If the values are all literals, the `array` tag may be dropped, as there is no ambiguity with the object type.
+If the values are all literals, the `arr` tag may be dropped, as there is no ambiguity with the object type.
 
 ```lua
 numbers: [1, 2, 3]
@@ -324,7 +327,7 @@ Similarly, collections may be copied and changed with the [spread operator](#spr
 ```lua
 joe-updated: [ joe..., name: "Joey" ]  -- object
 
-people-updated: array[ people..., [ name: "Jimmy", age: 12 ] ]
+people-updated: arr[ people..., [ name: "Jimmy", age: 12 ] ]
 ```
 
 #### Hidden fields
@@ -417,7 +420,7 @@ Collection values are unpacked by key.
 Similarly, indexed collections can be unpacked by index.
 
 ```lua
-array[one, two, ...rest]: [1, 2, 3, 4]
+arr[one, two, ...rest]: [1, 2, 3, 4]
 ```
 
 Named values may also be renamed with the `as` keyword.
