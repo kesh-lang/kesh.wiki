@@ -285,16 +285,19 @@ It also avoids the problematic [`this`](#heavy-functions).
 
 ```lua
 person: (spec) ->
-    name: spec.name
+    [name]: spec
     man: human(spec)  -- private field (composition)
     
     say: (words) -> man.talk "{ name } says: { words }"
     
-    [ name, say ]  -- public fields
+    [name, say]  -- public fields
 
 joe: person [
     name: "Joe"
 ]
+
+joe
+--> [name: 'Joe', say: (words) -> { … }]
 
 joe.say "Hi!"
 --> 'Joe says: Hi!'
