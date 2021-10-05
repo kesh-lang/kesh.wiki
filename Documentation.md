@@ -293,7 +293,7 @@ person: (spec) ->
     
     say: (words) -> man.talk "{ name } says: { words }"
     
-    [ :name, :say ]  -- public fields (shorthand names)
+    [ name, say ]  -- public fields
 
 joe: person [
     name: "Joe"
@@ -325,16 +325,6 @@ Similarly, collections may be copied and changed with the [spread operator](#spr
 joe-updated: [ joe..., name: "Joey" ]  -- object
 
 people-updated: [ people..., [ name: "Jimmy", age: 12 ] ]  -- array
-```
-
-#### Shorthand names
-
-Shorthand names allow the creation of fields from existing named values without having to repeat the name.
-
-```lua
-name: "Joe"
-age: 27
-person: [ :name, :age ]  -- syntax sugar for [ name: name, age: age ]
 ```
 
 #### Hidden fields
@@ -534,7 +524,7 @@ Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_sy
 ```lua
 invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation with the spread operator
 
-favorite-color: (color) -> (collection) -> [ collection..., :color ]  -- currying
+favorite-color: (color) -> (collection) -> [ collection..., color ]  -- currying
 
 logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
     -- todo: perform logging
