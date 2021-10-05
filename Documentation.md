@@ -218,9 +218,6 @@ An array is a collection whose values are implicitly assigned 0-indexed numeric 
 ```lua
 people: array[joe, jane] -- array of objects
 --> [joe, jane]
-
-people.1
---> jane
 ```
 
 If the values are all literals, the `array` tag may be dropped, as there is no ambiguity with the object type.
