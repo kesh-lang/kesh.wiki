@@ -347,8 +347,6 @@ points: map[
     [joe, 32]
     [jane, 10]
 ]
-
-people: array[joe, jane]
 ```
 
 ### Field access
