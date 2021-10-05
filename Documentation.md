@@ -147,7 +147,7 @@ There are two composite data types:
 
 ### Tuples
 
-Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
+Tuple (`()`) is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
 A tuple of only one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
