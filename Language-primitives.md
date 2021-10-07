@@ -32,10 +32,12 @@
 > A data structure of either linear or associative values
 
 - Values are bound to keys within a collection
-- A value that is assigned a key is a _field_ (associative)
-- A value that is _not_ assigned a key is an _item_ (linear)
+  - A value that is assigned a key is a _field_ (associative)
+  - A value that is _not_ assigned a key is an _item_ (linear)
 - A collection is by default assumed to hold associative values (an object)
+  - If a value is provided by an existing name, that name becomes the value's key in the object, unless a key is explicitly given
 - A collection may be tagged as a more specialized collection type (array, set, map, etc)
+  - Array values are implicitly indexed using whole numbers, in ascending order starting from `0`
 - A collection may be the prototype of another collection through delegation
 
 ### `->` Functions
