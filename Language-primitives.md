@@ -32,13 +32,10 @@
 > A data structure of either linear or associative values
 
 - Values are bound to keys within a collection
-- A value that is given a key is a _field_
-- A value that is not given a key is an _item_
-  - A consecutive sequence of items are implicitly keyed using whole numbers, in ascending order, starting from `0`
-- If a collection begins with a field, it is an `Object`
-  - Item(s) must follow field(s)
-- If a collection begins with an item, it is an `Array`
-  - Field(s) must follow item(s)
+- A value that is assigned a key is a _field_ (associative)
+- A value that is _not_ assigned a key is an _item_ (linear)
+- A collection is by default assumed to hold associative values (an object)
+- A collection may be tagged as a more specialized collection type (array, set, map, etc)
 - A collection may be the prototype of another collection through delegation
 
 ### `->` Functions
