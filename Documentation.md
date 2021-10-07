@@ -194,7 +194,7 @@ As in ECMAScript, [arrays](#arrays) are collections, [primitive values](#primiti
 
 #### Objects
 
-The default collection type is equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
+The default collection type is ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
