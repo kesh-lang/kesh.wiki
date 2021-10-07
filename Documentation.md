@@ -223,7 +223,7 @@ people: arr[joe, jane] -- array of objects
 --> #array [joe, jane]
 ```
 
-If the values are all literals, the `arr` tag may be dropped, as there is no ambiguity with the object type.
+If the values are all literals, the array type is inferred and the `arr` tag may be dropped.
 
 ```lua
 numbers: [1, 2, 3]
