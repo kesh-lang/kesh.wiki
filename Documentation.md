@@ -236,7 +236,7 @@ numbers.join(', ')
 --> #string '1, 2, 3'
 ```
 
-#### Other types
+#### Others
 
 All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
