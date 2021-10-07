@@ -404,20 +404,20 @@ person.foo.bar
 
 [Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
-Tuple values are unpacked by name if the tuple has a value of that name, otherwise by index.
+Tuples are unpacked by name, if the tuple has a value of that name, otherwise by index.
 
 ```lua
 (lon, lat): position
 (name, age): ("Joe", 27)
 ```
 
-Collection values are unpacked by key.
+Objects are unpacked by key.
 
 ```lua
 [name, age, ...rest ]: person
 ```
 
-Similarly, indexed collections can be unpacked by index.
+Indexed collections are unpacked by index.
 
 ```lua
 arr[one, two, ...rest]: [1, 2, 3, 4]
