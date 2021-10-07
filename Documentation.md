@@ -289,9 +289,9 @@ It also avoids the problematic [`this`](#heavy-functions).
 ```lua
 person: (spec) ->
     [name]: spec
-    man: human(spec)  -- private field (composition)
+    the-human: human(spec)  -- private field (composition)
     
-    say: (words) -> man.talk "{ name } says: { words }"
+    say: (words) -> the-human.talk "{ name } says: { words }"
     
     [name, say]  -- public fields
 
