@@ -16,7 +16,7 @@
   + [Collections](https://github.com/kesh-lang/kesh/wiki/Documentation#collections)
     - [Objects](https://github.com/kesh-lang/kesh/wiki/Documentation#objects)
     - [Arrays](https://github.com/kesh-lang/kesh/wiki/Documentation#arrays)
-    - [Other types](https://github.com/kesh-lang/kesh/wiki/Documentation#other-types)
+    - [Others](https://github.com/kesh-lang/kesh/wiki/Documentation#others)
     - [Delegation](https://github.com/kesh-lang/kesh/wiki/Documentation#delegation)
     - [Composition](https://github.com/kesh-lang/kesh/wiki/Documentation#composition)
     - [Concatenation](https://github.com/kesh-lang/kesh/wiki/Documentation#concatenation)
