@@ -58,7 +58,7 @@ Blocks are used for [string interpolation](#interpolation), [computed keys](#com
 
 ### Bracketless
 
-Blocks can also be written without brackets, using only indentation.
+Blocks can also be written without brackets, with [significant indentation](https://en.wikipedia.org/wiki/Off-side_rule).
 
 ```lua
 answer:
