@@ -212,7 +212,7 @@ people: [joe, jane]
 
 Due to the underlying ECMAScript runtime, name and number keys are stored as strings.
 
-#### Arrays
+#### Arrays and others
 
 Similar to [tagged string literals](#tagged), the `[]` literal can be extended to support a wide range of collection types.
 
@@ -235,8 +235,6 @@ numbers: [1, 2, 3]
 numbers.join(', ')
 --> #string '1, 2, 3'
 ```
-
-#### Others
 
 All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
 
