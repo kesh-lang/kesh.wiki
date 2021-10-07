@@ -650,15 +650,16 @@ Due to the underlying ECMAScript runtime, the spread operator produces a shallow
 Unlike TypeScript's interfaces, types can not be extended or changed once defined.
 
 ```lua
+#alias: #string                        -- alias
+
 #point: (x: #number, y: #number)       -- tuple
-
-#strings: #string[]                    -- array
-
-#result: #string | #strings            -- union
 
 #colorful: [ color: #string ]          -- object
 #circle: [ radius: #number ]
 #colorful-circle: #colorful & #circle  -- intersection
+
+#strings: #array(#string)              -- array
+#result: #string | #strings            -- union
 
 #greet: (name: #string) -> #string     -- function
 ```
@@ -689,7 +690,7 @@ joe of #primate  --> #boolean true
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
 
 ```lua
-#string-array: [ #number: #string ]
+#string-array: #array(#number: #string)
 ```
 
 ### Type annotation
@@ -772,6 +773,7 @@ The built-in data types are (also) collections with constants and helper functio
 #symbol.for('size')            --> #symbol @size
 #tuple.names(position)         --> #array ['lat', 'lon']
 #collection.values(joe)        --> #array ['Joe', 27]
+#array.of(1, 2, 3)             --> #array [1, 2, 3]
 ```
 
 #### Type conversion
