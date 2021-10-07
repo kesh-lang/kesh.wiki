@@ -229,7 +229,7 @@ If the values are all literals, the `arr` tag may be dropped, as there is no amb
 numbers: [1, 2, 3]
 ```
 
-[Arrays](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) have all the familiar prototype methods from ECMAScript.
+[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype methods from ECMAScript.
 
 ```lua
 numbers.join(', ')
