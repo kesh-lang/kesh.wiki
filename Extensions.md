@@ -1,6 +1,6 @@
 These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
 
-## Standard
+## Common
 
 The `common` extension enables the most common extensions for the active version of the language.
 
