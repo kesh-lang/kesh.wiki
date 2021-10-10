@@ -63,6 +63,7 @@
 
 ### [Extensions](https://github.com/kesh-lang/kesh/wiki/Extensions)
 
+  + [Common](https://github.com/kesh-lang/kesh/wiki/Extensions#common)
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation)
     - [Block names](https://github.com/kesh-lang/kesh/wiki/Extensions#block-names)
     - [Collection fields](https://github.com/kesh-lang/kesh/wiki/Extensions#collection-fields)
@@ -76,6 +77,7 @@
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
   + [Pattern matching](https://github.com/kesh-lang/kesh/wiki/Extensions#pattern-matching)
   + [Imperative loops](https://github.com/kesh-lang/kesh/wiki/Extensions#imperative-loops)
+  + [Exceptions](https://github.com/kesh-lang/kesh/wiki/Extensions#exceptions)
   + [Definition](https://github.com/kesh-lang/kesh/wiki/Extensions#definition)
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
