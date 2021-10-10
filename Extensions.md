@@ -163,7 +163,7 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 # Definition
 
-The definition of keywords, operators and name modifiers _could_ be done something like this (nothing is written in stone):
+The definition of keywords and operators _could_ be done something like this (nothing is written in stone):
 
 ```lua
 #define keyword return: (rhs) -> …
