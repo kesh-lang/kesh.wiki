@@ -626,6 +626,16 @@ if page.title? and page.author?
     -- page has title and author
 ```
 
+### Blank
+
+`_` is the blank operator. It may be used to ignore a value, for example when unpacking.
+
+```lua
+(_, bar): (0, 42)
+```
+
+It may also be used by [language extensions](#extensions), where its semantics may differ.
+
 ### Spread and rest
 
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
