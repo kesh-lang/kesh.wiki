@@ -1,4 +1,4 @@
-These are examples of possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
+These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
 
 ## Mutation
 
