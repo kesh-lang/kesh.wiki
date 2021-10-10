@@ -152,7 +152,7 @@ loop 1..10 as number
 loop object.entries(person) as (key, value)
     print(key, value)
 
--- traditonal while loop
+-- traditional while loop
 while everything = 'ok'
     print "It's all good"
 
