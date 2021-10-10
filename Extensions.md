@@ -155,10 +155,9 @@ The `pattern` directive enables pattern matching using the `match` keyword.
 stage: match person.age
     0        -> 'infant'
     1 | 2    -> 'toddler'
-    3..17    -> 'kid'
-    18..59   -> 'adult'
+    3..<18   -> 'kid'
+    18..<60  -> 'adult'
     60..120  -> 'senior'
-    #number  -> 'unlikely'
     _        -> 'invalid'
 ```
 
