@@ -99,7 +99,7 @@ sqrt: (number) ->
 
 ## Ranges
 
-The `range` directive enables numeric ranges using the `..` operator, alternatively `to` and `by` operators.
+The `range` directive enables numeric ranges using the `..` operator, alternatively the `to` and `by` operators.
 
 ```lua
 #kesh 2021 + range
