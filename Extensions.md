@@ -118,7 +118,7 @@ answer: 20
 The `loop` directive enables imperative loop statements.
 
 ```lua
-#kesh 2021 + loop
+#kesh 2021 + loop + range
 
 -- infinite loop
 loop
@@ -150,6 +150,8 @@ for { let i: 0, i < 9, set i: i + 1 }
 The `pattern` directive enables pattern matching using the `match` keyword.
 
 ```lua
+#kesh 2021 + pattern + range
+
 stage: match age
     0        -> 'infant'
     1 | 2    -> 'toddler'
