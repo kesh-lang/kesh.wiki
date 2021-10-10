@@ -58,6 +58,11 @@
   + [TypeScript](https://github.com/kesh-lang/kesh/wiki/Documentation#typescript)
   + [Regular expressions](https://github.com/kesh-lang/kesh/wiki/Documentation#regular-expressions)
 * [Extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions)
+* [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
+* [Reserved words](https://github.com/kesh-lang/kesh/wiki/Documentation#reserved-words)
+
+### [Extensions](https://github.com/kesh-lang/kesh/wiki/Extensions)
+
   + [Mutation](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation)
     - [Block names](https://github.com/kesh-lang/kesh/wiki/Extensions#block-names)
     - [Collection fields](https://github.com/kesh-lang/kesh/wiki/Extensions#collection-fields)
@@ -71,8 +76,6 @@
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
   + [Pattern matching](https://github.com/kesh-lang/kesh/wiki/Extensions#pattern-matching)
   + [Imperative loops](https://github.com/kesh-lang/kesh/wiki/Extensions#imperative-loops)
-* [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
-* [Reserved words](https://github.com/kesh-lang/kesh/wiki/Documentation#reserved-words)
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
