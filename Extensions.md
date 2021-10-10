@@ -107,7 +107,7 @@ loop 1..10 as number
     print number
 
 -- object's own enumerable fields
-loop obj.entries(person) as (key, value)
+loop object.entries(person) as (key, value)
     print(key, value)
 
 -- traditonal while loop
