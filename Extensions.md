@@ -152,7 +152,7 @@ The `pattern` directive enables pattern matching using the `match` keyword.
 ```lua
 #kesh 2021 + pattern + range
 
-stage: match age
+stage: match person.age
     0        -> 'infant'
     1 | 2    -> 'toddler'
     3..17    -> 'kid'
