@@ -817,7 +817,7 @@ query: () -> answer
 (answer, query)  -- exported
 ```
 
-Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), and must be explicitly named in **kesh**.
+Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), and must be explicitly named.
 
 ```lua
 (answer, query, default: answer)
