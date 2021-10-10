@@ -115,7 +115,7 @@ answer: 20
 
 ## Pattern matching
 
-The `match` directive enables pattern matching using the `match` keyword.
+The `match` directive enables pattern matching using the `match` keyword and `_` operator.
 
 ```lua
 #kesh 2021 + match + range
