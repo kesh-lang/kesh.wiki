@@ -173,13 +173,13 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 The `exception` directive enables exceptions, using the `crash` keyword to "throw" or "raise" an exception.
 
-The `recover` keyword is used to "catch" an exception thrown/raised within the preceding block.
+The `recover` statement is used to "catch" an exception thrown/raised.
 
 ```lua
 #kesh 2021 + exception
 
 { crash error("3.6 roentgen") } recover err {
-    console.notice error("That's not great, but it's not horrifying", [cause: err])
+    console.notice error("Well, that's not great, but it's not horrifying", [cause: err])
 }
 ```
 
