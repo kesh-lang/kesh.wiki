@@ -3,7 +3,7 @@ Exploration of error handling, inspired by [vlang](https://github.com/vlang/v/bl
 ```lua
 -- function returning an error
 get-user: (id: #number) -> #user!  -- function typed as returning either a #user or an #error
-    db.find(table: 'user', id) ? error "User { id } not found"  -- returns #error if db.find() returns #nothing
+    db.find(table: 'user', id) ? error "User { id } not found"  -- #error if db.find() returns #nothing
 
 -- default value
 user: get-user(7) !? default-user
