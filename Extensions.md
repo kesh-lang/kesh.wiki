@@ -173,7 +173,7 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 The `exception` directive enables exceptions, using the `crash` keyword to "throw" or "raise" an exception.
 
-The `recover` statement is used to "catch" an exception thrown/raised.
+The `recover` keyword is used to "catch" an exception thrown/raised.
 
 ```lua
 #kesh 2021 + exception
