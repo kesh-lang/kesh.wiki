@@ -37,6 +37,7 @@
   + [Arithmetic](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic)
   + [Logical](https://github.com/kesh-lang/kesh/wiki/Documentation#logical)
   + [Existential](https://github.com/kesh-lang/kesh/wiki/Documentation#existential)
+  + [Blank](https://github.com/kesh-lang/kesh/wiki/Documentation#blank)
   + [Spread and rest](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest)
 * [Type system](https://github.com/kesh-lang/kesh/wiki/Documentation#type-system)
   + [Type definition](https://github.com/kesh-lang/kesh/wiki/Documentation#type-definition)
