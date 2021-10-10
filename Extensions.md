@@ -2,7 +2,7 @@ These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Docu
 
 ## Common
 
-The `common` extension enables the most common extensions for the active version of the language.
+The `common` directive enables the most common extensions for the active version of the language.
 
 ```lua
 #kesh 2021 + common
