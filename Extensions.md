@@ -65,7 +65,11 @@ The `import` directive enables static imports of other modules with the `import`
 ```lua
 #kesh 2021 + import
 
-import foo: 'foo.kesh'
+import module: 'module.kesh'
+import [foo]: 'module.kesh'
+import [foo as alias]: 'module.kesh'
+import [foo, bar]: 'module.kesh'
+import 'module.kesh'
 ```
 
 ## Globals
