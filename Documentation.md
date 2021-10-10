@@ -338,7 +338,7 @@ person: [
     @cool: true
 ]
 
-collection.keys person
+object.keys person
 --> #array ['name']
 ```
 
@@ -770,7 +770,7 @@ The built-in data types are (also) collections with constants and helper functio
 #string.fromCharCode(72, 105)  --> #string 'Hi'
 #symbol.for('size')            --> #symbol @size
 #tuple.names(position)         --> #array ['lat', 'lon']
-#collection.values(joe)        --> #array ['Joe', 27]
+#object.values(joe)            --> #array ['Joe', 27]
 #array.of(1, 2, 3)             --> #array [1, 2, 3]
 ```
 
