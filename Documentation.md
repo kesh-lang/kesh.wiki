@@ -409,7 +409,7 @@ Tuples are unpacked by name, if the tuple has a value of that name, otherwise by
 Objects are unpacked by key.
 
 ```lua
-[name, age, ...rest ]: person
+[name, age, ...rest]: person
 ```
 
 Indexed collections are unpacked by index.
