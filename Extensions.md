@@ -110,6 +110,10 @@ loop 1..10 as number
 loop object.entries(person) as (key, value)
     print(key, value)
 
+-- repeat a block x times
+loop 1..3
+    print "hey"
+
 -- infinite loop
 loop
     await client.listen()
@@ -121,6 +125,19 @@ while everything = 'ok'
 -- traditional for loop
 for { let i: 0, i < 9, set i: i + 1 }
     print i
+```
+
+## Pattern matching
+
+```lua
+stage: match age
+    0           -> 'infant'
+    1 | 2       -> 'toddler'
+    3..17       -> 'kid'
+    18..59      -> 'adult'
+    60..120     -> 'senior'
+    is #number  -> 'unlikely'
+    _           -> 'invalid'
 ```
 
 # Definition
