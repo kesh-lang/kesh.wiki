@@ -50,6 +50,24 @@ await sleep 1
 print "Hey!"
 ```
 
+## Exceptions
+
+The `exception` directive enables exceptions, using the `crash` keyword to "throw" or "raise" an exception.
+
+The `recover` keyword is used to "catch" an exception thrown/raised within the preceding block.
+
+```lua
+#kesh 2021 + exception
+
+{
+    crash error("3.6 roentgen")
+} recover err {
+    console.notice error("That's not great, but it's not horrifying", [cause: err])
+}
+```
+
+As the name implies, an exception will `crash` the program if not `recover`ed.
+
 ## Globals
 
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
