@@ -36,6 +36,21 @@ set joe.name: "Joseph"
 set joe.nickname: "Joe"
 ```
 
+## Async
+
+The `async` directive enables the `async` and `await` keywords.
+
+```lua
+#kesh 2021 + async
+
+sleep: async (seconds) ->
+    promise (resolve) -> setTimeout(resolve, seconds * 1000)
+
+print "Hold up"
+await sleep 1
+print "Hey!"
+```
+
 ## Globals
 
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
@@ -62,6 +77,8 @@ sqrt: (number) ->
 ```
 
 ## Ranges
+
+The `range` directive enables numeric ranges using the `..` operator.
 
 ```lua
 #kesh 2021 + range
@@ -99,24 +116,26 @@ answer: 20
 
 ## Imperative loops
 
+The `loop` directive enables imperative loop statements.
+
 ```lua
 #kesh 2021 + loop
-
--- any iterable
-loop 1..10 as number
-    print number
-
--- object's own enumerable fields
-loop object.entries(person) as (key, value)
-    print(key, value)
-
--- repeat a block x times
-loop 1..3
-    print "hey"
 
 -- infinite loop
 loop
     await client.listen()
+
+-- repeat a block x times using a range (iterable)
+loop 1..3
+    print "hey"
+
+-- loop an iterable's elements
+loop 1..10 as number
+    print number
+
+-- loop a collection's own enumerable fields
+loop object.entries(person) as (key, value)
+    print(key, value)
 
 -- traditonal while loop
 while everything = 'ok'
@@ -129,15 +148,17 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 ## Pattern matching
 
+The `pattern` directive enables pattern matching using the `match` keyword.
+
 ```lua
 stage: match age
-    0           -> 'infant'
-    1 | 2       -> 'toddler'
-    3..17       -> 'kid'
-    18..59      -> 'adult'
-    60..120     -> 'senior'
-    is #number  -> 'unlikely'
-    _           -> 'invalid'
+    0        -> 'infant'
+    1 | 2    -> 'toddler'
+    3..17    -> 'kid'
+    18..59   -> 'adult'
+    60..120  -> 'senior'
+    #number  -> 'unlikely'
+    _        -> 'invalid'
 ```
 
 # Definition
