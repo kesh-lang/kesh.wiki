@@ -8,6 +8,20 @@ The `common` directive enables the most common extensions for the active version
 #kesh 2021 + common
 ```
 
+## Static imports
+
+The `import` directive enables static imports of other modules with the `import` keyword.
+
+```lua
+#kesh 2021 + import
+
+import module: 'module.kesh'
+import [foo]: 'module.kesh'
+import [foo as alias]: 'module.kesh'
+import [foo, bar]: 'module.kesh'
+import 'module.kesh'
+```
+
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
@@ -56,20 +70,6 @@ sleep: async (seconds) -> promise (resolve) -> setTimeout(resolve, seconds * 100
 print "Hold up"
 await sleep 1
 print "Hey!"
-```
-
-## Static imports
-
-The `import` directive enables static imports of other modules with the `import` keyword.
-
-```lua
-#kesh 2021 + import
-
-import module: 'module.kesh'
-import [foo]: 'module.kesh'
-import [foo as alias]: 'module.kesh'
-import [foo, bar]: 'module.kesh'
-import 'module.kesh'
 ```
 
 ## Globals
