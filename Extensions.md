@@ -87,12 +87,49 @@ answer: 20
 --> #number 42
 ```
 
+### Ranges
+
+```lua
+#kesh 2021 + range
+
+inclusive: 1..10
+exclusive: 1..<10
+every-other: (1 to 10 by 2)
+```
+
+### Imperative loops
+
+```lua
+#kesh 2021 + loop
+
+-- any iterable
+loop 1..10 as number
+    print number
+
+-- object's own enumerable fields
+loop obj.entries(person) as (key, value)
+    print(key, value)
+
+-- traditonal while loop
+loop while everything = 'ok'
+    print "It's all good"
+
+-- traditional for loop
+loop { let i: 0 } { i < 9 } { set i: i + 1 }
+    print i
+
+-- infinite loop
+loop
+    await client.listen()
+```
+
 # Definition
 
-The definition of keywords, operators and name modifiers _could_ be done like this (nothing is written in stone):
+The definition of keywords, operators and name modifiers _could_ be done something like this (nothing is written in stone):
 
 ```lua
 #define keyword return: (rhs) -> …
 #define postfix-operator ?: (lhs) -> …
 #define binary-operator ?: (lhs, rhs) -> …
+#define statement loop: (expression) -> …
 ```
