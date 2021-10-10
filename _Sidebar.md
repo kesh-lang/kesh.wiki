@@ -61,6 +61,7 @@
     - [Block names](https://github.com/kesh-lang/kesh/wiki/Extensions#block-names)
     - [Collection fields](https://github.com/kesh-lang/kesh/wiki/Extensions#collection-fields)
     - [Mutable collections](https://github.com/kesh-lang/kesh/wiki/Extensions#mutable-collections)
+  + [Async](https://github.com/kesh-lang/kesh/wiki/Extensions#async)
   + [Globals](https://github.com/kesh-lang/kesh/wiki/Extensions#globals)
   + [Return](https://github.com/kesh-lang/kesh/wiki/Extensions#return)
   + [Ranges](https://github.com/kesh-lang/kesh/wiki/Extensions#ranges)
@@ -68,6 +69,7 @@
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Extensions#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
   + [Imperative loops](https://github.com/kesh-lang/kesh/wiki/Extensions#imperative-loops)
+  + [Pattern matching](https://github.com/kesh-lang/kesh/wiki/Extensions#pattern-matching)
 * [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
 * [Reserved words](https://github.com/kesh-lang/kesh/wiki/Documentation#reserved-words)
 
