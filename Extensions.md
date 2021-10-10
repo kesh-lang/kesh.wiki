@@ -115,10 +115,10 @@ answer: 20
 
 ## Pattern matching
 
-The `pattern` directive enables pattern matching using the `match` keyword.
+The `match` directive enables pattern matching using the `match` keyword.
 
 ```lua
-#kesh 2021 + pattern + range
+#kesh 2021 + match + range
 
 stage: match person.age
     0        -> 'infant'
