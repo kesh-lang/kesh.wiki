@@ -207,7 +207,7 @@ people: [joe, jane]
 --> #collection [joe: joe, jane: jane]
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are stored as strings.
+Due to the underlying ECMAScript runtime, name and number keys are handled as strings.
 
 #### Arrays and others
 
