@@ -144,11 +144,11 @@ loop
 loop 1..3
     print "hey"
 
--- loop an iterable's elements
+-- loop over an iterable's elements
 loop 1..10 as number
     print number
 
--- loop a collection's own enumerable fields
+-- loop over a collection's own enumerable fields
 loop object.entries(person) as (key, value)
     print(key, value)
 
