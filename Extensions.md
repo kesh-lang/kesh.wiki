@@ -63,6 +63,8 @@ print "Hey!"
 The `import` directive enables static imports of other modules.
 
 ```lua
+#kesh 2021 + import
+
 import foo: 'foo.kesh'
 ```
 
