@@ -115,7 +115,7 @@ loop while everything = 'ok'
     print "It's all good"
 
 -- traditional for loop
-loop for { let i: 0 } { i < 9 } { set i: i + 1 }
+loop for { let i: 0, i < 9, set i: i + 1 }
     print i
 
 -- infinite loop
