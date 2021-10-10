@@ -58,6 +58,14 @@ await sleep 1
 print "Hey!"
 ```
 
+## Static imports
+
+The `import` directive enables static imports of other modules.
+
+```lua
+import foo: 'foo.kesh'
+```
+
 ## Globals
 
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
