@@ -22,7 +22,7 @@ Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding)
 
 Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections).
 
-It is possible to redefine a name, but this is [opt-in](#mutation) and explicit.
+It is possible to redefine a name, but this is [opt-in](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation) and explicit.
 
 ## Blocks
 
@@ -483,7 +483,7 @@ big-red-button: () *->
     missile.launch()
 ```
 
-A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](#return) keyword may be used.
+A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
 
 ### Heavy functions
 
@@ -500,7 +500,7 @@ person: [
 ]
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](#globals).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 The compiler should warn when using a heavy function in a way that may cause problems.
 
