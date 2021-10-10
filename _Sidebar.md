@@ -63,6 +63,7 @@
     - [Mutable collections](https://github.com/kesh-lang/kesh/wiki/Extensions#mutable-collections)
   + [Globals](https://github.com/kesh-lang/kesh/wiki/Extensions#globals)
   + [Return](https://github.com/kesh-lang/kesh/wiki/Extensions#return)
+  + [Ranges](https://github.com/kesh-lang/kesh/wiki/Extensions#ranges)
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Extensions#functional-programming)
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Extensions#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
