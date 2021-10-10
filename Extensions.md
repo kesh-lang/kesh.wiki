@@ -1,5 +1,13 @@
 These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
 
+## Standard
+
+The `common` extension enables the most common extensions for the active version of the language.
+
+```lua
+#kesh 2021 + common
+```
+
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
