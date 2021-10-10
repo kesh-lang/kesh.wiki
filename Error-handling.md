@@ -1,8 +1,8 @@
 Exploration of error handling, inspired by [vlang](https://github.com/vlang/v/blob/master/doc/docs.md#optionresult-types-and-error-handling), using error recovery operator `!?`.
 
 ```lua
--- function returning an error
-get-user: (id: #number) -> #user | #error
+-- function possibly returning an error
+get-user: (id: #number) -> !#user  -- equivalent to #user | #error
     db.get(table: 'user', id) ? error "User { id } not found"
     -- returns an #error if db.get() returns #nothing
 
