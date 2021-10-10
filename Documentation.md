@@ -628,7 +628,7 @@ if page.title? and page.author?
 `_` is the blank operator. It may be used to ignore a value, for example when unpacking.
 
 ```lua
-(_, bar): (0, 42)
+(_, answer): (0, 42)
 ```
 
 It may also be used by [language extensions](#extensions), where its semantics may differ.
@@ -822,20 +822,26 @@ Default exports are [considered harmful](https://javascript.info/import-export#a
 
 ### Imports
 
-The `import` function imports another module's exported values.
+The `import` keyword statically imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
-[query]: import 'oracle.kesh'
+import [query]: 'oracle.kesh'
 
 query "What is the answer to the ultimate question of life, the universe, and everything?"
 --> #number 42
 ```
 
+The `import` function may be used to dynamically import a module.
+
+```lua
+foo: await import 'foo.kesh'
+```
+
 A default export must be explicitly (re)named.
 
 ```lua
-[default as lodash]: import 'lodash'
+import [default as lodash]: 'lodash'
 ```
 
 ## Embedded languages
