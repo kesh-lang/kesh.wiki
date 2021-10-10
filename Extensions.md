@@ -113,6 +113,22 @@ answer: 20
 --> #number 42
 ```
 
+## Pattern matching
+
+The `pattern` directive enables pattern matching using the `match` keyword.
+
+```lua
+#kesh 2021 + pattern + range
+
+stage: match person.age
+    0        -> 'infant'
+    1 | 2    -> 'toddler'
+    3..<18   -> 'kid'
+    18..<60  -> 'adult'
+    60..120  -> 'senior'
+    _        -> 'invalid'
+```
+
 ## Imperative loops
 
 The `loop` directive enables imperative loop statements.
@@ -143,22 +159,6 @@ while everything = 'ok'
 -- traditional for loop
 for { let i: 0, i < 9, set i: i + 1 }
     print i
-```
-
-## Pattern matching
-
-The `pattern` directive enables pattern matching using the `match` keyword.
-
-```lua
-#kesh 2021 + pattern + range
-
-stage: match person.age
-    0        -> 'infant'
-    1 | 2    -> 'toddler'
-    3..<18   -> 'kid'
-    18..<60  -> 'adult'
-    60..120  -> 'senior'
-    _        -> 'invalid'
 ```
 
 # Definition
