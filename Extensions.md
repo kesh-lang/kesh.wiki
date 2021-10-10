@@ -110,17 +110,17 @@ loop 1..10 as number
 loop object.entries(person) as (key, value)
     print(key, value)
 
--- traditonal while loop
-loop while everything = 'ok'
-    print "It's all good"
-
--- traditional for loop
-loop for { let i: 0, i < 9, set i: i + 1 }
-    print i
-
 -- infinite loop
 loop
     await client.listen()
+
+-- traditonal while loop
+while everything = 'ok'
+    print "It's all good"
+
+-- traditional for loop
+for { let i: 0, i < 9, set i: i + 1 }
+    print i
 ```
 
 # Definition
