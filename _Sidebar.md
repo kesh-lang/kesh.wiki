@@ -66,6 +66,7 @@
   + [Functional programming](https://github.com/kesh-lang/kesh/wiki/Extensions#functional-programming)
     - [Composition operators](https://github.com/kesh-lang/kesh/wiki/Extensions#composition-operators)
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
+  + [Imperative loops](https://github.com/kesh-lang/kesh/wiki/Extensions#imperative-loops)
 * [Comments](https://github.com/kesh-lang/kesh/wiki/Documentation#comments)
 * [Reserved words](https://github.com/kesh-lang/kesh/wiki/Documentation#reserved-words)
 
