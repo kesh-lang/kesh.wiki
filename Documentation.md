@@ -817,6 +817,12 @@ query: () -> answer
 (answer, query)  -- exported
 ```
 
+Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), and must be explicitly named in **kesh**.
+
+```lua
+(answer, query, default: answer)
+```
+
 ### Imports
 
 The `import` function imports another module's exported values.
@@ -827,6 +833,12 @@ The `import` function imports another module's exported values.
 
 query "What is the answer to the ultimate question of life, the universe, and everything?"
 --> #number 42
+```
+
+A default export must be explicitly (re)named.
+
+```lua
+(default as lodash): import 'lodash'
 ```
 
 ## Embedded languages
