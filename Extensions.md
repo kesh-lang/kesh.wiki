@@ -175,7 +175,7 @@ The `recover` keyword is used to "catch" an exception thrown/raised within the p
 }
 ```
 
-As the name implies, an exception will `crash` the program if not `recover`ed.
+As the name implies, an exception will `crash` the program unless `recover`ed.
 
 ## Definition
 
