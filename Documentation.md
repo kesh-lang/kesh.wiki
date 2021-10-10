@@ -149,7 +149,7 @@ There are two composite data types:
 
 Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
 
-A tuple of one unnamed value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
+A tuple of one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
 ```lua
 something: (42)  --> #number 42
@@ -161,9 +161,6 @@ A tuple of 2+ values is the grouping of those values. The values may be [named](
 If no name is specified, and the value is provided by an identifier, that identifier's name is used as the value's name.
 
 ```lua
-thing: (something)
---> #tuple (something: 42)
-
 lat: 51.9972
 position: (lat, lon: -0.7419)
 --> #tuple (lat: 51.9972, lon: -0.7419)
