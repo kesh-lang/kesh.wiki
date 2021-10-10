@@ -971,10 +971,10 @@ answer: 20
 -- this is a line comment
 ```
 
-Compiler warnings may be silenced using a comment containing `#hush`.
+Compiler warnings may be silenced using a `hush` comment.
 
 ```lua
-noisy code  -- #hush
+noisy code  -- hush
 ```
 
 ## Reserved words
