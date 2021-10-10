@@ -76,6 +76,7 @@
     - [Pipe operator](https://github.com/kesh-lang/kesh/wiki/Extensions#pipe-operator)
   + [Pattern matching](https://github.com/kesh-lang/kesh/wiki/Extensions#pattern-matching)
   + [Imperative loops](https://github.com/kesh-lang/kesh/wiki/Extensions#imperative-loops)
+  + [Definition](https://github.com/kesh-lang/kesh/wiki/Extensions#definition)
 
 ### [Language primitives](https://github.com/kesh-lang/kesh/wiki/Language-primitives)
 
