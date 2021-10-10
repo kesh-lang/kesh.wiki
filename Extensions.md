@@ -61,6 +61,16 @@ sqrt: (number) ->
     -- calculate the square root of number
 ```
 
+## Ranges
+
+```lua
+#kesh 2021 + range
+
+inclusive: 1..10
+exclusive: 1..<10
+every-other: (1 to 10 by 2)
+```
+
 ## Functional programming
 
 The `fp` directive enables operators that facilitate functional programming.
@@ -87,17 +97,7 @@ answer: 20
 --> #number 42
 ```
 
-### Ranges
-
-```lua
-#kesh 2021 + range
-
-inclusive: 1..10
-exclusive: 1..<10
-every-other: (1 to 10 by 2)
-```
-
-### Imperative loops
+## Imperative loops
 
 ```lua
 #kesh 2021 + loop
