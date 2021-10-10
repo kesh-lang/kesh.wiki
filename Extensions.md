@@ -43,8 +43,7 @@ The `async` directive enables the `async` and `await` keywords.
 ```lua
 #kesh 2021 + async
 
-sleep: async (seconds) ->
-    promise (resolve) -> setTimeout(resolve, seconds * 1000)
+sleep: async (seconds) -> promise (resolve) -> setTimeout(resolve, seconds * 1000)
 
 print "Hold up"
 await sleep 1
