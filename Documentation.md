@@ -804,20 +804,20 @@ Because it is a block, the last evaluated expression of a file is the module's e
 
 To prevent exporting of values by accident, the IDE should highlight a module's last expression.
 
-By convention, the last line is a [tuple](#tuples) of values to export. This can of course be empty.
+By convention, the last line is a [collections](#collections) of values to export. This can of course be empty.
 
 ```lua
 -- file: oracle.kesh
 answer: 42
 query: () -> answer
 
-(answer, query)  -- exported
+[answer, query]  -- exported
 ```
 
 Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), and must be explicitly named.
 
 ```lua
-(answer, query, default: answer)
+[answer, query, default: answer]
 ```
 
 ### Imports
@@ -826,7 +826,7 @@ The `import` function imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
-(query): import 'oracle.kesh'
+[query]: import 'oracle.kesh'
 
 query "What is the answer to the ultimate question of life, the universe, and everything?"
 --> #number 42
@@ -835,7 +835,7 @@ query "What is the answer to the ultimate question of life, the universe, and ev
 A default export must be explicitly (re)named.
 
 ```lua
-(default as lodash): import 'lodash'
+[default as lodash]: import 'lodash'
 ```
 
 ## Embedded languages
