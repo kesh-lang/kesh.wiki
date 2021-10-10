@@ -1,4 +1,4 @@
-Exploration of error handling, inspired by [vlang](https://github.com/vlang/v/blob/master/doc/docs.md#optionresult-types-and-error-handling), using error recovery operator `!?`.
+Exploration of error handling, inspired by [vlang](https://github.com/vlang/v/blob/master/doc/docs.md#optionresult-types-and-error-handling), using error recovery operator `?!`.
 
 ```lua
 -- function possibly returning an error
