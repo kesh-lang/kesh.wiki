@@ -77,7 +77,7 @@ import 'module.kesh'
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
 
 ```lua
-#kesh 2021 + mutation + global
+#kesh 2021 + global + mutation
 
 set global.answer: 42
 answer
