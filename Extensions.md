@@ -86,3 +86,13 @@ answer: 20
     |> _ + 2
 --> #number 42
 ```
+
+# Definition
+
+The definition of keywords, operators and name modifiers _could_ be done like this (nothing is written in stone):
+
+```lua
+#define keyword return: (rhs) -> …
+#define postfix-operator ?: (lhs) -> …
+#define binary-operator ?: (lhs, rhs) -> …
+```
