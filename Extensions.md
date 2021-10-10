@@ -60,7 +60,7 @@ print "Hey!"
 
 ## Static imports
 
-The `import` directive enables static imports of other modules.
+The `import` directive enables static imports of other modules with the `import` keyword.
 
 ```lua
 #kesh 2021 + import
