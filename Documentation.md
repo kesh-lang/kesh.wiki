@@ -822,7 +822,7 @@ Default exports are [considered harmful](https://javascript.info/import-export#a
 
 ### Imports
 
-The `import` keyword statically imports another module's exported values.
+The [`import`](https://github.com/kesh-lang/kesh/wiki/Extensions#static-imports) keyword statically imports another module's exported values.
 
 ```lua
 -- file: seeker.kesh
