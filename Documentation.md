@@ -804,7 +804,7 @@ Because it is a block, the last evaluated expression of a file is the module's e
 
 To prevent exporting of values by accident, the IDE should highlight a module's last expression.
 
-By convention, the last line is a [collections](#collections) of values to export. This can of course be empty.
+By convention, the last line is a [collection](#collections) of values to export. This can of course be empty.
 
 ```lua
 -- file: oracle.kesh
