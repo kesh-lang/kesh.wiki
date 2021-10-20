@@ -194,7 +194,11 @@ The `recover` keyword is used to "catch" an exception thrown/raised.
 ```lua
 #kesh 2021 + exception
 
-{ crash error("3.6 roentgen") } recover err {
+safety-check: (radiation) ->
+    if radiation > 3
+        crash error("lethal levels of roentgen", [radiation])
+
+{ safety-check(radiation) } recover err {
     console.notice error("Well, that's not great, but it's not horrifying", [cause: err])
 }
 ```
