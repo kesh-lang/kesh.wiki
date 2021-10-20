@@ -135,6 +135,13 @@ answer: 20
 --> #number 42
 ```
 
+Piping into a composed function:
+
+```lua
+answer |> square >> negate
+--> #number -6.48074069840786
+```
+
 ## Pattern matching
 
 The `match` directive enables pattern matching using the `match` keyword and `_` operator.
