@@ -199,6 +199,26 @@ The `recover` keyword is used to "catch" an exception thrown/raised.
 
 As the name implies, an exception will `crash` the program unless `recover`ed.
 
+## Contracts
+
+The `contract` directive enables the `require` and `ensure` keywords within functions.
+
+Each of the keywords evaluate one (inline) or more (block) expressions.
+
+For the `ensure` keyword, `return` refers to the return value of the function.
+
+```lua
+#kesh 2021 + contract + fp
+
+int-sqrt: (x) ->
+    require x >= 0
+    ensure
+        return * return <= x
+        (return + 1) * (return + 1) > x
+    
+    x |> Math.sqrt |> Math.floor
+```
+
 ## Definition
 
 The `define` directive enables definition of language features such as keywords and operators.
