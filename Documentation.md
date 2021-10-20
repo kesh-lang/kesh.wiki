@@ -488,6 +488,10 @@ set document.querySelector('.button').onclick: () => alert this.innerHTML
 
 Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
 
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+
+The compiler should warn when using a heavy function in a way that may cause problems.
+
 #### Methods
 
 Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
@@ -501,10 +505,6 @@ person: [
         "Hi, I'm { this.name }."
 ]
 ```
-
-The compiler should warn when using a heavy function in a way that may cause problems.
-
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 ### Side-effecting functions
 
