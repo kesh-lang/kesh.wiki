@@ -229,7 +229,7 @@ int-sqrt: (x) ->
         result * result <= x
         (result + 1) * (result + 1) > x
     
-    x |> Math.sqrt >> Math.floor
+    x |> math.sqrt >> math.floor
 ```
 
 ## Definition
