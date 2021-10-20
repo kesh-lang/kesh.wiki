@@ -211,7 +211,7 @@ The `contract` directive enables the `require` and `ensure` keywords within func
 
 Each of the keywords evaluate one (inline) or more (block) expressions.
 
-For the `ensure` keyword, `return` refers to the return value of the function.
+For the `ensure` keyword, `result` refers to the return value of the function.
 
 ```lua
 #kesh 2021 + contract + fp
@@ -219,8 +219,8 @@ For the `ensure` keyword, `return` refers to the return value of the function.
 int-sqrt: (x) ->
     require x >= 0
     ensure
-        return * return <= x
-        (return + 1) * (return + 1) > x
+        result * result <= x
+        (result + 1) * (result + 1) > x
     
     x |> Math.sqrt |> Math.floor
 ```
