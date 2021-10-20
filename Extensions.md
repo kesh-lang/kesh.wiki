@@ -234,6 +234,21 @@ sqrt-int: (x) ->
         (result + 1) * (result + 1) > x
 ```
 
+## Defer
+
+The `defer` directive enables the `defer` keyword, similar to that of [Go](https://tour.golang.org/flowcontrol/12).
+
+```lua
+#kesh 2021 + defer + loop + range
+
+print 'counting'
+
+loop 1..10 as number
+    defer print number
+
+print 'done'
+```
+
 ## Definition
 
 The `define` directive enables definition of language features such as keywords and operators.
