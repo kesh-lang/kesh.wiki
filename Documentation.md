@@ -489,20 +489,27 @@ A side-effecting function will _not_ implicitly return its last evaluated expres
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
-To prevent headache, lightweight functions (`->`) have no binding to `this`. That is, they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions).
+To prevent headache, lightweight functions (`->`) have no binding to `this` (they are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions)).
 
-Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. They are mainly used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Note how the semantic meaning of `=>` differs from ECMAScript.
+Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
+
+```lua
+set document.querySelector('.button').onclick: () => alert this.innerHTML
+```
+
+Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Collection methods may be written using a shorthand syntax.
 
 ```lua
 person: [
     name: "Joe"
-    speak: () => "Hi, I'm { this.name }."
+    speak():
+        "Hi, I'm { this.name }."
 ]
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
-
 The compiler should warn when using a heavy function in a way that may cause problems.
+
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 ### Variadic functions
 
