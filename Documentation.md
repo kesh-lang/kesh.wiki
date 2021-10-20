@@ -508,7 +508,7 @@ person: [
 
 ### Side-effecting functions
 
-Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
+Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
 
 ```lua
 big-red-button: () *->
