@@ -480,11 +480,13 @@ diff  --> #number 58
 
 To prevent headache, lightweight functions (`->`) are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) with no binding to `this`.
 
-Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`. Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
+Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
 ```
+
+Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
 
 Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Collection methods may be written using a shorthand syntax.
 
