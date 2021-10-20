@@ -10,10 +10,10 @@ get-user: (id: #number) -> !#user  -- equivalent to #user | #error
 user: get-user(7) ?! default-user
 
 -- propagate error (early return)
-user: get-user(7) ?! return error('Loading failed', [cause: _])
+user: get-user(7) ?! as err { return error('Loading failed', [cause: err]) }
 
 -- pattern matching of error
-user: get-user(7) ?! match _
+user: get-user(7) ?! match err
     #db-error(err) -> return err
     _ -> default-user
 ```
