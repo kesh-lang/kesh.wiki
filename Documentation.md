@@ -918,6 +918,16 @@ Alternatively, a configuration file may specify the project-wide language versio
 
 Some possible extensions are explored in [Extensions](https://github.com/kesh-lang/kesh/wiki/Extensions).
 
+## Output
+
+The `print` function is an alias for the active runtime's textual output function. In most cases, this is `console.log`.
+
+A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
+
+```lua
+print "Hello, World!"
+```
+
 ## Comments
 
 ```lua
