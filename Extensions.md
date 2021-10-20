@@ -214,7 +214,7 @@ As the name implies, an exception will `crash` the program unless `recover`ed.
 
 ## Contracts
 
-The `contract` directive enables the `require` and `ensure` keywords within functions.
+The `contract` directive enables the `expect` and `ensure` keywords within functions.
 
 Each of the keywords evaluate one (inline) or more (block) expressions.
 
@@ -224,7 +224,7 @@ For the `ensure` keyword, `result` refers to the return value of the function.
 #kesh 2021 + contract + fp
 
 int-sqrt: (x) ->
-    require x >= 0
+    expect x >= 0
     ensure
         result * result <= x
         (result + 1) * (result + 1) > x
