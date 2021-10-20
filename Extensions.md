@@ -185,7 +185,9 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 ## Exceptions
 
-The `exception` directive enables exceptions, using the `crash` keyword to "throw" or "raise" an exception.
+The `exception` directive enables exceptions.
+
+The `crash` keyword is used to "throw" or "raise" an exception.
 
 The `recover` keyword is used to "catch" an exception thrown/raised.
 
