@@ -474,17 +474,6 @@ sum   --> #number 142
 diff  --> #number 58
 ```
 
-### Side-effecting functions
-
-Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
-
-```lua
-big-red-button: () *->
-    missile.launch()
-```
-
-A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
-
 ### Heavy functions
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
@@ -510,6 +499,17 @@ person: [
 The compiler should warn when using a heavy function in a way that may cause problems.
 
 All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+
+### Side-effecting functions
+
+Functions that have [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
+
+```lua
+big-red-button: () *->
+    missile.launch()
+```
+
+A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
 
 ### Variadic functions
 
