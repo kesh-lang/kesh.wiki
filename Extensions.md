@@ -2,7 +2,7 @@ These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Docu
 
 ## Standard
 
-The `standard` directive enables the standard extensions for the active version of the language.
+The `standard` directive enables all the standard extensions for the active version of the language.
 
 ```lua
 #kesh 2021 + standard
