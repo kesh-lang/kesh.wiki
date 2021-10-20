@@ -227,7 +227,7 @@ sqrt-int: (x) ->
     require
         x >= 0
 
-    x |> math.sqrt >> math.floor
+    x |> sqrt >> floor
 
     ensure
         result * result <= x
