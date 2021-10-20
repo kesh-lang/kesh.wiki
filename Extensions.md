@@ -1,11 +1,11 @@
 These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
 
-## Common
+## Standard
 
-The `common` directive enables the most common extensions for the active version of the language.
+The `standard` directive enables the standard extensions for the active version of the language.
 
 ```lua
-#kesh 2021 + common
+#kesh 2021 + standard
 ```
 
 ## Static imports
