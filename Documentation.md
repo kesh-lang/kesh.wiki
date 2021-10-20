@@ -488,7 +488,9 @@ set document.querySelector('.button').onclick: () => alert this.innerHTML
 
 Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
 
-Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection. Collection methods may be written using a shorthand syntax.
+Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+
+Collection methods may be written using a shorthand syntax.
 
 ```lua
 person: [
