@@ -163,7 +163,7 @@ stage: match person.age
 The `loop` directive enables imperative loop statements.
 
 ```lua
-#kesh 2021 + loop + range
+#kesh 2021 + loop + async + range
 
 -- infinite loop
 loop
