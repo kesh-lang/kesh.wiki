@@ -663,7 +663,7 @@ if page.title? and page.author?
 (_, answer): (0, 42)
 ```
 
-It may also be used by [language extensions](#extensions), where it may also be used as a placeholder.
+It's also used by [language extensions](#extensions), where its semantic meaning may also be that of a placeholder.
 
 ### Spread and rest
 
