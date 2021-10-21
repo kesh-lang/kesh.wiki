@@ -695,7 +695,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #circle: [ radius: #number ]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #array(#string)              -- array
+#strings: #array[#string]              -- array
 #result: #string | #strings            -- union
 
 #greet: (name: #string) -> #string     -- function (lightweight)
@@ -728,7 +728,7 @@ joe of #primate  --> #boolean true
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
 
 ```lua
-#string-array: #array(#number: #string)
+#string-array: #array[#number: #string]
 ```
 
 ### Type annotation
