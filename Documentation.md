@@ -728,7 +728,9 @@ joe of #primate  --> #boolean true
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
 
 ```lua
-#string-array: #array[#number: #string]
+#numbers-and-strings: [ #string: #string | #number ]
+
+#array-of-strings: #array[ #number: #string ]
 ```
 
 ### Type annotation
