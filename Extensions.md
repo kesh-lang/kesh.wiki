@@ -215,7 +215,7 @@ As the keywords imply, an exception will `crash` the program unless `avert`ed.
 
 The `contract` directive enables [Eiffel like](https://www.eiffel.org/doc/eiffel/ET-_Design_by_Contract_%28tm%29%2C_Assertions_and_Exceptions) `require` and `ensure` keywords within functions.
 
-Each of the keywords evaluate one (inline) or more (block) expressions.
+Each of the keywords evaluate one (inline) or more (block) conditions (expressions) that must be fulfilled.
 
 For the `ensure` keyword, `result` refers to the return value of the function.
 
