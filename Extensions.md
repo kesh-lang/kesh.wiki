@@ -209,7 +209,7 @@ safety-check: (radiation) ->
     console.warn error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
-As the name implies, an exception will `crash` the program unless `avert`ed.
+As the keywords imply, an exception will `crash` the program unless `avert`ed.
 
 ## Contracts
 
