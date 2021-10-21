@@ -205,8 +205,8 @@ safety-check: (radiation) ->
     if radiation > 3
         crash error("lethal levels of roentgen", [radiation])
 
-{ safety-check(radiation) } avert err
-    console.warn error("Well, that's not great, but it's not horrifying")
+{ safety-check(radiation) } avert cause
+    console.warn error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
 As the name implies, an exception will `crash` the program unless `recover`ed.
