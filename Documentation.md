@@ -490,7 +490,7 @@ set document.querySelector('.button').onclick: () => alert this.innerHTML
 
 Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
-Heavy functions can also be created using a [function definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#function_declarations).
+Heavy functions can also be created using a [function definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function).
 
 ```lua
 greet([name, friend]):
