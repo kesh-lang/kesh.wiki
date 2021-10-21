@@ -196,7 +196,7 @@ The `exception` directive enables exceptions.
 
 The `crash` keyword is used to "throw" or "raise" an exception.
 
-The `recover` keyword is used to "catch" an exception thrown/raised.
+The `avert` keyword is used to "catch" an exception thrown/raised.
 
 ```lua
 #kesh 2021 + exception
@@ -205,9 +205,8 @@ safety-check: (radiation) ->
     if radiation > 3
         crash error("lethal levels of roentgen", [radiation])
 
-{ safety-check(radiation) } recover err {
-    console.notice error("Well, that's not great, but it's not horrifying", [cause: err])
-}
+{ safety-check(radiation) } avert err
+    console.warn error("Well, that's not great, but it's not horrifying")
 ```
 
 As the name implies, an exception will `crash` the program unless `recover`ed.
