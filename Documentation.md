@@ -657,13 +657,13 @@ if page.title? and page.author?
 
 ### Blank
 
-`_` is the blank operator. It may be used to ignore a value, for example when unpacking.
+`_` is the blank operator. It evaluates to `#none` and may be used to ignore a value, for example when unpacking.
 
 ```lua
 (_, answer): (0, 42)
 ```
 
-It may also be used by [language extensions](#extensions), where its semantics may differ.
+It may also be used by [language extensions](#extensions), where it may also be used as a placeholder.
 
 ### Spread and rest
 
