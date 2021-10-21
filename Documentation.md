@@ -698,7 +698,8 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #strings: #array(#string)              -- array
 #result: #string | #strings            -- union
 
-#greet: (name: #string) -> #string     -- function
+#greet: (name: #string) -> #string     -- function (lightweight)
+#speak: () => #string                  -- method (heavy function)
 ```
 
 #### Collection
