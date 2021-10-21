@@ -204,7 +204,7 @@ If no key is specified, and the value is provided by an identifier, that identif
 
 ```lua
 people: [joe, jane]
---> #collection [joe: joe, jane: jane]
+--> #object [joe: joe, jane: jane]
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are handled as strings.
@@ -268,7 +268,7 @@ human: primate [
 joe: human [
     name: "Joe"
 ]
---> #collection [ name: 'Joe', tail: false, walks: true, talks: true ]
+--> #object [ name: 'Joe', tail: false, walks: true, talks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -295,7 +295,7 @@ joe: person [
 ]
 
 joe
---> #collection [name: 'Joe', say: (words) -> { … }]
+--> #object [name: 'Joe', say: (words) -> { … }]
 
 joe.say "Hi!"
 --> #string 'Joe says: Hi!'
@@ -367,7 +367,7 @@ A tuple or collection's values may be accessed using dot notation.
 
 ```lua
 people.0  -- number
---> #collection [ name: 'Joe', age: 27 ]
+--> #object [ name: 'Joe', age: 27 ]
 
 person.name  -- name
 --> #string 'Joe'
@@ -828,7 +828,7 @@ number:     #number '42'    --> #number 42
 string:     #string 42      --> #string '42'
 symbol:     #symbol 42      --> #symbol @('42')
 tuple:      #tuple 42       --> #number 42
-collection: #collection 42  --> #number[ 42 ]
+object:     #object 42      --> #number[ 42 ]
 ```
 
 ## Modules
