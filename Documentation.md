@@ -462,6 +462,8 @@ Function application is right associative.
 print greet joe  -- equivalent to: print(greet(joe))
 ```
 
+Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting), you can not use a function before it is defined.
+
 ### Multiple return values
 
 A function may return multiple values by simply returning a tuple.
