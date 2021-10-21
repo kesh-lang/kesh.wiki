@@ -132,7 +132,7 @@ hello: '''Hello,
 The naming rules of global symbols are the same as for [names](#naming). Secret symbols may be given a string description.
 
 ```lua
-global: @foo
+global: @cool
 secret: @('unique, non-global symbol')  -- can only be referenced by the name it is assigned to
 ```
 
@@ -925,7 +925,7 @@ time: regex"\b { hours } : { minutes } \b"  -- interpolation
 The language core is small by design. Any additional language features must be explicitly enabled using an [interpreter directive](https://en.wikipedia.org/wiki/Interpreter_directive) at the top of the file, specifying both the language version and any features to be enabled or disabled.
 
 ```lua
-#kesh 2021 + foo
+#kesh 2021 + standard
 ```
 
 Tying the source code to a specific version enables the language to evolve without risk of breaking backward compatibility. Legacy source code is guaranteed to always run as expected, using the specified version of the language.
@@ -933,7 +933,7 @@ Tying the source code to a specific version enables the language to evolve witho
 The directive may also take the form of a [shebang](https://en.wikipedia.org/wiki/Shebang_(Unix)), using `/usr/bin/env` to resolve the `kesh` executable.
 
 ```lua
-#!/usr/bin/env kesh 2021 + foo
+#!/usr/bin/env kesh 2021 + standard
 ```
 
 This serves two purposes, as the file can now be easily made executable on *nix systems.
