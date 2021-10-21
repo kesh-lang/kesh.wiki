@@ -476,27 +476,33 @@ diff  --> #number 58
 
 ### Heavy functions
 
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems. To prevent headache, lightweight functions (`->`) are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) with no binding to `this`.
 
-To prevent headache, lightweight functions (`->`) are [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) with no binding to `this`.
+Heavy functions are functions having a binding to `this`.
 
-Heavy functions (`=>`) are [function expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function) with a binding to `this`.
+The heavy function literal (`=>`) may be used just like a lightweight function.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
 ```
 
-Note how the semantic meaning of `=>` differs from ECMAScript's arrow functions.
+Note how the semantic meaning of `=>` differs from that of ECMAScript's arrow functions. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+Heavy functions can also be created using a [function definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#function_declarations).
+
+```lua
+greet([name, friend]):
+    greeting: "Hey" if friend else "Hello"
+    "{ greeting }, { name }!"
+```
+
+All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 The compiler should warn when using a heavy function in a way that may cause problems.
 
 #### Methods
 
 Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
-
-Methods may be defined in collection literals using a shorthand syntax.
 
 ```lua
 person: [
