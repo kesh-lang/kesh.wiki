@@ -488,7 +488,7 @@ The heavy function literal (`=>`) may be used just like a lightweight function.
 set document.querySelector('.button').onclick: () => alert this.innerHTML
 ```
 
-Note how the semantic meaning of `=>` differs from that of ECMAScript's arrow functions. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
+Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
 Heavy functions can also be created using a [function definition](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Functions#function_declarations).
 
