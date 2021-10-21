@@ -828,7 +828,7 @@ number:     #number '42'    --> #number 42
 string:     #string 42      --> #string '42'
 symbol:     #symbol 42      --> #symbol @('42')
 tuple:      #tuple 42       --> #number 42
-object:     #object 42      --> #number[ 42 ]
+object:     #object 42      --> #number [ 42 ]
 ```
 
 ## Modules
