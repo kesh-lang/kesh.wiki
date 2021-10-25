@@ -8,28 +8,6 @@ The `standard` directive enables all the [standard](https://en.wikipedia.org/wik
 #kesh 2021 + standard
 ```
 
-## Static imports
-
-The `import` directive enables static imports of other modules with the `import` keyword.
-
-```lua
-#kesh 2021 + import
-
-import module: 'module.kesh'
-import [foo]: 'module.kesh'
-import [foo as alias]: 'module.kesh'
-import [foo, bar]: 'module.kesh'
-import 'module.kesh'
-```
-
-It's also possible to import individual items from the [global](#global) object.
-
-```lua
-import JSON
-import Promise
-import Math
-```
-
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
