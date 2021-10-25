@@ -77,9 +77,9 @@ sqrt: (number) ->
 The `async` directive enables the `async` and `await` keywords.
 
 ```lua
-#kesh 2021 + async
+#kesh 2021 + async + global
 
-sleep: async (seconds) -> promise (resolve) -> setTimeout(resolve, seconds * 1000)
+sleep: async (seconds) -> Promise (resolve) -> setTimeout(resolve, seconds * 1000)
 
 print "Hold up"
 await sleep 1
