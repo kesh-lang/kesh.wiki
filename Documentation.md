@@ -204,7 +204,7 @@ If no key is specified, and the value is provided by an identifier, that identif
 
 ```lua
 people: [joe, jane]
---> #object [joe: joe, jane: jane]
+--> #object [ joe: joe, jane: jane ]
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are handled as strings.
@@ -296,7 +296,7 @@ joe: person [
 ]
 
 joe
---> #object [name: 'Joe', say: (words) -> { … }]
+--> #object [ name: 'Joe', say: (words) -> { … } ]
 
 joe.say "Hi!"
 --> #string 'Joe says: Hi!'
