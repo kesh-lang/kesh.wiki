@@ -22,5 +22,6 @@ import 'module.kesh'
 The `import` declaration can also import individual items from the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
 
 ```lua
+import window
 import [JSON, Promise, Math]
 ```
