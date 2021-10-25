@@ -477,17 +477,6 @@ sum   --> #number 142
 diff  --> #number 58
 ```
 
-### Side-effecting functions
-
-Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
-
-```lua
-big-red-button: () *->
-    missile.launch()
-```
-
-A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
-
 ### Variadic functions
 
 [Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
@@ -498,6 +487,17 @@ sum: (...numbers) -> numbers.reduce (acc, num) -> acc + num
 sum(1, 2, 3)
 --> #number 6
 ```
+
+### Side-effecting functions
+
+Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
+
+```lua
+big-red-button: () *->
+    missile.launch()
+```
+
+A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
 
 ### Methods
 
