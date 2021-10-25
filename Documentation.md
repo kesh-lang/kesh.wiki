@@ -505,7 +505,7 @@ A side-effecting function will _not_ implicitly return its last evaluated expres
 
 To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
-Methods (`=>`) are functions _having_ a binding to `this`, for situations where it is needed. It may be used just like a function.
+Methods (`=>`) are functions _having_ a binding to `this`, for when it is needed. It may be used just like a function.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
