@@ -499,34 +499,6 @@ sum(1, 2, 3)
 --> #number 6
 ```
 
-### Modifiers
-
-Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
-
-```lua
-invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
-
-favorite-color: (color) -> (collection) -> [ collection..., color ]  -- currying
-
-logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
-    -- todo: perform logging
-    function.apply(this, arguments...)  -- function application with the spread operator
-```
-
-```lua
-black-knight: invincible favorite-color('blue') [
-    name: "The Black Knight"
-    color: "black"
-    speak: logged () => "I'm { this.name }!"
-]
-
-black-knight.color
---> #string "blue"
-
-black-knight.speak()
---> #string "I'm invincible!"
-```
-
 ### Methods
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
@@ -561,6 +533,34 @@ person: [
 All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 The compiler should warn when using a method in a way that may cause problems.
+
+### Modifiers
+
+Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
+
+```lua
+invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
+
+favorite-color: (color) -> (collection) -> [ collection..., color ]  -- currying
+
+logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
+    -- todo: perform logging
+    function.apply(this, arguments...)  -- function application with the spread operator
+```
+
+```lua
+black-knight: invincible favorite-color('blue') [
+    name: "The Black Knight"
+    color: "black"
+    speak: logged () => "I'm { this.name }!"
+]
+
+black-knight.color
+--> #string "blue"
+
+black-knight.speak()
+--> #string "I'm invincible!"
+```
 
 ## Output
 
