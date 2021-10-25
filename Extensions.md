@@ -72,6 +72,20 @@ await sleep 1
 print "Hey!"
 ```
 
+## Generator
+
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*) by marking [methods](#methods) with `*` and using the `yield` keyword.
+
+```lua
+#kesh 2021 + generator + loop
+
+*id-maker():
+    let index: 0
+    loop
+        yield index
+        set index: index + 1
+```
+
 ## Globals
 
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
