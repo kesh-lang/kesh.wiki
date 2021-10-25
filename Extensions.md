@@ -126,7 +126,7 @@ print << negate << square  -- backward function composition
 
 ### Pipe operator
 
-The pipe `|>` and blank `_` operators allow values to be piped into expressions.
+The pipe `|>`, reverse pipe `<|` and blank `_` operators allow values to be piped into expressions.
 
 ```lua
 answer: 20
