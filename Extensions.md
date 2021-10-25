@@ -231,7 +231,7 @@ time: regex"\b { hours } : { minutes } \b"  -- interpolation
 
 ## Exceptions
 
-The `exception` directive enables exceptions and `try` blocks.
+The `exception` directive enables exceptions and `try…avert` blocks.
 
 The `crash` keyword is used to "throw" or "raise" an exception.
 
