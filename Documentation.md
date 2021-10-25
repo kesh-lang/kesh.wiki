@@ -853,13 +853,13 @@ The built-in data types are (also) collections with constants and helper functio
 In fact, they are [functions](#functions) performing type conversion.
 
 ```lua
-boolean:    #boolean 42     --> #boolean true
-number:     #number '42'    --> #number 42
-string:     #string 42      --> #string "42"
-symbol:     #symbol 42      --> #symbol @("42")
-tuple:      #tuple 42       --> #number 42
-array:      #array 42       --> #array [ 42 ]
-object:     #object 42      --> #number [ 42 ]
+boolean: #boolean 42     --> #boolean true
+number:  #number '42'    --> #number 42
+string:  #string 42      --> #string "42"
+symbol:  #symbol 42      --> #symbol @("42")
+tuple:   #tuple 42       --> #number 42
+array:   #array 42       --> #array [ 42 ]
+object:  #object 42      --> #number [ 42 ]
 ```
 
 ## Modules
