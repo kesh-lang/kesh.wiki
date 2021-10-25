@@ -224,8 +224,7 @@ For the `ensure` keyword, `result` refers to the return value of the function.
 #kesh 2021 + contract + fp
 
 sqrt-int: (x) ->
-    require
-        x >= 0
+    require x >= 0
 
     x |> sqrt >> floor
 
