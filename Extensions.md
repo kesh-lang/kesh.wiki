@@ -22,6 +22,8 @@ import [foo, bar]: 'module.kesh'
 import 'module.kesh'
 ```
 
+It also enables static imports of 
+
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
@@ -58,26 +60,14 @@ set joe.name: "Joseph"
 set joe.nickname: "Joe"
 ```
 
-## Async
-
-The `async` directive enables the `async` and `await` keywords.
-
-```lua
-#kesh 2021 + async
-
-sleep: async (seconds) -> promise (resolve) -> setTimeout(resolve, seconds * 1000)
-
-print "Hold up"
-await sleep 1
-print "Hey!"
-```
-
 ## Globals
 
-The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
+The `global` directive enables access to the (writable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
 
 ```lua
 #kesh 2021 + global + mutation
+
+JSON.stringify data
 
 set global.answer: 42
 answer
@@ -95,6 +85,20 @@ sqrt: (number) ->
     if number < 0
         return
     -- calculate the square root of number
+```
+
+## Async
+
+The `async` directive enables the `async` and `await` keywords.
+
+```lua
+#kesh 2021 + async
+
+sleep: async (seconds) -> promise (resolve) -> setTimeout(resolve, seconds * 1000)
+
+print "Hold up"
+await sleep 1
+print "Hey!"
 ```
 
 ## Ranges
