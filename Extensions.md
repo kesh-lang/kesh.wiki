@@ -231,7 +231,7 @@ time: regex"\b { hours } : { minutes } \b"  -- interpolation
 
 ## Exceptions
 
-The `exception` directive enables exceptions.
+The `exception` directive enables exceptions and `try` blocks.
 
 The `crash` keyword is used to "throw" or "raise" an exception.
 
@@ -244,7 +244,7 @@ check: (radiation) ->
     if radiation > 3
         crash Error("lethal levels of roentgen", [radiation])
 
-{ check 3.6 } avert (cause)
+try { check 3.6 } avert (cause)
     console.warn Error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
