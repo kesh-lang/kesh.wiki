@@ -232,10 +232,10 @@ The `avert` keyword is used to "catch" an exception thrown/raised within a block
 
 check: (radiation) ->
     if radiation > 3
-        crash error("lethal levels of roentgen", [radiation])
+        crash Error("lethal levels of roentgen", [radiation])
 
 { check 3.6 } avert (cause)
-    console.warn error("Well, that's not great, but it's not horrifying", [cause])
+    console.warn Error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
 As the keywords imply, an exception will `crash` the program unless `avert`ed.
