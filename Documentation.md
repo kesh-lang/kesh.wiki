@@ -1,6 +1,6 @@
 **kesh** is what JavaScript might have looked like if it was designed today, without its historical baggage.
 
-<sub>Note: Nothing is written in stone. Everything (except immutable values) is subject to change.</sub>
+<sub>Note: Nothing is written in stone.</sub>
 
 ## Expressions
 
