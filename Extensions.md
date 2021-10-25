@@ -72,20 +72,6 @@ await sleep 1
 print "Hey!"
 ```
 
-## Generator
-
-The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*) by marking [methods](#methods) with `*` and using the `yield` keyword.
-
-```lua
-#kesh 2021 + generator + loop
-
-*id-maker():
-    let index: 0
-    loop
-        yield index
-        set index: index + 1
-```
-
 ## Globals
 
 The `global` directive enables access to the (mutable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
@@ -175,7 +161,7 @@ stage: match person.age
 
 ## Imperative loops
 
-The `loop` directive enables imperative loop statements.
+The `loop` directive enables imperative loop statements with support for `break` and `continue` keywords.
 
 ```lua
 #kesh 2021 + loop + async + range
@@ -190,6 +176,8 @@ loop 1 to 3
 
 -- loop over an iterable's elements
 loop 1..10 as number
+    if number % 3 = 0
+        continue
     print number
 
 -- loop over a collection's own enumerable fields
@@ -203,6 +191,25 @@ while everything = 'ok'
 -- traditional for loop
 for { let i: 0, i < 9, set i: i + 1 }
     print i
+```
+
+## Generators
+
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*) by marking [methods](#methods) with `*` and using the `yield` keyword.
+
+```lua
+#kesh 2021 + generator + loop
+
+*id-maker():
+    let index: 0
+    loop
+        yield index
+        set index: index + 1
+
+gen: id-maker()
+print gen.next().value  --> 0
+print gen.next().value  --> 1
+print gen.next().value  --> 2
 ```
 
 ## Regular expressions
