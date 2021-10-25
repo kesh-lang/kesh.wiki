@@ -235,7 +235,7 @@ The `exception` directive enables exceptions and `try` blocks.
 
 The `crash` keyword is used to "throw" or "raise" an exception.
 
-The `avert` keyword is used to "catch" an exception thrown/raised within a block.
+The `avert` keyword is used to "catch" an exception thrown/raised within a `try` block.
 
 ```lua
 #kesh 2021 + exception
