@@ -956,6 +956,15 @@ Alternatively, a configuration file may specify the project-wide language versio
 
 Some possible extensions are explored in [Extensions](https://github.com/kesh-lang/kesh/wiki/Extensions).
 
+## Reserved words
+
+List of reserved words in **kesh**:
+
+```lua
+```
+
+Any keyword may be used as a name, also within blocks. The keyword will no longer be available within that scope.
+
 ## Comments
 
 ```lua
@@ -966,11 +975,4 @@ Compiler warnings may be silenced using a `hush` comment.
 
 ```lua
 noisy code  -- hush
-```
-
-## Reserved words
-
-List of reserved words in **kesh**:
-
-```lua
 ```
