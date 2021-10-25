@@ -639,7 +639,7 @@ true or false
 
 Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this
 
-### Type-testing
+### Type testing
 
 `is` and `isnt` test whether a value is of a runtime type.
 
@@ -647,6 +647,8 @@ Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://dev
 42 is #number    --> #boolean true
 42 isnt #string  --> #boolean true
 ```
+
+### Inheritance testing
 
 `inherits` tests whether a collection has another collection in its prototype chain.
 
