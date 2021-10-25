@@ -154,8 +154,9 @@ stage: match person.age
     1 | 2    -> 'toddler'
     3..<18   -> 'kid'
     18..<60  -> 'adult'
-    60..122  -> 'senior'
-    _        -> 'kurzweil'
+    60..<123 -> 'senior'
+    123..∞   -> 'kurzweil'
+    _        -> 'invalid'
 ```
 
 ## Imperative loops
