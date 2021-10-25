@@ -503,9 +503,9 @@ A side-effecting function will _not_ implicitly return its last evaluated expres
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
-To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
+To prevent headache, functions `->` are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
-[Methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) (`=>`) are functions _having_ a binding to `this`.
+[Methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) `=>` are functions _having_ a binding to `this`.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
@@ -902,7 +902,7 @@ import [default as lodash]: 'lodash'
 
 ## Embedded languages
 
-Compiled programming languages can be embedded within **kesh** using code literals (` `` `).
+Compiled programming languages can be embedded within **kesh** using backticks.
 
 Tagged code literals (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
 
