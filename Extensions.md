@@ -178,7 +178,7 @@ loop 1..10 as number
     print number
 
 -- loop over a collection's own enumerable fields
-loop object.entries(person) as (key, value)
+loop #object.entries(person) as (key, value)
     print(key, value)
 
 -- traditional while loop
