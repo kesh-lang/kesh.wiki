@@ -191,6 +191,30 @@ for { let i: 0, i < 9, set i: i + 1 }
     print i
 ```
 
+## Regular expressions
+
+The `regex` directive enables regular expressions as an [embedded language](https://github.com/kesh-lang/kesh/wiki/Documentation#embedded-languages).
+
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or string literals tagged with `regex`.
+
+Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
+
+```lua
+regex`(?im)^[a-z]+$`  -- leading mode modifier
+```
+
+```lua
+regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+```
+
+String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
+
+```lua
+hours: regex'1[0-2]|0?[1-9]'
+minutes: regex'(?<minutes>[0-5][0-9])'
+time: regex"\b { hours } : { minutes } \b"  -- interpolation
+```
+
 ## Exceptions
 
 The `exception` directive enables exceptions.
