@@ -253,12 +253,11 @@ For the `ensure` keyword, `result` refers to the return value of the function.
 
 sqrt-int: (x) ->
     require x >= 0
-
-    x |> sqrt >> floor
-
     ensure
         result * result <= x
         (result + 1) * (result + 1) > x
+    
+    x |> sqrt >> floor
 ```
 
 ## Defer
