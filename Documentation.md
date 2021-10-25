@@ -477,41 +477,6 @@ sum   --> #number 142
 diff  --> #number 58
 ```
 
-### Methods
-
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
-
-To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
-
-Methods (`=>`) are functions _having_ a binding to `this`, for situations where it is needed. It may be used just like a function.
-
-```lua
-set document.querySelector('.button').onclick: () => alert this.innerHTML
-```
-
-Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
-
-Methods can also be created using the method definition shorthand.
-
-```lua
-greet([name, friend]):
-    greeting: "Hey" if friend else "Hello"
-    "{ greeting }, { name }!"
-```
-
-They are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
-
-```lua
-person: [
-    name: "Joe"
-    speak(): "Hi, I'm { this.name }."
-]
-```
-
-All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
-
-The compiler should warn when using a method in a way that may cause problems.
-
 ### Side-effecting functions
 
 Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
@@ -561,6 +526,41 @@ black-knight.color
 black-knight.speak()
 --> #string "I'm invincible!"
 ```
+
+### Methods
+
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
+
+To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
+
+Methods (`=>`) are functions _having_ a binding to `this`, for situations where it is needed. It may be used just like a function.
+
+```lua
+set document.querySelector('.button').onclick: () => alert this.innerHTML
+```
+
+Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
+
+Methods can also be created using the method definition shorthand.
+
+```lua
+greet([name, friend]):
+    greeting: "Hey" if friend else "Hello"
+    "{ greeting }, { name }!"
+```
+
+They are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+
+```lua
+person: [
+    name: "Joe"
+    speak(): "Hi, I'm { this.name }."
+]
+```
+
+All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+
+The compiler should warn when using a method in a way that may cause problems.
 
 ## Output
 
