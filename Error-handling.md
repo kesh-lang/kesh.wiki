@@ -10,5 +10,5 @@ get-user: (id: #number) -> !#user  -- equivalent to #user | #error
 user: get-user(7) ?! default-user
 
 -- propagate error, return early
-user: get-user(7) ?! as (err) { return Error('Loading failed', [cause: err]) }
+user: get-user(7) ?! as err { return Error('Loading failed', [ cause: err ]) }
 ```
