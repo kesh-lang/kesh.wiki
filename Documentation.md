@@ -505,7 +505,7 @@ A side-effecting function will _not_ implicitly return its last evaluated expres
 
 To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
-Methods (`=>`) are functions _having_ a binding to `this`, for when it is needed. It may be used just like a function.
+[Methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) (`=>`) are functions _having_ a binding to `this`.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
@@ -513,15 +513,7 @@ set document.querySelector('.button').onclick: () => alert this.innerHTML
 
 Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
-Methods can also be created using the method definition shorthand.
-
-```lua
-greet([name, friend]):
-    greeting: "Hey" if friend else "Hello"
-    "{ greeting }, { name }!"
-```
-
-They are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+Methods are typically created within a collection literal using the method declaration shorthand.
 
 ```lua
 person: [
