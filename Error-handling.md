@@ -4,7 +4,7 @@ Exploration of error handling, inspired by [vlang](https://github.com/vlang/v/bl
 -- function possibly returning an error
 get-user: (id: #number) -> #user | #error
     db.get(table: 'user', id) ? Error "User { id } not found"
-    -- returns an #error if db.get() returns #nothing
+    -- returns an #error if db.get() returns #none
 
 -- ignore error, fallback to default value
 user: get-user(7) ?! default-user
