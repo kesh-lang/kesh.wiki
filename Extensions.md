@@ -155,7 +155,7 @@ stage: match person.age
     3..<18   -> 'kid'
     18..<60  -> 'adult'
     60..<123 -> 'senior'
-    123..∞   -> 'kurzweil'
+    123..infinity -> 'kurzweil'
     _        -> 'invalid'
 ```
 
