@@ -719,7 +719,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #result: #string | #strings            -- union
 
 #greet: (name: #string) -> #string     -- function
-#speak: () => #string                  -- method
+#speak: (words: #string) => #string    -- method
 
 #players: #set(#player)                -- set
 #scores: #map(#player, #number)        -- map
