@@ -888,7 +888,7 @@ import [default as lodash]: 'lodash'
 
 ## Embedded languages
 
-Compiled programming languages can be embedded within **kesh** using code literals (` `…` `).
+Compiled programming languages can be embedded within **kesh** using code literals (` `` `).
 
 Tagged code literals (combined with [extensions](#extensions)) enable the embedding of other compiled programming languages.
 
