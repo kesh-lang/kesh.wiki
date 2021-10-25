@@ -4,7 +4,7 @@
 
 ## Expressions
 
-Everything is an expression.
+Everything (except naming) is an expression.
 
 ## Values
 
@@ -818,8 +818,8 @@ The built-in data types are (also) collections with constants and helper functio
 #string.fromCharCode(72, 105)  --> #string "Hi"
 #symbol.for 'size'             --> #symbol @size
 #tuple.names position          --> #array [ "lat", "lon" ]
+#array.from position           --> #array [ 51.9972, -0.7419 ]
 #object.values joe             --> #array [ "Joe", 27 ]
-#array.of(1, 2, 3)             --> #array [ 1, 2, 3 ]
 ```
 
 #### Type conversion
