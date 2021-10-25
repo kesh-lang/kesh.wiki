@@ -1,6 +1,6 @@
 **kesh** is what JavaScript might have looked like if it was designed today, without its historical baggage.
 
-<sub>Note: Nothing is written in stone.</sub>
+<sub>Note: This is a work in progress. Nothing is written in stone.</sub>
 
 ## Expressions
 
