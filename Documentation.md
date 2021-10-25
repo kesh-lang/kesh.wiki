@@ -4,7 +4,7 @@
 
 ## Expressions
 
-Everything (except naming) is an expression.
+Everything except naming is an expression.
 
 ## Values
 
