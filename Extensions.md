@@ -22,7 +22,13 @@ import [foo, bar]: 'module.kesh'
 import 'module.kesh'
 ```
 
-It also enables static imports of 
+It's also possible to import individual items from the [global](#global) object.
+
+```lua
+import JSON
+import Promise
+import Math
+```
 
 ## Mutation
 
@@ -62,12 +68,13 @@ set joe.nickname: "Joe"
 
 ## Globals
 
-The `global` directive enables access to the (writable) [`global` collection](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
+The `global` directive enables access to the (writable) [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) and imports all its items.
 
 ```lua
 #kesh 2021 + global + mutation
 
-JSON.stringify data
+JSON.stringify joe
+--> "{\"name\":\"Joe\",\"age\":27}"
 
 set global.answer: 42
 answer
