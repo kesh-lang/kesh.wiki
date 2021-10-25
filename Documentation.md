@@ -504,7 +504,7 @@ sum(1, 2, 3)
 Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation with the spread operator
+invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
 
 favorite-color: (color) -> (collection) -> [ collection..., color ]  -- currying
 
