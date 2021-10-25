@@ -99,8 +99,8 @@ double: "\"escaped\" string"
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string literal.
 
 ```lua
-answer: "The answer is { 32 + 10 }"  --> #string 'The answer is 42'
-greeting: "Hey, { joe.name }!"       --> #string 'Hey, Joe!'
+answer: "The answer is { 32 + 10 }"  --> #string "The answer is 42"
+greeting: "Hey, { joe.name }!"       --> #string "Hey, Joe!"
 ```
 
 #### Tagged
@@ -122,7 +122,7 @@ Multiline single- and double-quoted string literals follow the same rules as [Ju
 ```lua
 hello: '''Hello,
           world!'''
---> #string 'Hello,\nworld!'
+--> #string "Hello,\nworld!"
 ```
 
 ### Symbols
@@ -231,7 +231,7 @@ numbers: [1, 2, 3]
 
 ```lua
 numbers.join(', ')
---> #string '1, 2, 3'
+--> #string "1, 2, 3"
 ```
 
 All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
@@ -269,7 +269,7 @@ human: primate [
 joe: human [
     name: "Joe"
 ]
---> #object [ name: 'Joe', tail: false, walks: true, talks: true ]
+--> #object [ name: "Joe", tail: false, walks: true, talks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -296,10 +296,10 @@ joe: person [
 ]
 
 joe
---> #object [ name: 'Joe', say: (words) -> { … } ]
+--> #object [ name: "Joe", say: (words) -> { … } ]
 
 joe.say "Hi!"
---> #string 'Joe says: Hi!'
+--> #string "Joe says: Hi!"
 ```
 
 #### Concatenation
@@ -337,7 +337,7 @@ person: [
 ]
 
 object.keys person
---> #array [ 'name' ]
+--> #array [ "name" ]
 ```
 
 It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
@@ -368,13 +368,13 @@ A tuple or collection's values may be accessed using dot notation.
 
 ```lua
 people.0  -- number
---> #object [ name: 'Joe', age: 27 ]
+--> #object [ name: "Joe", age: 27 ]
 
 person.name  -- name
---> #string 'Joe'
+--> #string "Joe"
 
 person.'full name'  -- string
---> #string 'Joe Doe'
+--> #string "Joe Doe"
 
 person.@cool  -- symbol
 --> #boolean true
@@ -384,7 +384,7 @@ Like [computed keys](#computed-keys), the key may be specified using an inline e
 
 ```lua
 person.{ secret }
---> #string 'I can moonwalk!'
+--> #string "I can moonwalk!"
 ```
 
 The bottom prototype is the unit type [`#none`](#nothing), a collection that only ever returns itself.
@@ -454,7 +454,7 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 joe: [ name: "Joe", friend: true ]
 
 greet joe  -- equivalent to: greet(joe)
---> #string 'Hey, Joe!'
+--> #string "Hey, Joe!"
 ```
 
 Function application is right associative.
@@ -560,7 +560,7 @@ black-knight: invincible favorite-color('blue') [
 ]
 
 black-knight.color
---> #string 'blue'
+--> #string "blue"
 
 black-knight.speak()
 --> #string "I'm invincible!"
@@ -815,10 +815,10 @@ The built-in data types are (also) collections with constants and helper functio
 
 ```lua
 #number.MAX-SAFE-INTEGER       --> #number 9007199254740991
-#string.fromCharCode(72, 105)  --> #string 'Hi'
+#string.fromCharCode(72, 105)  --> #string "Hi"
 #symbol.for 'size'             --> #symbol @size
-#tuple.names position          --> #array [ 'lat', 'lon' ]
-#object.values joe             --> #array [ 'Joe', 27 ]
+#tuple.names position          --> #array [ "lat", "lon" ]
+#object.values joe             --> #array [ "Joe", 27 ]
 #array.of(1, 2, 3)             --> #array [ 1, 2, 3 ]
 ```
 
@@ -829,8 +829,8 @@ In fact, they are [functions](#functions) performing type conversion.
 ```lua
 boolean:    #boolean 42     --> #boolean true
 number:     #number '42'    --> #number 42
-string:     #string 42      --> #string '42'
-symbol:     #symbol 42      --> #symbol @('42')
+string:     #string 42      --> #string "42"
+symbol:     #symbol 42      --> #symbol @("42")
 tuple:      #tuple 42       --> #number 42
 array:      #array 42       --> #array [ 42 ]
 object:     #object 42      --> #number [ 42 ]
@@ -899,31 +899,14 @@ Untagged code literals are evaluated as TypeScript/JavaScript.
 ```lua
     ```
     let message: string = 'Hello, world!';
-    console.log(message);
     ```
+    
+    print message
 ```
 
 ### Regular expressions
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or string literals tagged with `regex`.
-
-Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
-
-```lua
-regex`(?im)^[a-z]+$`  -- leading mode modifier
-```
-
-```lua
-regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
-```
-
-String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
-
-```lua
-hours: regex'1[0-2]|0?[1-9]'
-minutes: regex'(?<minutes>[0-5][0-9])'
-time: regex"\b { hours } : { minutes } \b"  -- interpolation
-```
+See the [regular expressions](https://github.com/kesh-lang/kesh/wiki/Extensions#regular-expressions) extension.
 
 ## Extensions
 
