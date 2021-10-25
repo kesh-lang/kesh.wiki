@@ -639,6 +639,27 @@ true or false
 
 Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this
 
+### Type-testing
+
+`is` and `isnt` test whether a value is of a type.
+
+```lua
+42 is #number    --> #boolean true
+42 isnt #string  --> #boolean true
+```
+
+`inherits` tests whether a collection has another collection in its prototype chain.
+
+```lua
+joe inherits primate  --> true
+```
+
+`of` tests whether a collection's prototype _is_ the specified collection.
+
+```lua
+joe of human  --> #boolean true
+```
+
 ### Existential
 
 `?` is the existential operator.
@@ -725,8 +746,11 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 joe: #human [ name: "Joe" ]
 
-joe of #human    --> #boolean true
-joe of #primate  --> #boolean true
+joe of #human
+--> #boolean true
+
+joe inherits #primate
+--> #boolean true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
