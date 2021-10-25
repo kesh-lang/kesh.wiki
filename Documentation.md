@@ -217,7 +217,7 @@ An array is a collection whose values are implicitly assigned 0-indexed numeric 
 
 ```lua
 people: arr[joe, jane] -- array of objects
---> #array [joe, jane]
+--> #array [ joe, jane ]
 ```
 
 If the values are all literals, the array type is inferred and the `arr` tag may be dropped.
@@ -336,7 +336,7 @@ person: [
 ]
 
 object.keys person
---> #array ['name']
+--> #array [ 'name' ]
 ```
 
 It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
@@ -695,11 +695,14 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #circle: [ radius: #number ]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #array[ #string ]            -- array
+#strings: #string[]                    -- array, shorthand for #array(#string)
 #result: #string | #strings            -- union
 
 #greet: (name: #string) -> #string     -- function (lightweight)
 #speak: () => #string                  -- method (heavy function)
+
+#players: #set(#player)                -- set
+#scores: #map(#player, #number)        -- map
 ```
 
 #### Collection
@@ -763,8 +766,8 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ```lua
 #walker-talker: [
-    walk: (meter: #number) -> #string
-    talk: (words: #string) -> #string
+    walk: (meters: #number) => #string
+    talk: (words: #string) => #string
 ]
 ```
 
@@ -810,12 +813,12 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
-#number.max-safe-integer       --> #number 9007199254740991
+#number.MAX-SAFE-INTEGER       --> #number 9007199254740991
 #string.fromCharCode(72, 105)  --> #string 'Hi'
-#symbol.for('size')            --> #symbol @size
-#tuple.names(position)         --> #array ['lat', 'lon']
-#object.values(joe)            --> #array ['Joe', 27]
-#array.of(1, 2, 3)             --> #array [1, 2, 3]
+#symbol.for 'size'             --> #symbol @size
+#tuple.names position          --> #array [ 'lat', 'lon' ]
+#object.values joe             --> #array [ 'Joe', 27 ]
+#array.of(1, 2, 3)             --> #array [ 1, 2, 3 ]
 ```
 
 #### Type conversion
@@ -828,6 +831,7 @@ number:     #number '42'    --> #number 42
 string:     #string 42      --> #string '42'
 symbol:     #symbol 42      --> #symbol @('42')
 tuple:      #tuple 42       --> #number 42
+array:      #array 42       --> #array [ 42 ]
 object:     #object 42      --> #number [ 42 ]
 ```
 
