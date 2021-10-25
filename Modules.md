@@ -19,7 +19,7 @@ import [foo, bar]: 'module.kesh'
 import 'module.kesh'
 ```
 
-The `import` declaration can also import individual items from the [global](https://github.com/kesh-lang/kesh/wiki/Extensions#global) object.
+The `import` declaration can also import individual items from the [global](https://github.com/kesh-lang/kesh/wiki/Extensions#globals) object.
 
 ```lua
 import JSON
