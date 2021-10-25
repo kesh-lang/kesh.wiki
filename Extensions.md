@@ -170,7 +170,7 @@ loop
     await client.listen()
 
 -- repeat a block x times using a range (iterable)
-loop 1..3
+loop 1 to 3
     print "hey"
 
 -- loop over an iterable's elements
