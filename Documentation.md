@@ -20,7 +20,7 @@ answer: 42
 
 Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. This is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
-Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections).
+Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections). Naming is not an expression but a [declaration](https://en.wikipedia.org/wiki/Declaration_(computer_programming)).
 
 It is possible to redefine a name, but this is [opt-in](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation) and explicit.
 
