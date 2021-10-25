@@ -670,7 +670,7 @@ if page.title? and page.author?
 `inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
 
 ```lua
-joe inherits primate  --> true
+joe inherits primate  --> #boolean true
 ```
 
 `of` tests whether a collection's prototype _is_ the specified collection.
