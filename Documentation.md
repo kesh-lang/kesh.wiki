@@ -641,7 +641,7 @@ Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://dev
 
 ### Type-testing
 
-`is` and `isnt` test whether a value is of a type.
+`is` and `isnt` test whether a value is of a runtime type.
 
 ```lua
 42 is #number    --> #boolean true
