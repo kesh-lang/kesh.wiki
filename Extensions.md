@@ -195,6 +195,10 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 The `regex` directive enables regular expressions as an [embedded language](https://github.com/kesh-lang/kesh/wiki/Documentation#embedded-languages).
 
+```lua
+#kesh 2021 + regex
+```
+
 [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or string literals tagged with `regex`.
 
 Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
