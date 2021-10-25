@@ -280,7 +280,7 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This technique doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the problematic [`this`](#heavy-functions).
+It also avoids the problematic [`this`](#methods).
 
 ```lua
 person: (spec) ->
@@ -477,15 +477,13 @@ sum   --> #number 142
 diff  --> #number 58
 ```
 
-### Heavy functions
+### Methods
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript that can often lead to problems.
 
-To prevent headache, lightweight functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
+To prevent headache, functions (`->`) are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
-Heavy functions are functions having a binding to `this`.
-
-The heavy function literal (`=>`) may be used just like a lightweight function.
+Methods (`=>`) are functions _having_ a binding to `this`, for situations where it is needed. It may be used just like a function.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
@@ -493,7 +491,7 @@ set document.querySelector('.button').onclick: () => alert this.innerHTML
 
 Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
-Heavy functions can also be created using the function definition syntax.
+Methods can also be created using the method definition shorthand.
 
 ```lua
 greet([name, friend]):
@@ -501,13 +499,7 @@ greet([name, friend]):
     "{ greeting }, { name }!"
 ```
 
-All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
-
-The compiler should warn when using a heavy function in a way that may cause problems.
-
-#### Methods
-
-Heavy functions are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
+They are typically used as collection [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)), where `this` refers to the collection.
 
 ```lua
 person: [
@@ -515,6 +507,10 @@ person: [
     speak(): "Hi, I'm { this.name }."
 ]
 ```
+
+All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+
+The compiler should warn when using a method in a way that may cause problems.
 
 ### Side-effecting functions
 
@@ -722,8 +718,8 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #strings: #string[]                    -- array, shorthand for #array(#string)
 #result: #string | #strings            -- union
 
-#greet: (name: #string) -> #string     -- function (lightweight)
-#speak: () => #string                  -- method (heavy function)
+#greet: (name: #string) -> #string     -- function
+#speak: () => #string                  -- method
 
 #players: #set(#player)                -- set
 #scores: #map(#player, #number)        -- map
