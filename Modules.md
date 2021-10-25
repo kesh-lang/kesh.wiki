@@ -1,6 +1,6 @@
 # Export
 
-A module's last evaluated expression is implicitly exported.
+A module's last evaluated expression is implicitly exported. By convention, an object.
 
 ```lua
 sum: (a, b) -> a + b
