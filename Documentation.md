@@ -224,6 +224,7 @@ If the values are all literals, the array type is inferred and the `arr` tag may
 
 ```lua
 numbers: [1, 2, 3]
+--> #array [ 1, 2, 3 ]
 ```
 
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype methods from ECMAScript.
