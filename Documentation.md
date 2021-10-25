@@ -247,7 +247,7 @@ points: map[
 ]
 ```
 
-Due to the underlying ECMAScript runtime, only indexed types and the [object](#objects) type support inheritance.
+Due to the underlying ECMAScript runtime, only the [object](#objects) type and indexed types support inheritance.
 
 #### Delegation
 
