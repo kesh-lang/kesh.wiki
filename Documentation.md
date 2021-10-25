@@ -667,7 +667,7 @@ if page.title? and page.author?
 
 ### Inheritance testing
 
-`inherits` tests whether a collection has another collection in its prototype chain.
+`inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
 
 ```lua
 joe inherits primate  --> true
