@@ -9,6 +9,6 @@ get-user: (id: #number) -> !#user  -- equivalent to #user | #error
 -- ignore error, fallback to default value
 user: get-user(7) ?! default-user
 
--- propagate error (early return)
+-- propagate error, return early
 user: get-user(7) ?! as err { return error('Loading failed', [cause: err]) }
 ```
