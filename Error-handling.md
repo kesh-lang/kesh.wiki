@@ -6,7 +6,7 @@ get-user: (id: #number) -> !#user  -- equivalent to #user | #error
     db.get(table: 'user', id) ? error "User { id } not found"
     -- returns an #error if db.get() returns #nothing
 
--- default value
+-- fallback to default value
 user: get-user(7) ?! default-user
 
 -- propagate error (early return)
