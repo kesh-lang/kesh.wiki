@@ -37,24 +37,35 @@ let mutable: #boolean
 set mutable: true
 ```
 
-### Collection fields
+### Object fields
 
-Collection fields may also be marked as variable, and redefined using dot notation.
+Object fields may also be marked as variable, and redefined using dot notation.
 
 ```lua
 joe: [ let name: "Joe", age: 27 ]
 set joe.name: "Joseph"
 ```
 
-### Mutable collections
+### Mutable objects
 
-The entire collection may be marked as mutable with the `*` unary operator.
+The entire object may be marked as mutable with the `*` unary operator.
 
 ```lua
 joe: *[ name: "Joe", age: 27 ]
 set joe.name: "Joseph"
 set joe.nickname: "Joe"
 ```
+
+### Mutable collections
+
+Arrays and other indexed collections may also be marked as mutable.
+
+```lua
+people: *arr[]
+people.push joe
+```
+
+[Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
 ## Globals
 
