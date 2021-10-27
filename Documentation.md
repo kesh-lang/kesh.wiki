@@ -891,7 +891,7 @@ query "What is the answer to the ultimate question of life, the universe, and ev
 The `import` function may be used to dynamically import a module.
 
 ```lua
-foo: await import 'foo.kesh'
+oracle: await import 'oracle.kesh'
 ```
 
 A default export must be explicitly (re)named.
