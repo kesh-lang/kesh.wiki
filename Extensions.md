@@ -8,6 +8,16 @@ The `standard` directive enables all the [standard](https://en.wikipedia.org/wik
 #kesh 2021 + standard
 ```
 
+## Web
+
+The `web` directive imports `window` from the [`global`](#globals) object.
+
+```lua
+#kesh 2021 + web
+
+alert "Hello, web!"
+```
+
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
