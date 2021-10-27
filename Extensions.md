@@ -69,7 +69,7 @@ people.push joe
 
 ## Globals
 
-The `global` directive enables access to the (writable) [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) and imports all its items.
+The `globals` directive enables access to the (writable) [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) and imports all its fields in the current scope.
 
 ```lua
 #kesh 2021 + global + mutation
