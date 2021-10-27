@@ -511,7 +511,7 @@ To prevent headache, functions `->` are equivalent to [arrow functions](https://
 set document.querySelector('.button').onclick: () => alert this.innerHTML
 ```
 
-Note how the semantic meaning of `=>` differs from that of ECMAScript. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
+Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
 Methods are typically created within a collection literal using the method declaration shorthand.
 
