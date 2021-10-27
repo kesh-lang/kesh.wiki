@@ -177,7 +177,7 @@ position.lon  --> #number -0.7419
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
 
-Tuples are used for the basic grouping of values, [grouping](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) within expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), module [exports](#exports), the [unit type](#nothing) and more.
+Tuples are used for the basic grouping of values, [nesting](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) of expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), the [unit type](#nothing) and more.
 
 Due to the underlying ECMAScript runtime, tuples are reference types. Ideally, they would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics).
 
@@ -185,7 +185,7 @@ Due to the underlying ECMAScript runtime, tuples are reference types. Ideally, t
 
 Collection is a more advanced data structure for holding keyed and indexed values.
 
-Unlike tuple values, individual collection values must be _either_ linear or associative.
+Unlike tuple values, individual collection values must be _either_ associative or linear.
 
 As in ECMAScript, [arrays](#arrays-and-other-types) are collections, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed, and [functions](#functions) are (also) collections. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
 
@@ -207,11 +207,11 @@ people: [joe, jane]
 --> #object [ joe: joe, jane: jane ]
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are handled as strings.
+Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored as strings.
 
 #### Arrays and other types
 
-Similar to [tagged string literals](#tagged), the `[]` literal can be extended to support a wide range of collection types.
+The collection literal `[]` can be extended to support a wide range of collection types.
 
 An array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
@@ -220,7 +220,7 @@ people: arr[joe, jane] -- array of objects
 --> #array [ joe, jane ]
 ```
 
-If the values are all literals, the array type is inferred and the `arr` tag may be dropped.
+If the values are all literal values, the array type is inferred and the `arr` tag may be dropped.
 
 ```lua
 numbers: [1, 2, 3]
@@ -497,7 +497,7 @@ big-red-button: () *->
     missile.launch()
 ```
 
-A side-effecting function will _not_ implicitly return its last evaluated expression. Instead, the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) keyword may be used.
+A side-effecting function will _not_ implicitly return its last evaluated expression. It will return `#none`, unless the `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension is used to return a value.
 
 ### Methods
 
