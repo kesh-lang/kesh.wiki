@@ -74,12 +74,12 @@ The `globals` directive enables access to the (writable) [`global` object](https
 ```lua
 #kesh 2021 + global + mutation
 
-JSON.stringify joe
---> "{\"name\":\"Joe\",\"age\":27}"
-
 set global.answer: 42
 answer
 --> #number 42
+
+Math.sqrt answer
+--> #number 6.48074069840786
 ```
 
 ## Return
