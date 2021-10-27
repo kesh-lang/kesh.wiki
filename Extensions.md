@@ -300,12 +300,20 @@ The `defer` directive enables the `defer` keyword, similar to that of [Go](https
 ```lua
 #kesh 2021 + defer + loop + range
 
-print 'counting'
+count: () ->
+    print 'counting'
+    
+    loop 1..3 as number
+        defer print number
+    
+    print 'done'
 
-loop 1..10 as number
-    defer print number
-
-print 'done'
+count()
+--> #string "counting"
+--> #number 3
+--> #number 2
+--> #number 1
+--> #string "done"
 ```
 
 ## Definition
