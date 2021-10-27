@@ -18,6 +18,8 @@ The `web` directive imports `window` from the [`global`](#globals) object.
 alert "Hello, web!"
 ```
 
+To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) must be used, as `print` is an alias for `console.log` in module scope.
+
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
