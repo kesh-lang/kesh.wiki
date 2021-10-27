@@ -18,7 +18,7 @@ The `web` directive imports `window` from the [`global`](#globals) object.
 alert "Hello, web!"
 ```
 
-To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) must be used, as `print` is an alias for `console.log` in module scope.
+To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) must be used, as [`print`](https://github.com/kesh-lang/kesh/wiki/Documentation#output) is an alias for `console.log` in module scope.
 
 ## Mutation
 
