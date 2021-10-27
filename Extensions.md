@@ -310,10 +310,10 @@ count: () ->
 
 count()
 --> #string "counting"
+--> #string "done"
 --> #number 3
 --> #number 2
 --> #number 1
---> #string "done"
 ```
 
 ## Definition
