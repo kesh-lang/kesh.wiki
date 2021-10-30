@@ -247,8 +247,6 @@ points: map[
 ]
 ```
 
-Due to the underlying ECMAScript runtime, only the [object](#objects) type and indexed types support inheritance.
-
 #### Delegation
 
 As a prototype-based language, inheritance is achieved by [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
