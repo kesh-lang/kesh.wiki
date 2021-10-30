@@ -877,7 +877,13 @@ Default exports are [considered harmful](https://javascript.info/import-export#a
 
 ### Imports
 
-The [`import`](https://github.com/kesh-lang/kesh/wiki/Extensions#static-imports) keyword statically imports another module's exported values.
+The [`import`](https://github.com/kesh-lang/kesh/wiki/Extensions#static-imports) keyword statically imports another module's exported values by naming.
+
+```lua
+import merge: 'lodash/merge'
+```
+
+Exported objects may be [unpacked](#unpacking) upon import.
 
 ```lua
 -- file: seeker.kesh
@@ -887,13 +893,13 @@ query "What is the answer to the ultimate question of life, the universe, and ev
 --> #number 42
 ```
 
-The `import` function may be used to dynamically import a module.
+The `import` function can also be used to dynamically import a module.
 
 ```lua
 oracle: await import 'oracle.kesh'
 ```
 
-A default export must be explicitly (re)named.
+Any default export must be explicitly (re)named upon import.
 
 ```lua
 import [default as lodash]: 'lodash'
