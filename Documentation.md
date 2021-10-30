@@ -203,7 +203,7 @@ jane: [ name: "Jane", age: 30 ]
 If no key is specified, and the value is provided by an identifier, that identifier's name is used as the value's key.
 
 ```lua
-people: [joe, jane]
+people: [joe, jane]  -- object of fields refering to objects
 --> #object [ joe: joe, jane: jane ]
 ```
 
