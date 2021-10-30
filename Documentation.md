@@ -234,7 +234,7 @@ numbers.join(', ')
 --> #string "1, 2, 3"
 ```
 
-All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects#keyed_collections).
+All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections).
 
 ```lua
 players: set[]
