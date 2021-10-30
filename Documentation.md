@@ -336,7 +336,7 @@ person: [
     @cool: true
 ]
 
-object.keys person
+#object.keys person
 --> #array [ "name" ]
 ```
 
