@@ -667,16 +667,6 @@ joe inherits primate  --> #boolean true
 joe of human  --> #boolean true
 ```
 
-### Blank
-
-`_` is the blank operator. It evaluates to `#none` and may be used to ignore a value, for example when unpacking.
-
-```lua
-(_, answer): (0, 42)
-```
-
-It's also used by [language extensions](#extensions), where its semantic meaning may also be that of a placeholder.
-
 ### Spread and rest
 
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
@@ -821,7 +811,15 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 #### Nothing
 
-The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself. `()` evaluates to `#none`.
+
+##### Blank
+
+`_` is a special identifier that also evaluates to `#none`. It may be used to ignore a value, for example when unpacking.
+
+```lua
+(_, answer): (0, 42)
+```
 
 ### Built-in types
 
