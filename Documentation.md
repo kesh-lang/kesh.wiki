@@ -335,6 +335,7 @@ person: [
     name: "Joe"
     @cool: true
 ]
+--> #object [ name: "Joe", @cool: true ]
 
 #object.keys person
 --> #array [ "name" ]
