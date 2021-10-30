@@ -216,7 +216,7 @@ The collection literal `[]` can be extended to support a wide range of collectio
 An array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
 ```lua
-people: arr[joe, jane] -- array of objects
+people: array[joe, jane] -- array of objects
 --> #array [ joe, jane ]
 ```
 
@@ -323,7 +323,7 @@ Similarly, collections may be copied and changed with the [spread operator](#spr
 ```lua
 joe-updated: [ joe..., name: "Joey" ]  -- object
 
-people-updated: arr[ people..., [ name: "Jimmy", age: 12 ] ]
+people-updated: array[ people..., [ name: "Jimmy", age: 12 ] ]
 ```
 
 #### Hidden fields
@@ -417,7 +417,7 @@ Objects are unpacked by key.
 Indexed collections are unpacked by index.
 
 ```lua
-arr[one, two, ...rest]: [1, 2, 3, 4]
+array[one, two, ...rest]: [1, 2, 3, 4]
 ```
 
 Named values may also be renamed with the `as` keyword.
