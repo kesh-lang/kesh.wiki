@@ -818,7 +818,7 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 `_` is a special identifier that also evaluates to `#none`. It may be used to ignore a value, for example when unpacking.
 
 ```lua
-(_, answer): (0, 42)
+(_, answer): (true, 42)
 ```
 
 ### Built-in types
