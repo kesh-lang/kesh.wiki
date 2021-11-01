@@ -183,11 +183,11 @@ Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](
 
 ### Collections
 
-Collection is a more advanced data structure for holding keyed and indexed values.
+Collections represent more advanced data structures of keyed and indexed values.
 
 Unlike tuple values, individual collection values must be _either_ associative or linear.
 
-As in ECMAScript, [arrays](#arrays-and-other-types) are collections, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as collections when needed, and [functions](#functions) are (also) collections. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
+As in ECMAScript, [functions](#functions) are (also) objects and [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed. In **kesh**, even [the unit type](#nothing) is a collection. All collections are reference types.
 
 #### Objects
 
