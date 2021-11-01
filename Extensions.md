@@ -69,7 +69,7 @@ people.push joe
 
 ## Globals
 
-The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the current scope.
+The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
 
 ```lua
 #kesh 2021 + global + mutation
