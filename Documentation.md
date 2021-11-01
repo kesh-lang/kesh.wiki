@@ -525,7 +525,7 @@ The compiler should warn when using a method in a way that may cause problems.
 
 ### Decorators
 
-Decorations are like [Python's](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
+Decorators are like [Python's](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
 invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
