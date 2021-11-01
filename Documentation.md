@@ -225,7 +225,7 @@ people: array[joe, jane] -- array of objects
 --> #array [ joe, jane ]
 ```
 
-[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype methods from ECMAScript.
+[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype [methods](#methods) from ECMAScript.
 
 ```lua
 people.includes jane
