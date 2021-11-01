@@ -810,8 +810,6 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
-##### Blank
-
 `_` is a special identifier that also evaluates to `#none`. It may be used to ignore a value, for example when unpacking.
 
 ```lua
