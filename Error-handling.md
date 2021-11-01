@@ -10,8 +10,10 @@ get-user: (id: #number) -> #user | #error
 user: get-user(7) ?! default-user
 
 -- propagate error, return early
-user: get-user(7) ?! return Error 'Loading failed'
+user: get-user(7) ?!
+    return Error 'Loading failed'
 
 -- even better, retain original error
-user: get-user(7) ?! as cause return Error('Loading failed', [cause])
+user: get-user(7) ?! as cause
+    return Error('Loading failed', [ cause ])
 ```
