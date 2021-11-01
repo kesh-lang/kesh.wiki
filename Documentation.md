@@ -228,7 +228,7 @@ people: array[joe, jane] -- array of objects
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype methods from ECMAScript.
 
 ```lua
-people.includes(jane)
+people.includes jane
 --> #boolean true
 ```
 
