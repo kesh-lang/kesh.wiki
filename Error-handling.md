@@ -15,5 +15,5 @@ user: get-user(7) ?!
 
 -- even better, retain original error
 user: get-user(7) ?! as cause
-    return Error('Loading failed', [ cause ])
+    return Error('Loading failed', [cause])
 ```
