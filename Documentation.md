@@ -189,13 +189,10 @@ Collections represent more advanced data structures of keyed and indexed values.
 [ …values… ]
 ```
 
-Unlike tuple values, individual collection values must be _either_ associative or linear.
+Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.
 
 As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
-
 In **kesh**, even [the unit type](#nothing) is a collection.
-
-All collections are reference types.
 
 #### Objects
 
