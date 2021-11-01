@@ -225,18 +225,11 @@ people: array[joe, jane] -- array of objects
 --> #array [ joe, jane ]
 ```
 
-If the values are all literal values, the array type is inferred and the `array` tag may be dropped.
-
-```lua
-numbers: [1, 2, 3]
---> #array [ 1, 2, 3 ]
-```
-
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype methods from ECMAScript.
 
 ```lua
-numbers.join(', ')
---> #string "1, 2, 3"
+people.includes(jane)
+--> #boolean true
 ```
 
 All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections).
