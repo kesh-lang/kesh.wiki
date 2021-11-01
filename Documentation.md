@@ -218,7 +218,7 @@ Due to the underlying ECMAScript runtime, name and number keys are evaluated and
 
 The collection literal `[]` can be extended to support a wide range of collection types.
 
-As in ECMAScript, an array is an object whose values are implicitly assigned 0-indexed numeric keys.
+As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
 ```lua
 people: array[joe, jane] -- array of objects
