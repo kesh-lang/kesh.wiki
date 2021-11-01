@@ -523,9 +523,9 @@ All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en
 
 The compiler should warn when using a method in a way that may cause problems.
 
-### Modifiers
+### Decorators
 
-Modifiers are like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
+Decorations are like [Python's](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
 invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
