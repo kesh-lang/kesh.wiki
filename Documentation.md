@@ -681,14 +681,14 @@ answer is #number    --> #boolean true
 answer isnt #string  --> #boolean true
 ```
 
-`type` returns the runtime type of a value as a string, equivalent to ECMAScript and TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
+`type` returns the runtime type of the evaluated operand, equivalent to ECMAScript [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
 type answer
 --> 'number'
 ```
 
-If used in a type context, it returns the compile time type.
+If used in a type context, it returns the compile time type, equivalent to TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
 
 ```lua
 verify: (x) -> x = 42
