@@ -727,7 +727,7 @@ spread: [ items..., item ]
 rest: (...arguments) -> print arguments
 ```
 
-Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only, and a function's rest parameter produces an array collection, not a tuple.
+Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
 
 ## Type system
 
