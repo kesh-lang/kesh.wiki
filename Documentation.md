@@ -487,7 +487,7 @@ Function application is right associative.
 print greet joe  -- equivalent to: print(greet(joe))
 ```
 
-Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting), you cannot use a function before it is defined.
+Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting), you cannot use a function before it is defined, logically enough.
 
 ### Multiple return values
 
