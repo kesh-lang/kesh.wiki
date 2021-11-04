@@ -147,7 +147,7 @@ There are two composite data types:
 
 ### Tuples
 
-Tuple is a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555).
+Tuple is <!--a [simple yet very versatile data structure](https://gist.github.com/joakim/8321a381e3fbdc2cdb7680121de23555)-->the most basic data structure.
 
 A tuple of one value evaluates to that value. An empty tuple evaluates to the unit type [`#none`](#nothing).
 
@@ -156,26 +156,42 @@ something: (42)  --> #number 42
 nothing: ()      --> #none
 ```
 
-A tuple of 2+ values is the grouping of those values. The values may be [named](#naming).
+A tuple of 2+ values is the grouping of those values. <!--The values may be [named](#naming).-->
 
-If no name is specified, and the value is provided by an identifier, that identifier's name is used as the value's name.
+<!--If no name is specified, and the value is provided by an identifier, that identifier's name is used as the value's name.-->
 
+<!--
 ```lua
 lat: 51.9972
 position: (lat, lon: -0.7419)
---> #tuple (lat: 51.9972, lon: -0.7419)
+-- #tuple (lat: 51.9972, lon: -0.7419)
 ```
-
-A tuple's values are accessed using [dot notation](#field-access), either by index or by name.
+-->
 
 ```lua
-position.0    --> #number 51.9972
-position.lat  --> #number 51.9972
-position.1    --> #number -0.7419
-position.lon  --> #number -0.7419
+lat: 51.9972
+lon: -0.7419
+position: (lat, lon)
+--> #tuple (51.9972, -0.7419)
+```
+
+A tuple's values are accessed using [dot notation](#field-access)<!--, either by index or by name-->.
+
+<!--
+```lua
+position.0    -- #number 51.9972
+position.lat  -- #number 51.9972
+position.1    -- #number -0.7419
+position.lon  -- #number -0.7419
 ```
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
+-->
+
+```lua
+position.0    --> #number 51.9972
+position.1    --> #number -0.7419
+```
 
 Tuples are used for the basic grouping of values, [nesting](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) of expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), the [unit type](#nothing) and more.
 
@@ -189,7 +205,9 @@ Collections represent more advanced data structures of keyed and indexed values.
 [ …values… ]
 ```
 
-Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.
+The `[]` literal can be extended to support a wide range of collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
+
+<!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
 As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
 In **kesh**, even [the unit type](#nothing) is a collection.
@@ -201,47 +219,56 @@ The default collection type is ECMAScript's [Object](https://developer.mozilla.o
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
 ```lua
-joe:  [ name: "Joe", age: 27 ]
-jane: [ name: "Jane", age: 30 ]
+joe: [ name: "Joe", age: 27 ]
+ada: [ name: "Ada", age: 30 ]
 ```
 
-If no key is specified, and the value is provided by an identifier, that identifier's name is used as the value's key.
+If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
 
 ```lua
-people: [joe, jane]
---> #object [ joe: joe, jane: jane ]
+people: [joe, ada]
+--> #object [ ada: ada, joe: joe ]
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored as strings.
+Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as strings.
 
-#### Arrays and other types
-
-The collection literal `[]` can be extended to support a wide range of collection types.
+#### Arrays
 
 As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
+Its literal is therefore an extension of the collection literal.
+
 ```lua
-people: array[joe, jane] -- array of objects
---> #array [ joe, jane ]
+people: array[joe, ada] -- array of objects
+--> #array [ joe, ada ]
+```
+
+But because arrays are so common, the more concise `<>` literal may be used instead.
+
+```lua
+people: <joe, ada>
+--> #array [ joe, ada ]
 ```
 
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype [methods](#methods) from ECMAScript.
 
 ```lua
-people.includes jane
+people.includes ada
 --> #boolean true
 ```
+
+#### Other collection types
 
 All of ECMAScript's collection types are supported – [indexed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Indexed_collections) and [keyed](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections).
 
 ```lua
 players: set[]
 players.add joe
-players.add jane
+players.add ada
 
 points: map[
     (joe, 32)  -- (key, value) where the key can be of any type
-    (jane, 10)
+    (ada, 10)
 ]
 ```
 
@@ -265,7 +292,7 @@ human: primate [
 joe: human [
     name: "Joe"
 ]
---> #object [ name: "Joe", tail: false, walks: true, talks: true ]
+--> #object [ name: "Joe", tail: false, talks: true, walks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as the prototype.
@@ -397,10 +424,11 @@ person.foo.bar
 
 [Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
-Tuples are unpacked by name, if the tuple has a value of that name, otherwise by index.
+Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
+
+<!--(lon, lat): position-->
 
 ```lua
-(lon, lat): position
 (name, age): ("Joe", 27)
 ```
 
@@ -413,13 +441,14 @@ Objects are unpacked by key.
 Indexed collections are unpacked by index.
 
 ```lua
-array[one, two, ...rest]: [1, 2, 3, 4]
+<one, two, ...rest>: <1, 2, 3, 4>
 ```
 
 Named values may also be renamed with the `as` keyword.
 
+<!--(lat as latitude, lon as longitude): position-->
 ```lua
-(lat as latitude, lon as longitude): position
+[name as who]: person
 ```
 
 ## Functions
@@ -466,8 +495,10 @@ Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScr
 
 A function may return multiple values by simply returning a tuple.
 
+<!--(sum: a + b, diff: a - b)-->
+
 ```lua
-sum-diff: (a, b) -> (sum: a + b, diff: a - b)
+sum-diff: (a, b) -> (a + b, a - b)
 
 (sum, diff): sum-diff(42, 100)
 sum   --> #number 142
@@ -641,13 +672,38 @@ if page.title? and page.author?
     -- page has title and author
 ```
 
-### Type testing
+### Types
 
 `is` and `isnt` test whether a value is of a runtime type.
 
 ```lua
-42 is #number    --> #boolean true
-42 isnt #string  --> #boolean true
+answer: 42
+
+answer is #number    --> #boolean true
+answer isnt #string  --> #boolean true
+```
+
+`type` returns the runtime type of a value as a string, equivalent to ECMAScript and TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
+
+```lua
+type answer
+--> 'number'
+```
+
+If used in a type context, it returns the compile time type.
+
+```lua
+verify: (x) -> x = 42
+#return: #ReturnType(type verify)
+-- #boolean
+```
+
+`keys` is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
+
+```lua
+#person: [ name: #string, age: #number ]
+#types: keys #person
+-- "name" | "age"
 ```
 
 ### Inheritance testing
@@ -688,17 +744,17 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 ```lua
 #alias: #string                        -- alias
 
-#point: (x: #number, y: #number)       -- tuple
+#point: (#number, #number)             -- tuple
 
 #colorful: [ color: #string ]          -- object
 #circle: [ radius: #number ]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #string[]                    -- array, shorthand for #array(#string)
+#strings: #<string>                    -- array, shorthand for #array(#string)
 #result: #string | #strings            -- union
 
-#greet: (name: #string) -> #string     -- function
-#speak: (words: #string) => #string    -- method
+#greet: (#string) -> #string           -- function
+#speak: (#string) => #string           -- method
 
 #players: #set(#player)                -- set
 #scores: #map(#player, #number)        -- map
@@ -768,8 +824,8 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ```lua
 #walker-talker: [
-    walk: (meters: #number) => #string
-    talk: (words: #string) => #string
+    walk: (#number) => #string
+    talk: (#string) => #string
 ]
 ```
 
@@ -785,9 +841,9 @@ Generics generally work as expected, using parens `(#type)` instead of angle bra
 number: #box(#number): [ contents: 42 ]
 string: #box(#string): [ contents: 'hello' ]
 
-#identity(#t): (x: #t) -> #t
+#identity(#t): (#t) -> #t
 
-identity: (#t)(x: #t) -> #t { x }
+identity: (#t)(#t) -> #t { x }
 number-id: #identity(#number): identity
 
 number-id 42  --> #number 42
