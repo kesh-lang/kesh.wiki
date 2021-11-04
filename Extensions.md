@@ -244,7 +244,7 @@ regex`(?im)^[a-z]+$`  -- leading mode modifier
 regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](#imports).
+String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
 
 ```lua
 hours: regex'1[0-2]|0?[1-9]'
