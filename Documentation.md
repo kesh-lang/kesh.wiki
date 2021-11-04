@@ -219,14 +219,14 @@ The default collection type is ECMAScript's [Object](https://developer.mozilla.o
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
 ```lua
-joe: [ name: "Joe", age: 27 ]
 ada: [ name: "Ada", age: 36 ]
+joe: [ name: "Joe", age: 27 ]
 ```
 
 If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
 
 ```lua
-people: [joe, ada]
+people: [ada, joe]
 --> #object [ ada: ada, joe: joe ]
 ```
 
@@ -239,21 +239,21 @@ As in ECMAScript, an array is a collection whose values are implicitly assigned 
 Its literal is therefore an extension of the collection literal.
 
 ```lua
-people: array[joe, ada] -- array of objects
---> #array [ joe, ada ]
+people: array[ada, joe] -- array of objects
+--> #array [ ada, joe ]
 ```
 
 But because arrays are so common, the more concise `<>` literal may be used instead.
 
 ```lua
-people: <joe, ada>
---> #array [ joe, ada ]
+people: <ada, joe>
+--> #array [ ada, joe ]
 ```
 
 [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype [methods](#methods) from ECMAScript.
 
 ```lua
-people.includes ada
+people.includes joe
 --> #boolean true
 ```
 
@@ -263,12 +263,12 @@ All of ECMAScript's collection types are supported – [indexed](https://develop
 
 ```lua
 players: set[]
-players.add joe
 players.add ada
+players.add joe
 
 points: map[
-    (joe, 32)  -- (key, value) where the key can be of any type
-    (ada, 10)
+    (ada, 22)
+    (joe, 20)  -- (key, value) where the key can be of any type
 ]
 ```
 
@@ -801,13 +801,13 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 Types may be assigned to names before a value is assigned.
 
 ```lua
-joe: #person
+ada: #person
 ```
 
 It's possible to assign a type, then a value, in one go.
 
 ```lua
-joe: #person: [ name: "Joe", age: 27 ]
+ada: #person: [ name: "Ada", age: 36 ]
 ```
 
 ### Type assertion
@@ -882,7 +882,7 @@ The built-in data types are (also) collections with constants and helper functio
 #symbol.for 'size'             --> #symbol @size
 #tuple.names position          --> #array [ "lat", "lon" ]
 #array.from position           --> #array [ 51.9972, -0.7419 ]
-#object.values joe             --> #array [ "Joe", 27 ]
+#object.values ada             --> #array [ "Ada", 36 ]
 ```
 
 #### Type conversion
