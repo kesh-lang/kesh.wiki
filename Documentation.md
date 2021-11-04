@@ -436,7 +436,7 @@ Objects are unpacked by key.
 [name, age, ...rest]: person
 ```
 
-Indexed collections are unpacked by index.
+Arrays are unpacked by index.
 
 ```lua
 <one, two, ...rest>: <1, 2, 3, 4>
