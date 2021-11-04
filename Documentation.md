@@ -681,7 +681,7 @@ answer is #number    --> #boolean true
 answer isnt #string  --> #boolean true
 ```
 
-`type` returns the runtime type of the evaluated operand, equivalent to ECMAScript [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
+`type` returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
 type answer
