@@ -72,7 +72,7 @@ people.push joe
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
 
 ```lua
-#kesh 2021 + global + mutation
+#kesh 2021 + globals + mutation
 
 set global.answer: 42
 answer
@@ -100,7 +100,7 @@ sqrt: (number) ->
 The `async` directive enables the `async` and `await` keywords.
 
 ```lua
-#kesh 2021 + async + global
+#kesh 2021 + async + globals
 
 sleep: async (seconds) -> Promise (resolve) -> setTimeout(resolve, seconds * 1000)
 
