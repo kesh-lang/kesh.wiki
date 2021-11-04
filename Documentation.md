@@ -843,7 +843,7 @@ string: #box(#string): [ contents: 'hello' ]
 
 #identity(#t): (#t) -> #t
 
-identity: (#t)(#t) -> #t { x }
+identity: (#t)(x: #t) -> #t { x }
 number-id: #identity(#number): identity
 
 number-id 42  --> #number 42
