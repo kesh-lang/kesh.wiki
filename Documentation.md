@@ -236,14 +236,12 @@ Due to the underlying ECMAScript runtime, name and number keys are evaluated and
 
 As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
-Its literal is therefore an extension of the collection literal.
-
 ```lua
 people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-But because arrays are so common, the more concise `<>` literal may be used instead.
+Because arrays are so common, the more concise `<>` literal may be used instead.
 
 ```lua
 people: <ada, joe>
