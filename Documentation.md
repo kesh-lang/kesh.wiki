@@ -531,7 +531,7 @@ A side-effecting function will _not_ implicitly return its last evaluated expres
 
 To prevent headache, **kesh** functions `->` are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
-[Methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) `=>` are functions _having_ a binding to `this`.
+In contrast, [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) `=>` are functions _having_ a binding to `this`.
 
 ```lua
 set document.querySelector('.button').onclick: () => alert this.innerHTML
