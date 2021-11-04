@@ -207,7 +207,7 @@ for { let i: 0, i < 9, set i: i + 1 }
 
 ## Generators
 
-The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*) by marking [methods](#methods) with `*` and using the `yield` keyword.
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*) by marking [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) with `*` and using the `yield` keyword.
 
 ```lua
 #kesh 2021 + generator + loop
