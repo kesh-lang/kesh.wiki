@@ -241,7 +241,7 @@ people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-Because arrays are so common, the more concise `<>` literal may be used instead.
+Because arrays are so common, the more concise `<>` is syntax sugar for `array[]`.
 
 ```lua
 people: <ada, joe>
