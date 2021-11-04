@@ -220,7 +220,7 @@ Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](
 
 ```lua
 joe: [ name: "Joe", age: 27 ]
-ada: [ name: "Ada", age: 30 ]
+ada: [ name: "Ada", age: 36 ]
 ```
 
 If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
