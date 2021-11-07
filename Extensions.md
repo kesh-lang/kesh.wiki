@@ -67,6 +67,19 @@ people.push joe
 
 [Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
+### Augmented assignment
+
+Within a `set` keyword's expression, the blank operator `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
+
+```lua
+let count: 0
+set count: _ + 1
+```
+
+```lua
+set options.duration: ? 100  -- existential assignment (assigns only if #none)
+```
+
 ## Globals
 
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
@@ -156,7 +169,7 @@ answer |> square >> negate
 
 ## Pattern matching
 
-The `match` directive enables pattern matching using the `match` keyword and `_` operator.
+The `match` directive enables pattern matching using the `match` keyword and blank operator `_`.
 
 ```lua
 #kesh 2021 + match + range
@@ -216,7 +229,7 @@ The `generator` directive enables [generator functions](https://developer.mozill
     let index: 0
     loop
         yield index
-        set index: index + 1
+        set index: _ + 1
 
 gen: id-maker()
 print gen.next().value  --> 0
