@@ -660,7 +660,7 @@ if ~truthy
 
 The existential operator `?` can be used as a binary operator or as a unary operator.
 
-As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
+As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), evaluating to the right operand if the left is `#none`.
 
 ```lua
 title: page.title ? "Default title"
