@@ -224,6 +224,17 @@ print gen.next().value  --> 1
 print gen.next().value  --> 2
 ```
 
+## With blocks
+
+The `with` directive enables `with` blocks, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
+
+```lua
+#kesh 2021 + with
+
+with open(filename, 'w') as file
+    file.write "Hello, world!\n"
+```
+
 ## Regular expressions
 
 The `regex` directive enables regular expressions as an [embedded language](https://github.com/kesh-lang/kesh/wiki/Documentation#embedded-languages).
