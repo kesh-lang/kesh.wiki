@@ -515,11 +515,13 @@ diff  --> #number 58
 [Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
 
 ```lua
-sum: (...numbers) -> #array.from(numbers).reduce (acc, num) -> acc + num
+sum: (...numbers) -> numbers.reduce (acc, num) -> acc + num
 
 sum(1, 2, 3)
 --> #number 6
 ```
+
+Due to the underlying ECMAScript runtime, the rest operator returns an array, not a tuple.
 
 ### Side-effecting functions
 
