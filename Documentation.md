@@ -229,7 +229,7 @@ people: [ada, joe]
 --> #object [ ada: ada, joe: joe ]
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as strings. [Primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
+Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as strings. As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
 
 #### Arrays
 
