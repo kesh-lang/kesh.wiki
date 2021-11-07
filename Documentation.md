@@ -650,6 +650,7 @@ The coercion operator `~` evaluates to `true` if its operand is truthy and `fals
 
 ```lua
 truthy: []
+
 if ~truthy
     print "It is truthy"
 --> "It is truthy"
