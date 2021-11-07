@@ -673,6 +673,12 @@ As a binary operator, it functions as the [nullish coalescing operator](https://
 title: page.title ? "Default title"
 ```
 
+This is logically equivalent to:
+
+```lua
+title: page.title if page.title? else "Default title"
+```
+
 ### Arithmetic
 
 Arithmetic operators require that both operands are of the type `#number`.
