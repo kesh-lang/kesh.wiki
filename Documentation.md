@@ -658,19 +658,19 @@ if ~truthy
 
 ### Existential
 
-The existential operator `?` can be used as a binary operator or as a unary operator.
-
-As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), evaluating to the right operand if the left is `#none`.
-
-```lua
-title: page.title ? "Default title"
-```
+The existential operator `?` can be used as a unary operator or as a binary operator.
 
 As a trailing unary operator, it evaluates to `false` if its operand is `#none` and `true` for any other value.
 
 ```lua
 if page.title? and page.author?
     -- page has title and author
+```
+
+As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), evaluating to the right operand if the left is `#none`.
+
+```lua
+title: page.title ? "Default title"
 ```
 
 ### Arithmetic
