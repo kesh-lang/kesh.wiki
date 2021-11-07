@@ -18,7 +18,7 @@ Values may be [named](https://github.com/kesh-lang/na#names) using the `:` opera
 answer: 42
 ```
 
-Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`. This is a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
+Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding) as the value `42`, a constant rather than a variable ([single assignment](https://en.wikipedia.org/wiki/Assignment_(computer_science)#Single_assignment)).
 
 Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections). Naming is not an expression but a [declaration](https://en.wikipedia.org/wiki/Declaration_(computer_programming)).
 
