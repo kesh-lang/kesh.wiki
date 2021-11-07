@@ -69,15 +69,17 @@ people.push joe
 
 ### Augmented assignment
 
-Within a `set` keyword's expression, the blank operator `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
+Within a `set` keyword's expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
 
 ```lua
 let count: 0
 set count: _ + 1
 ```
 
+Another useful assignment expression is existential assignment.
+
 ```lua
-set options.duration: ? 100  -- existential assignment (assigns only if #none)
+set options.duration: ? 100  -- assigns only if #none
 ```
 
 ## Globals
