@@ -603,8 +603,6 @@ print "Hello, world!"
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
 
-The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
-
 ```lua
 traditional: if age < 13 {
     'kid'
@@ -618,6 +616,10 @@ else {
 
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
+
+The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+
+The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ## Operators
 
@@ -655,7 +657,9 @@ The [coercion](#coercion) and [existential](#existential) operators help with th
 
 ### Coercion
 
-The coercion operator `~` evaluates to `true` if its operand is truthy and `false` if it is falsy.
+The coercion operator `~` coerces its operand to a `#boolean`.
+
+It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 ```lua
 truthy: []
