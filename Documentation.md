@@ -203,7 +203,9 @@ Collections represent more advanced data structures of keyed and indexed values.
 [ …values… ]
 ```
 
-The default type of collection is [object](#objects). The `[]` literal can also be extended to support other collection types such as [array](#arrays), [set, map and more](#other-collection-types).
+The default type of collection is [object](#objects).
+
+The `[]` literal can be extended to support other collection types such as [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
