@@ -603,7 +603,7 @@ print "Hello, world!"
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
 
-The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this.
+The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 ```lua
 traditional: if age < 13 {
