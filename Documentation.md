@@ -200,7 +200,7 @@ Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](
 Collections represent more advanced data structures of keyed and indexed values.
 
 ```lua
-[ …values… ]
+[…values…]
 ```
 
 The default type of collection is [object](#objects).
@@ -218,8 +218,8 @@ Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
 ```lua
-ada: [ name: "Ada", age: 36 ]
-joe: [ name: "Joe", age: 27 ]
+ada: [name: "Ada", age: 36]
+joe: [name: "Joe", age: 27]
 ```
 
 If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
@@ -244,7 +244,7 @@ people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-Because arrays are so common, the more concise `<…>` may be used as syntax suger for `array[]`.
+Because arrays are so common, the more concise `<…>` may be used as syntax suger for `array[…]`.
 
 ```lua
 people: <ada, joe>
@@ -345,9 +345,9 @@ joe: [
 Similarly, collections may be copied and changed with the [spread operator](#spread-and-rest).
 
 ```lua
-joe-updated: [ joe..., name: "Joey" ]  -- object
+joe-2: [joe..., name: "Joey"]  -- object
 
-people-updated: array[ people..., [ name: "Jimmy", age: 12 ] ]
+people-2: <people..., jane>
 ```
 
 #### Hidden fields
@@ -478,7 +478,7 @@ sum(32, 10)  -- conceptually: sum (32, 10)
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: [ name: "Joe", friend: true ]
+joe: [name: "Joe", friend: true]
 
 greet joe  -- equivalent to: greet(joe)
 --> #string "Hey, Joe!"
@@ -560,9 +560,9 @@ The compiler should warn when using a method in a way that may cause problems.
 Like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [ collection..., name: "invincible" ]  -- concatenation
+invincible: (collection) -> [collection..., name: "invincible"]  -- concatenation
 
-favorite-color: (color) -> (collection) -> [ collection..., color ]  -- currying
+favorite-color: (color) -> (collection) -> [collection..., color]  -- currying
 
 logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
     -- todo: perform logging
@@ -722,7 +722,7 @@ verify: (x) -> x = 42
 `keys` is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
 
 ```lua
-#person: [ name: #string, age: #number ]
+#person: [name: #string, age: #number]
 #types: keys #person
 -- "name" | "age"
 ```
@@ -746,7 +746,7 @@ joe of human  --> #boolean true
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
 
 ```lua
-spread: [ items..., item ]
+spread: [items..., item]
 rest: (...arguments) -> print arguments
 ```
 
@@ -767,11 +767,11 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 
 #point: (#number, #number)             -- tuple
 
-#colorful: [ color: #string ]          -- object
-#circle: [ radius: #number ]
+#colorful: [color: #string]            -- object
+#circle: [radius: #number]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #<string>                    -- array, shorthand for #array(#string)
+#strings: #<string>                    -- array, short for #array(#string)
 #result: #string | #strings            -- union
 
 #greet: (#string) -> #string           -- function
@@ -798,7 +798,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
     name: #string
 ]
 
-joe: #human [ name: "Joe" ]
+joe: #human [name: "Joe"]
 
 joe of #human
 --> #boolean true
@@ -828,7 +828,7 @@ ada: #person
 It's possible to assign a type, then a value, in one go.
 
 ```lua
-ada: #person: [ name: "Ada", age: 36 ]
+ada: #person: [name: "Ada", age: 36]
 ```
 
 ### Type assertion
@@ -859,8 +859,8 @@ Generics generally work as expected, using parens `(#type)` instead of angle bra
     contents: #type
 ]
 
-number: #box(#number): [ contents: 42 ]
-string: #box(#string): [ contents: 'hello' ]
+number: #box(#number): [contents: 42]
+string: #box(#string): [contents: 'hello']
 
 #identity(#t): (#t) -> #t
 
