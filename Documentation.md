@@ -203,15 +203,15 @@ Collections represent more advanced data structures of keyed and indexed values.
 [ …values… ]
 ```
 
-The `[]` literal can be extended to support a wide range of collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
+The default type of collection is [object](#objects). The `[]` literal can also be extended to support other collection types such as [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
-In **kesh**, even [the unit type](#nothing) is a collection.
+<!--In **kesh**, even [the unit type](#nothing) is a collection.-->
 
 #### Objects
 
-The default collection type is ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
+Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
 
