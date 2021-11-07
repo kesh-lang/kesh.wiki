@@ -666,7 +666,7 @@ As a binary operator, it functions as the [nullish coalescing operator](https://
 title: page.title ? "Default title"
 ```
 
-As a trailing unary operator, it evaluates to `false` if the value is `#none` and `true` for any other value.
+As a trailing unary operator, it evaluates to `false` if its operand is `#none` and `true` for any other value.
 
 ```lua
 if page.title? and page.author?
