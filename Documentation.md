@@ -498,7 +498,7 @@ Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScr
 
 ### Multiple return values
 
-A function may return multiple values by simply returning a tuple.
+A function may return multiple values simply by returning a tuple.
 
 <!--(sum: a + b, diff: a - b)-->
 
