@@ -205,7 +205,7 @@ Collections represent more advanced data structures of keyed and indexed values.
 
 The default type of collection is [object](#objects).
 
-The `[]` literal can be extended to support other collection types such as [array](#arrays), [set, map and more](#other-collection-types).
+The `[]` literal can also represent other collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
@@ -231,8 +231,9 @@ people: [ada, joe]
 
 Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as strings. [Primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
 
-
 #### Arrays
+
+Arrays are equivalent to ECMAScript's [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
 As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
