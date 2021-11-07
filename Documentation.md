@@ -244,14 +244,14 @@ people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-Because arrays are so common, the more concise `<>` is syntax sugar for `array[]`.
+Because arrays are so common, the more concise `< … >` may be used as syntax suger for `array[]`.
 
 ```lua
 people: <ada, joe>
 --> #array [ ada, joe ]
 ```
 
-[Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array) collections have all the familiar prototype [methods](#methods) from ECMAScript.
+Array collections have all the familiar prototype [methods](#methods) from ECMAScript.
 
 ```lua
 people.includes joe
