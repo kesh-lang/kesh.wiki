@@ -2,13 +2,13 @@
 
 <sub>Note: This is a work in progress. Nothing is written in stone.</sub>
 
-## Expressions
-
-Everything is an expression, except for declarations.
-
 ## Values
 
 Values are immutable by default.
+
+## Expressions
+
+Everything is an expression, except for declarations.
 
 ## Declarations
 
