@@ -623,23 +623,12 @@ answer = 42    --> #boolean true (strict equality)
 answer ≠ '42'  --> #boolean true (strict inequality)
 ```
 
-Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with type coercion of operands.
+Similarly, `~=` represents loose equality and `~/=` (`~≠`) represents loose inequality, with implicit type [coercion](#coercion) of operands.
 
 ```lua
 answer ~= '42'  --> #boolean true (loose equality)
 answer ~≠ '42'  --> #boolean false (loose inequality)
 ```
-
-### Arithmetic
-
-Arithmetic operators coerce their operands to `#number` by default.
-
-```lua
-true + true  --> #number 2
-4 + '2'      --> #number 6
-```
-
-(Strings should be concatenated using [interpolation](#strings).)
 
 ### Logical
 
@@ -651,7 +640,18 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [existential](#existential) operator helps with this
+Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [coercion](#coercion) and [existential](#existential) operators help with this.
+
+### Coercion
+
+The `~` unary operator evaluates to `true` if the operand is truthy or `false` if it is falsy.
+
+```lua
+truthy: []
+if ~truthy
+    print "It is truthy"
+--> "It is truthy"
+```
 
 ### Existential
 
@@ -728,6 +728,17 @@ rest: (...arguments) -> print arguments
 ```
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
+
+### Arithmetic
+
+Arithmetic operators require that both operands are of the type `#number`.
+
+```lua
+4 + '2'         --> a type error, not "42"
+4 + #number '2' --> #number 6
+```
+
+Strings should be concatenated using [interpolation](#strings).
 
 ## Type system
 
