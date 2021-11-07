@@ -670,6 +670,17 @@ if page.title? and page.author?
     -- page has title and author
 ```
 
+### Arithmetic
+
+Arithmetic operators require that both operands are of the type `#number`.
+
+```lua
+4 + '2'         --> a type error, not "42"
+4 + #number '2' --> #number 6
+```
+
+Strings should be concatenated using [interpolation](#strings).
+
 ### Types
 
 `is` and `isnt` test whether a value is of a runtime type.
@@ -728,17 +739,6 @@ rest: (...arguments) -> print arguments
 ```
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
-
-### Arithmetic
-
-Arithmetic operators require that both operands are of the type `#number`.
-
-```lua
-4 + '2'         --> a type error, not "42"
-4 + #number '2' --> #number 6
-```
-
-Strings should be concatenated using [interpolation](#strings).
 
 ## Type system
 
