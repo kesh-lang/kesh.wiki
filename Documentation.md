@@ -646,7 +646,7 @@ The [coercion](#coercion) and [existential](#existential) operators help with th
 
 ### Coercion
 
-The unary operator `~` evaluates to `true` if the operand is truthy and `false` if it is falsy.
+The coercion operator `~` evaluates to `true` if its operand is truthy and `false` if it is falsy.
 
 ```lua
 truthy: []
