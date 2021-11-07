@@ -76,7 +76,7 @@ let count: 0
 set count: _ + 1
 ```
 
-Another useful assignment expression is existential assignment.
+Another useful expression is existential assignment.
 
 ```lua
 set options.duration: ? 100  -- assigns only if #none
