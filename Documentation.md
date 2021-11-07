@@ -345,8 +345,10 @@ joe: [
 Similarly, collections may be copied and changed with the [spread operator](#spread-and-rest).
 
 ```lua
-joe-2: [joe..., name: "Joey"]  -- object
+joe-2: [joe..., name: "Joey"]
+```
 
+```lua
 people-2: <people..., jane>
 ```
 
