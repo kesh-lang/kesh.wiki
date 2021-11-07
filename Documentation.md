@@ -640,11 +640,13 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy). The [coercion](#coercion) and [existential](#existential) operators help with this.
+Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+
+The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ### Coercion
 
-The `~` unary operator evaluates to `true` if the operand is truthy or `false` if it is falsy.
+The unary operator `~` evaluates to `true` if the operand is truthy and `false` if it is falsy.
 
 ```lua
 truthy: []
@@ -655,15 +657,15 @@ if ~truthy
 
 ### Existential
 
-`?` is the existential operator.
+The existential operator `?` can be used as a binary operator or as a unary operator.
 
-When used as a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
+As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator).
 
 ```lua
 title: page.title ? "Default title"
 ```
 
-When used as a unary operator _after_ a value, it evaluates to `false` if the value is `#none` and `true` for any other value.
+As a trailing unary operator, it evaluates to `false` if the value is `#none` and `true` for any other value.
 
 ```lua
 if page.title? and page.author?
