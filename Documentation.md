@@ -462,6 +462,8 @@ All functions have an arity of 1. That single parameter/argument can of course b
 
 The definition of a function's parameter(s) must be a tuple or a collection, [unpacking](#unpacking) the argument.
 
+The function's body is an expression, either inline or a [block](#blocks).
+
 ```lua
 sum: (a, b) -> a + b
 
