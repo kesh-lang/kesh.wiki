@@ -532,7 +532,7 @@ big-red-button: () *->
     missile.launch()
 ```
 
-A side-effecting function will _not_ implicitly return its last evaluated expression. It will return `#none`, unless the `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension is used to return a value.
+A side-effecting function will not implicitly return its last evaluated expression. Instead it will return `#none`, unless the `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension is used to return a value.
 
 ### Methods
 
