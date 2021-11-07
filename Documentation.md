@@ -205,7 +205,7 @@ Collections represent more advanced data structures of keyed and indexed values.
 
 The default type of collection is [object](#objects).
 
-The `[]` literal can also represent other collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
+The `[…]` literal can also represent other collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
@@ -244,7 +244,7 @@ people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-Because arrays are so common, the more concise `< … >` may be used as syntax suger for `array[]`.
+Because arrays are so common, the more concise `<…>` may be used as syntax suger for `array[]`.
 
 ```lua
 people: <ada, joe>
