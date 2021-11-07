@@ -4,13 +4,13 @@
 
 ## Expressions
 
-Everything except naming is an expression.
+Everything is an expression, except for declarations.
 
 ## Values
 
 Values are immutable by default.
 
-## Naming
+## Declarations
 
 Values may be [named](https://github.com/kesh-lang/na#names) using the `:` operator.
 
@@ -22,15 +22,13 @@ Here, the name `answer` is [defined](https://en.wikipedia.org/wiki/Name_binding)
 
 Names are defined within [blocks](#blocks), [tuples](#tuples) and [collections](#collections). Naming is not an expression but a [declaration](https://en.wikipedia.org/wiki/Declaration_(computer_programming)).
 
-It is possible to redefine a name, but this is [opt-in](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation) and explicit.
+It _is_ possible to redefine a name, but this is [opt-in](https://github.com/kesh-lang/kesh/wiki/Extensions#mutation) and explicit.
 
 ## Blocks
 
-Block is the fundamental unit of computation.
+A block is a sequence of declarations and expressions, with lexical scoping and shadowing of names.
 
-A block is a sequence of expressions with lexical scoping and shadowing of names.
-
-It evaluates to the value of its last evaluated expression.
+It is itself an expression that evaluates to the value of its last evaluated expression.
 
 ```lua
 {
@@ -52,13 +50,13 @@ a       --> #number 1
 b       --> b is not defined (in this scope)
 ```
 
-This example is itself a block.
+The above example is itself a block.
 
 Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
-### Bracketless
+### Without brackets
 
-Blocks can also be written without brackets, with [significant indentation](https://en.wikipedia.org/wiki/Off-side_rule).
+Blocks can be written without brackets, using [significant indentation](https://en.wikipedia.org/wiki/Off-side_rule) instead.
 
 ```lua
 answer:
