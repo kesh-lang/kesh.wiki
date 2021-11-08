@@ -40,4 +40,4 @@ The `mod` and `rem` operators provide the modulo (floored) and remainder (trunca
 
 Testing for an `#int` is simply `typeof x === 'number' && x % 1 === 0`, and converting to an `#int` is `Number.parseInt(x)`.
 
-Also support `#bigint`.
+`#bigint` should of course also be supported.
