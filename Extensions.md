@@ -8,6 +8,14 @@ The `standard` directive enables all the [standard](https://en.wikipedia.org/wik
 #kesh 2021 + standard
 ```
 
+## Strict
+
+The `strict` directive enforces certain restrictions, such as `->` functions being pure.
+
+```lua
+#kesh 2021 + strict
+```
+
 ## Web
 
 The `web` directive imports `window` from the [`global`](#globals) object.
