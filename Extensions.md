@@ -45,6 +45,14 @@ let mutable: #boolean
 set mutable: true
 ```
 
+Multiple variables may be defined together as a block of names. The block must only contain name declarations.
+
+```lua
+let
+    name: #string
+    age: #number
+```
+
 ### Object fields
 
 Object fields may also be marked as variable, and redefined using dot notation.
