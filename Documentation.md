@@ -692,18 +692,6 @@ This is logically equivalent to:
 title: page.title if page.title? else "Default title"
 ```
 
-### Placeholder
-
-The placeholder operator `_` has multiple uses.
-
-On the receiving end of an assignment, it ignores the value. This can be useful when unpacking.
-
-```lua
-(_, answer): (true, 42)
-```
-
-Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
-
 ### Arithmetic
 
 Arithmetic operators require that both operands are of the type `#number`.
@@ -773,6 +761,18 @@ rest: (...arguments) -> print arguments
 ```
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
+
+### Placeholder
+
+The placeholder operator `_` has multiple uses.
+
+On the receiving end of an assignment, it ignores the value. This can be useful when unpacking.
+
+```lua
+(_, answer): (true, 42)
+```
+
+Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
 
 ## Type system
 
