@@ -935,11 +935,11 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
+#object.is(+0, -0)               --> #bool false
+#array.from position             --> #array [ 51.9972, -0.7419 ]
 #number.is-integer 42            --> #bool true
 #string.from-char-code(72, 105)  --> #string "Hi"
 #symbol.for 'size'               --> #symbol @size
-#array.from position             --> #array [ 51.9972, -0.7419 ]
-#object.is(42, '42')             --> #bool false
 ```
 
 #### Type conversion
