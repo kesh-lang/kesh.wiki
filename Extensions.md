@@ -95,7 +95,7 @@ set count: _ + 1
 Another useful expression is existential assignment.
 
 ```lua
-set options.duration: ? 100  -- assigns only if #none
+set options.duration: _ ? 100  -- assigns only if #none
 ```
 
 ## Globals
@@ -169,7 +169,9 @@ print << negate << square  -- backward function composition
 
 ### Pipe operator
 
-The pipe `|>`, reverse pipe `<|` and blank `_` operators allow values to be piped into expressions.
+The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
+
+The placeholder operator `_` may be used to place the piped value within the expression.
 
 ```lua
 answer: 20
@@ -187,7 +189,7 @@ answer |> square >> negate
 
 ## Pattern matching
 
-The `match` directive enables pattern matching using the `match` keyword and blank operator `_`.
+The `match` directive enables pattern matching using the `match` keyword and placeholder operator `_`.
 
 ```lua
 #kesh 2021 + match + range
