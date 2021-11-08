@@ -18,7 +18,7 @@ HelloWorld
 
 Add an `#int` type as a subtype of `#number`, something along the lines of [this solution](https://spin.atomicobject.com/2018/11/05/using-an-int-type-in-typescript/).
 
-[As in Nim](https://narimiran.github.io/nim-basics/#_integers), division of two `#int`s results in a `#number` (a float).
+Division of two `#int`s will of course result in a `#number` (a float).
 
 ```lua
 a: 15  -- inferred as #int
