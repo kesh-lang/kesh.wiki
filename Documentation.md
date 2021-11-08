@@ -935,12 +935,12 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
-#number.MAX-SAFE-INTEGER       --> #number 9007199254740991
-#string.fromCharCode(72, 105)  --> #string "Hi"
-#symbol.for 'size'             --> #symbol @size
-#tuple.names position          --> #array [ "lat", "lon" ]
-#array.from position           --> #array [ 51.9972, -0.7419 ]
-#object.values ada             --> #array [ "Ada", 36 ]
+#number.MAX_SAFE_INTEGER         --> #number 9007199254740991
+#string.from-char-code(72, 105)  --> #string "Hi"
+#symbol.for 'size'               --> #symbol @size
+#tuple.names position            --> #array [ "lat", "lon" ]
+#array.from position             --> #array [ 51.9972, -0.7419 ]
+#object.values ada               --> #array [ "Ada", 36 ]
 ```
 
 #### Type conversion
