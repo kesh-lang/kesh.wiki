@@ -742,7 +742,7 @@ joe of human  --> #boolean true
 
 ### Type introspection
 
-`is` and `isnt` test whether a value is of a runtime type.
+`is` and `isnt` test whether a value is of a runtime [type](#type-system).
 
 ```lua
 answer: 42
