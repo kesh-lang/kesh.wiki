@@ -726,7 +726,7 @@ Arithmetic operators require that both operands are of the type `#number`.
 
 Strings should be concatenated using [interpolation](#strings).
 
-### Inheritance testing
+### Inheritance
 
 `inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
 
@@ -740,7 +740,7 @@ joe inherits primate  --> #boolean true
 joe of human  --> #boolean true
 ```
 
-### Type introspection
+### Introspection
 
 `is` and `isnt` test whether a value is of a runtime [type](#type-system).
 
