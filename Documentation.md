@@ -692,6 +692,29 @@ This is logically equivalent to:
 title: page.title if page.title? else "Default title"
 ```
 
+### Spread and rest
+
+`...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
+
+```lua
+spread: [items..., item]
+rest: (...arguments) -> print arguments
+```
+
+Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
+
+### Placeholder
+
+The placeholder operator `_` has multiple uses.
+
+On the receiving end of an assignment, it ignores the value. This can be useful when unpacking.
+
+```lua
+(_, answer): (true, 42)
+```
+
+Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
+
 ### Arithmetic
 
 Arithmetic operators require that both operands are of the type `#number`.
@@ -702,6 +725,20 @@ Arithmetic operators require that both operands are of the type `#number`.
 ```
 
 Strings should be concatenated using [interpolation](#strings).
+
+### Inheritance testing
+
+`inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
+
+```lua
+joe inherits primate  --> #boolean true
+```
+
+`of` tests whether a collection's prototype _is_ the specified collection.
+
+```lua
+joe of human  --> #boolean true
+```
 
 ### Types
 
@@ -736,43 +773,6 @@ verify: (x) -> x = 42
 #types: keys #person
 -- "name" | "age"
 ```
-
-### Inheritance testing
-
-`inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
-
-```lua
-joe inherits primate  --> #boolean true
-```
-
-`of` tests whether a collection's prototype _is_ the specified collection.
-
-```lua
-joe of human  --> #boolean true
-```
-
-### Spread and rest
-
-`...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
-
-```lua
-spread: [items..., item]
-rest: (...arguments) -> print arguments
-```
-
-Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
-
-### Placeholder
-
-The placeholder operator `_` has multiple uses.
-
-On the receiving end of an assignment, it ignores the value. This can be useful when unpacking.
-
-```lua
-(_, answer): (true, 42)
-```
-
-Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
 
 ## Type system
 
