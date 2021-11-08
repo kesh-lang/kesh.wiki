@@ -22,5 +22,7 @@ import _: 'module.kesh'  -- for side effects
 The `import` declaration can also import individual items from the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object).
 
 ```lua
-import [JSON, Math, Promise]: global
+import JSON
+import Math
+import Promise
 ```
