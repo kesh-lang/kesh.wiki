@@ -543,7 +543,7 @@ To prevent headache, **kesh** functions `->` are equivalent to [arrow functions]
 In contrast, **kesh** [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) `=>` are functions _having_ a binding to `this`.
 
 ```lua
-set document.querySelector('.button').onclick: () => alert this.innerHTML
+set document.query-selector('.button').onclick: () => alert this.inner-HTML
 ```
 
 Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
@@ -879,7 +879,7 @@ ada: #person: [name: "Ada", age: 36]
 To specify a more/less specific type than what the compiler assumes, tag it to the value.
 
 ```lua
-canvas: document.getElementById('main_canvas')#HTMLCanvasElement
+canvas: document.get-element-by-id('main_canvas')#HTML-canvas-element
 ```
 
 ### Protocols
