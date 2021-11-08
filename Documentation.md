@@ -756,7 +756,7 @@ type answer
 --> 'number'
 ```
 
-If used in a type context, it returns the compile time type, equivalent to TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
+When used in a type context, it returns the compile time type, equivalent to TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
 
 ```lua
 verify: (x) -> x = 42
@@ -764,7 +764,14 @@ verify: (x) -> x = 42
 -- #boolean
 ```
 
-`keys` is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator in a type context.
+`keys` returns an array of a collection's keys as strings.
+
+```lua
+keys ada
+--> #array [ 'name', 'age' ]
+```
+
+When used in a type context, it is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
 
 ```lua
 #person: [name: #string, age: #number]
@@ -772,21 +779,14 @@ verify: (x) -> x = 42
 -- "name" | "age"
 ```
 
-In a runtime context, it returns an array of a collection's keys as strings.
-
-```lua
-keys ada
---> #array [ 'name', 'age' ]
-```
-
-Similarly, `values` returns a collection's values.
+`values` returns a collection's values as an array.
 
 ```lua
 values ada
 --> #array [ "Ada", 36 ]
 ```
 
-While `entries` returns a collection's fields as an array of `(key, value)` tuples.
+`entries` returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
 entries ada
