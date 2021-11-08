@@ -2,7 +2,9 @@ Some more or less loose ideas to be considerated at a later time.
 
 ## Nim style naming rules
 
-[Like Nim](https://narimiran.github.io/nim-basics/#_variable_declaration), extend na's naming rules to also support camelCase. Unlike Nim, don't have a special exception for the first character, have all names be case insensitive.
+[Like Nim](https://narimiran.github.io/nim-basics/#_variable_declaration), extend na's naming rules to also support camelCase.
+
+Unlike Nim, don't have a special exception for the first character, have all names be case insensitive.
 
 ```lua
 hello-world
