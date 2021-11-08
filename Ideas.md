@@ -41,7 +41,7 @@ Would it be worth it?
 
 Add an `#int` type as a subtype of `#number`, something along the lines of [this solution](https://spin.atomicobject.com/2018/11/05/using-an-int-type-in-typescript/).
 
-`/` division of two `#int`s will of course result in a `#number` (a float). The `div` operator enables integer division.
+`/` division of two `#int`s will of course result in a `#number` (a float). The `div` operator provides integer division.
 
 ```lua
 a: 15  -- inferred as #int
