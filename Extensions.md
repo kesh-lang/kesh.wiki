@@ -92,7 +92,7 @@ let count: 0
 set count: _ + 1
 ```
 
-Another useful expression is existential assignment.
+A useful example is existential assignment.
 
 ```lua
 set options.duration: _ ? 100  -- provide fallback by setting to 100 only if #none
