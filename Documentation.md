@@ -938,9 +938,8 @@ The built-in data types are (also) collections with constants and helper functio
 #number.is-integer 42            --> #bool true
 #string.from-char-code(72, 105)  --> #string "Hi"
 #symbol.for 'size'               --> #symbol @size
-#tuple.names position            --> #array [ "lat", "lon" ]
 #array.from position             --> #array [ 51.9972, -0.7419 ]
-#object.values ada               --> #array [ "Ada", 36 ]
+#object.is(42, '42')             --> #bool false
 ```
 
 #### Type conversion
