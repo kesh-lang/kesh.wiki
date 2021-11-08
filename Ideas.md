@@ -4,7 +4,7 @@ Some more or less loose ideas to be considerated at a later time.
 
 [Like Nim](https://narimiran.github.io/nim-basics/#_variable_declaration), extend [na's naming rules](https://github.com/kesh-lang/na#names) to also support camelCase.
 
-Unlike Nim, don't have a special exception for the first character, have all names be case insensitive.
+Unlike Nim, have all names be case insensitive, no special exception for the first character.
 
 ```lua
 hello-world
