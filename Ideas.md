@@ -32,7 +32,7 @@ For direct field access on objects, one could similarly use a string.
 ```lua
 import vue-router: 'vue-router'
 
-vue-router.'RouterLink'
+router-link: vue-router.'RouterLink'
 ```
 
 Would it be worth it?
