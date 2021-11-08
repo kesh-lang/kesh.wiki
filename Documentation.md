@@ -363,7 +363,7 @@ person: [
 ]
 --> #object [ name: "Joe", @cool: true ]
 
-#object.keys person
+keys person
 --> #array [ "name" ]
 ```
 
@@ -766,12 +766,33 @@ verify: (x) -> x = 42
 -- #boolean
 ```
 
-`keys` is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
+`keys` is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator in a type context.
 
 ```lua
 #person: [name: #string, age: #number]
 #types: keys #person
 -- "name" | "age"
+```
+
+In a runtime context, it returns an array of a collection's keys as strings.
+
+```lua
+keys ada
+--> #array [ 'name', 'age' ]
+```
+
+Similarly, `values` returns a collection's values.
+
+```lua
+values ada
+--> #array [ "Ada", 36 ]
+```
+
+While `entries` returns a collection's fields as an array of `(key, value)` tuples.
+
+```lua
+entries ada
+--> #array [ ("name", "Ada"), ("age", 36) ]
 ```
 
 ## Type system
