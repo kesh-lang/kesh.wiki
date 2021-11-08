@@ -740,7 +740,7 @@ joe inherits primate  --> #boolean true
 joe of human  --> #boolean true
 ```
 
-### Types
+### Type introspection
 
 `is` and `isnt` test whether a value is of a runtime type.
 
