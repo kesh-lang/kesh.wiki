@@ -255,7 +255,7 @@ Array collections have all the familiar prototype [methods](#methods) from ECMAS
 
 ```lua
 people.includes joe
---> #boolean true
+--> #bool true
 ```
 
 #### Other collection types
@@ -370,7 +370,7 @@ keys person
 It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
 
 ```lua
-person.@cool    --> #boolean true
+person.@cool    --> #bool true
 position.@size  --> #number 2
 ```
 
@@ -404,7 +404,7 @@ person.'full name'  -- string
 --> #string "Joe Doe"
 
 person.@cool  -- symbol
---> #boolean true
+--> #bool true
 ```
 
 Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
@@ -617,7 +617,7 @@ else {
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
 
-The condition must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+The condition must evaluate to a `#bool`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
@@ -630,15 +630,15 @@ Using `:` as the naming operator means `=` is free to be used as the equality op
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-answer = 42    --> #boolean true (strict equality)
-answer ≠ '42'  --> #boolean true (strict inequality)
+answer = 42    --> #bool true (strict equality)
+answer ≠ '42'  --> #bool true (strict inequality)
 ```
 
 Similarly, `~=` represents loose equality, and `~/=` (`~≠`) loose inequality, with automatic type [coercion](#coercion) of operands.
 
 ```lua
-answer ~= '42'  --> #boolean true (loose equality)
-answer ~≠ '42'  --> #boolean false (loose inequality)
+answer ~= '42'  --> #bool true (loose equality)
+answer ~≠ '42'  --> #bool false (loose inequality)
 ```
 
 ### Logical
@@ -651,13 +651,13 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#boolean`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Operands must evaluate to a `#bool`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ### Coercion
 
-The coercion operator `~` coerces its operand to a `#boolean`.
+The coercion operator `~` coerces its operand to a `#bool`.
 
 It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
@@ -732,14 +732,14 @@ Strings should be concatenated using [interpolation](#strings).
 
 ```lua
 joe inherits primate
---> #boolean true
+--> #bool true
 ```
 
 `of` tests whether a collection's prototype _is_ the specified collection.
 
 ```lua
 joe of human
---> #boolean true
+--> #bool true
 ```
 
 `is` and `isnt` test whether a value is of a runtime [type](#type-system).
@@ -747,8 +747,8 @@ joe of human
 ```lua
 answer: 42
 
-answer is #number    --> #boolean true
-answer isnt #string  --> #boolean true
+answer is #number    --> #bool true
+answer isnt #string  --> #bool true
 ```
 
 `type` returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
@@ -763,7 +763,7 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 ```lua
 verify: (x) -> x = 42
 #return: #ReturnType(type verify)
--- #boolean
+-- #bool
 ```
 
 `keys` returns an array of a collection's keys as strings.
@@ -832,7 +832,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 ```lua
 #primate: [
-    tail: #boolean
+    tail: #bool
     name?: #string
 ]
 
@@ -844,10 +844,10 @@ Fields may be marked as optional using the [existential](#existential) operator 
 joe: #human [name: "Joe"]
 
 joe of #human
---> #boolean true
+--> #bool true
 
 joe inherits #primate
---> #boolean true
+--> #bool true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
@@ -935,7 +935,7 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
-#number.MAX_SAFE_INTEGER         --> #number 9007199254740991
+#number.is-integer 42            --> #bool true
 #string.from-char-code(72, 105)  --> #string "Hi"
 #symbol.for 'size'               --> #symbol @size
 #tuple.names position            --> #array [ "lat", "lon" ]
@@ -948,7 +948,7 @@ The built-in data types are (also) collections with constants and helper functio
 In fact, they are [functions](#functions) performing type conversion.
 
 ```lua
-boolean: #boolean 42     --> #boolean true
+boolean: #bool 42        --> #bool true
 number:  #number '42'    --> #number 42
 string:  #string 42      --> #string "42"
 symbol:  #symbol 42      --> #symbol @("42")
