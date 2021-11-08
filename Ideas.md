@@ -24,13 +24,15 @@ Division of two `#int`s will of course result in a `#number` (a float).
 a: 15  -- inferred as #int
 b: 4   -- inferred as #int
 
-a / b  --> #number 3.75
+a / b
+--> #number 3.75
 ```
 
 The `div` operator enables integer division.
 
 ```lua
-a div b   --> #int 3
+a div b
+--> #int 3
 ```
 
 The `mod` and `rem` operators provide the modulo (floored) and remainder (truncated) of a division, respectively.
