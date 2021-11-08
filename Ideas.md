@@ -37,3 +37,7 @@ The `mod` and `rem` operators provide the modulo (floored) and remainder (trunca
 -5 mod 3  --> #int 1
 -5 rem 3  --> #int -2
 ```
+
+Testing for an `#int` is simply `typeof x === 'number' && x % 1 === 0`, and converting to an `#int` is `Number.parseInt(x)`.
+
+Also support `#bigint`.
