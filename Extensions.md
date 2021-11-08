@@ -77,7 +77,7 @@ set joe.nickname: "Joe"
 Arrays and other indexed collections may also be marked as mutable.
 
 ```lua
-people: *<>  -- empty array
+people: *array[]
 people.push joe
 ```
 
