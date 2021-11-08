@@ -17,7 +17,7 @@ HelloWorld
 
 A project's config file may specify which format to normalize to when transpiling, defaulting to the idiomatic (in ECMAScript) [camelCase](https://en.wikipedia.org/wiki/Letter_case#Camel_case).
 
-The compiler would need a lookup table of normalized names in ECMAScript, e.g. `encode-uri-component` for `encodeURIComponent()` instead of `encodeUriComponent()`.
+The compiler would need a lookup table of normalized names in ECMAScript, e.g. `encodeuricomponent` for `encodeURIComponent()` instead of `encodeUriComponent()`.
 
 External JavaScript/TypeScript code would also have similar issues.
 
