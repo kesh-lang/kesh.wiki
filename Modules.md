@@ -14,7 +14,7 @@ diff: (a, b) -> a - b
 ```lua
 import module: 'module.ks'
 import [foo]: 'module.ks'
-import [foo as alias]: 'module.k'
+import [foo as alias]: 'module.ks'
 import [foo, bar]: 'module.ks'
 import _: 'module.ks'  -- for side effects
 ```
