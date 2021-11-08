@@ -14,13 +14,15 @@ helloWorld
 HelloWorld
 ```
 
-A project's config file may specify which format to output to when transpiling, defaulting to the idiomatic (in ECMAScript) [camelCase](https://en.wikipedia.org/wiki/Letter_case#Camel_case).
+When transpiled to ECMAScript, the name should adhere to the idiomatic [camelCase](https://en.wikipedia.org/wiki/Letter_case#Camel_case) by default (a project's config file could override this).
 
-The compiler would need a lookup table of normalized names in ECMAScript, e.g. `encodeuricomponent` for `encodeURIComponent()` instead of `encodeUriComponent()`.
+However, that means a single word lowercased name (`helloworld`) can't be evaluated as identical to the variants above, as it must be possible to separate the words. Also, uppercase abbreviations within names would lose their case, e.g. `encode-uri` would become `encodeUri` instead of `encodeURI`.
+
+The compiler would need a lookup table of normalized names in ECMAScript, e.g. `encode-uri-component` meaning `encodeURIComponent()` instead of the incorrect `encodeUriComponent()`. The same goes for class names starting with an uppercase letter, like `Error`, `Date`, `Math`, etc.
 
 External JavaScript/TypeScript code would also have similar issues.
 
-When importing incompatible names from a non-kesh module, one could unpack the value by renaming it from a string.
+When importing incompatible names from a non-kesh module, one could rename it using a string to pick exported values.
 
 ```lua
 import ['RouterLink' as router-link]: 'vue-router'
