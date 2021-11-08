@@ -10,7 +10,6 @@ Unlike Nim, have all names be case insensitive, no special exception for the fir
 hello-world
 hello_world
 HELLO_WORLD
-helloworld
 helloWorld
 HelloWorld
 ```
