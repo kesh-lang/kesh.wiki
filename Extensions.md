@@ -133,23 +133,23 @@ The `async` directive enables the `async` and `await` keywords.
 ```lua
 #kesh 2021 + async + globals
 
-sleep: async (seconds) -> Promise (resolve) -> setTimeout(resolve, seconds * 1000)
+sleep: async (seconds) -> Promise (resolve) -> set-timeout(resolve, seconds * 1000ms)
 
 print "Hold up"
-await sleep 1
+await sleep 1s
 print "Hey!"
 ```
 
 ## Ranges
 
-The `range` directive enables numeric ranges using the `..` operator, alternatively the `…to…by…` operator.
+The `range` directive enables numeric ranges using the `…to…` and `…to…by…` operators.
 
 ```lua
 #kesh 2021 + range
 
-inclusive: 1..10
-exclusive: 1..<10
-every-other: (1 to 10 by 2)
+inclusive: 1 to 10
+exclusive: 1 to <10
+every-other: 1 to 10 by 2
 ```
 
 ## Functional programming
@@ -195,13 +195,13 @@ The `match` directive enables pattern matching using the `match` keyword and pla
 #kesh 2021 + match + range
 
 stage: match person.age
-    0        -> 'infant'
-    1 | 2    -> 'toddler'
-    3..<18   -> 'kid'
-    18..<60  -> 'adult'
-    60..<123 -> 'senior'
-    123..infinity -> 'kurzweil'
-    _        -> 'invalid'
+    0          -> 'infant'
+    1 | 2      -> 'toddler'
+    3 to <18   -> 'kid'
+    18 to <60  -> 'adult'
+    60 to <123 -> 'senior'
+    123 to Infinity -> 'kurzweil'
+    _          -> 'invalid'
 ```
 
 ## Imperative loops
@@ -220,13 +220,13 @@ loop 1 to 3
     print "hey"
 
 -- loop over an iterable's elements
-loop 1..10 as number
+loop 1 to 10 as number
     if number % 3 = 0
         continue
     print number
 
 -- loop over a collection's own enumerable fields
-loop #object.entries(person) as (key, value)
+loop entries person as (key, value)
     print(key, value)
 
 -- traditional while loop
@@ -234,7 +234,7 @@ while everything = 'ok'
     print "It's all good"
 
 -- traditional for loop
-for { let i: 0, i < 9, set i: i + 1 }
+for { let i: 0, i < 9, set i: _ + 1 }
     print i
 ```
 
@@ -347,7 +347,7 @@ The `defer` directive enables the `defer` keyword, similar to that of [Go](https
 count: () ->
     print 'counting'
     
-    loop 1..3 as number
+    loop 1 to 3 as number
         defer print number
     
     print 'done'
