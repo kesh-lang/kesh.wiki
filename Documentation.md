@@ -731,13 +731,15 @@ Strings should be concatenated using [interpolation](#strings).
 `inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
 
 ```lua
-joe inherits primate  --> #boolean true
+joe inherits primate
+--> #boolean true
 ```
 
 `of` tests whether a collection's prototype _is_ the specified collection.
 
 ```lua
-joe of human  --> #boolean true
+joe of human
+--> #boolean true
 ```
 
 `is` and `isnt` test whether a value is of a runtime [type](#type-system).
