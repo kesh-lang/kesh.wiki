@@ -95,7 +95,7 @@ set count: _ + 1
 Another useful expression is existential assignment.
 
 ```lua
-set options.duration: _ ? 100  -- assigns only if #none
+set options.duration: _ ? 100  -- provide fallback by setting to 100 only if #none
 ```
 
 ## Globals
