@@ -61,6 +61,6 @@ The `mod` and `rem` operators provide the modulo (floored) and remainder (trunca
 -5 rem 3  --> #int -2
 ```
 
-Testing for an `#int` (in ECMAScript) is `typeof x === 'number' && x % 1 === 0`, and converting to an `#int` is `Number.parseInt(x)`.
+Testing for an `#int` is (in ECMAScript) `typeof x === 'number' && x % 1 === 0`, and converting to an `#int` is `Number.parseInt(x)`.
 
 `#bigint` should of course also be supported.
