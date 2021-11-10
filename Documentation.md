@@ -783,8 +783,7 @@ When used in a type context, it is equivalent to TypeScript's [`keyof`](https://
 
 ```lua
 #person: [name: #string, age: #number]
-#keys: keys-of #person
--- "name" | "age"
+#keys: keys-of #person  -- "name" | "age"
 ```
 
 ### `values-of`
