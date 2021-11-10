@@ -121,8 +121,7 @@ The `return` directive enables the `return` keyword for explicit or early termin
 #kesh 2021 + return
 
 sqrt: (number) ->
-    if number < 0
-        return
+    if number < 0 then return
     -- calculate the square root of number
 ```
 
@@ -221,8 +220,7 @@ loop 1 .. 3
 
 -- loop over an iterable's elements
 loop 1 .. 10 as number
-    if number % 3 = 0
-        continue
+    if number % 3 = 0 then continue
     print number
 
 -- loop over a collection's own enumerable fields
@@ -308,8 +306,7 @@ The `avert` keyword is used to "catch" an exception thrown/raised within a `try`
 #kesh 2021 + exception
 
 check: (radiation) ->
-    if radiation > 3
-        crash Error("Dangerous levels of roentgen", [radiation])
+    if radiation > 3 then crash Error("Dangerous levels of roentgen", [radiation])
 
 try { check 3.6 } avert (cause)
     console.warn Error("Well, that's not great, but it's not horrifying", [cause])
