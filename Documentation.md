@@ -766,7 +766,7 @@ verify: (x) -> x = 42
 -- #bool
 ```
 
-`keys` returns an array of a collection's keys as strings.
+`keys-of` returns an array of a collection's keys as strings.
 
 ```lua
 keys-of ada
