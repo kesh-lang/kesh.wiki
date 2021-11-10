@@ -728,17 +728,17 @@ Strings should be concatenated using [interpolation](#strings).
 
 ### Introspection
 
-`inherits` tests whether a collection has another collection in its [prototype chain](#delegation).
+`inherits` tests whether collection A has collection B somewhere in its [prototype chain](#delegation).
 
 ```lua
 joe inherits primate
 --> #bool true
 ```
 
-`of` tests whether a collection's prototype _is_ the specified collection.
+`is-a` tests whether collection A's prototype is collection B.
 
 ```lua
-joe of human
+joe is-a human
 --> #bool true
 ```
 
