@@ -795,12 +795,12 @@ values-of ada
 --> #array [ "Ada", 36 ]
 ```
 
-### `entries-of`
+### `fields-of`
 
 Returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
-entries-of ada
+fields-of ada
 --> #array [ ("name", "Ada"), ("age", 36) ]
 ```
 
