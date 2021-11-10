@@ -231,7 +231,7 @@ loop fields-of person as (key, value)
     print(key, value)
 
 -- traditional while loop
-while everything = 'ok'
+loop while everything = 'ok'
     print "It's all good"
 
 -- traditional for loop
