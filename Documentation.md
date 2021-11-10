@@ -655,8 +655,7 @@ It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/
 ```lua
 truthy: []
 
-if ~truthy
-    print "It is truthy"
+if ~truthy then print "It is truthy"
 --> "It is truthy"
 ```
 
