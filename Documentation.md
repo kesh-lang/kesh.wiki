@@ -843,7 +843,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 joe: #human [name: "Joe"]
 
-joe of #human
+joe is-a #human
 --> #bool true
 
 joe inherits #primate
