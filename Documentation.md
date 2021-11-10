@@ -733,13 +733,13 @@ joe is-a human
 --> #bool true
 ```
 
-`is` and `isnt` test whether a value is of a runtime [type](#type-system).
+`is` and `is not` test whether a value is of a runtime [type](#type-system).
 
 ```lua
 answer: 42
 
 answer is #number    --> #bool true
-answer isnt #string  --> #bool true
+answer is not #string  --> #bool true
 ```
 
 `has` tests whether a collection has a value.
