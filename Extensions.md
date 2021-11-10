@@ -143,14 +143,13 @@ print "Hey!"
 
 ## Ranges
 
-The `range` directive enables numeric ranges using the `…to…` and `…to…by…` operators.
+The `range` directive enables numeric ranges using the `..` operator.
 
 ```lua
 #kesh 2021 + range
 
-inclusive: 1 to 10
-exclusive: 1 to <10
-every-other: 1 to 10 by 2
+inclusive: 1 .. 10
+exclusive: 1 .. <10
 ```
 
 ## Functional programming
@@ -198,10 +197,10 @@ The `match` directive enables pattern matching using the `match` keyword and pla
 stage: match person.age
     0          -> 'infant'
     1 | 2      -> 'toddler'
-    3 to <18   -> 'kid'
-    18 to <60  -> 'adult'
-    60 to <123 -> 'senior'
-    123 to Infinity -> 'kurzweil'
+    3 .. <18   -> 'kid'
+    18 .. <60  -> 'adult'
+    60 .. <123 -> 'senior'
+    123 .. Infinity -> 'kurzweil'
     _          -> 'invalid'
 ```
 
@@ -217,11 +216,11 @@ loop
     await client.listen()
 
 -- repeat a block x times using a range (iterable)
-loop 1 to 3
+loop 1 .. 3
     print "hey"
 
 -- loop over an iterable's elements
-loop 1 to 10 as number
+loop 1 .. 10 as number
     if number % 3 = 0
         continue
     print number
@@ -348,7 +347,7 @@ The `defer` directive enables the `defer` keyword, similar to that of [Go](https
 count: () ->
     print 'counting'
     
-    loop 1 to 3 as number
+    loop 1 .. 3 as number
         defer print number
     
     print 'done'
