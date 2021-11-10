@@ -220,7 +220,7 @@ loop 1 .. 3
 
 -- loop over an iterable's elements
 loop 1 .. 10 as number
-    if number % 3 = 0 then continue
+    if number mod 3 = 0 then continue
     print number
 
 -- loop over a collection's own enumerable fields
