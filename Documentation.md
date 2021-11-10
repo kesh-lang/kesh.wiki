@@ -953,7 +953,7 @@ The built-in data types are (also) collections with constants and helper functio
 
 #### Type conversion
 
-In fact, they are [functions](#functions) performing type conversion.
+When used as a [function](#functions), built-in data types perform type conversion.
 
 ```lua
 boolean: #bool 42        --> #bool true
