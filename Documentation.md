@@ -591,7 +591,7 @@ black-knight.speak()
 
 ## Conditionals
 
-Conditionals are either a traditional `if…(then)…else…` construct or the more concise ternary `…if…else…` operator.
+Conditionals are either a traditional `if…(then…)else…` construct or the more concise ternary `…if…else…` operator.
 
 `then` is only required for the inline form of the traditional construct.
 
