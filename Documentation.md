@@ -363,7 +363,7 @@ person: [
 ]
 --> #object [ name: "Joe", @cool: true ]
 
-keys person
+keys-of person
 --> #array [ "name" ]
 ```
 
