@@ -49,8 +49,8 @@ Multiple variables may be defined together as a block of names. The block must o
 
 ```lua
 let
-    name: #string
-    age: #number
+    name: "Joe"
+    age: 27
 ```
 
 ### Object fields
