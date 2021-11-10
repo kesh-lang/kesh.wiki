@@ -10,7 +10,7 @@ The `standard` directive enables all the [standard](https://en.wikipedia.org/wik
 
 ## Strict
 
-The `strict` directive enforces certain restrictions, such as `->` functions being pure.
+The `strict` directive enforces certain restrictions. For example only pure `->` functions.
 
 ```lua
 #kesh 2021 + strict
