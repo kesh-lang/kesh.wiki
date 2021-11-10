@@ -591,18 +591,19 @@ black-knight.speak()
 
 ## Conditionals
 
-Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
+Conditionals are either a traditional `if…(then)…else…` construct or the more concise ternary `…if…else…` operator.
+
+`then` is only required for the inline form of the traditional construct.
 
 ```lua
-traditional: if age < 13 {
+traditional: if age < 13
     'kid'
-}
-else if age < 20 {
+else if age < 20
     'teenager'
-}
-else {
+else
     'adult'
-}
+
+inline: if age < 13 then 'kid' else if age < 20 then 'teenager' else 'adult'
 
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
@@ -739,6 +740,19 @@ answer: 42
 
 answer is #number    --> #bool true
 answer isnt #string  --> #bool true
+```
+
+`has` tests whether a collection has a value.
+
+```lua
+people has joe   -- array
+--> true
+
+players has ada  -- set
+--> true
+
+ada has name     -- object
+--> true
 ```
 
 ## Helper functions
