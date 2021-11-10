@@ -751,10 +751,10 @@ answer is #number    --> #bool true
 answer isnt #string  --> #bool true
 ```
 
-`type` returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
+`type-of` returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
-type answer
+type-of answer
 --> 'number'
 ```
 
@@ -762,14 +762,14 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 
 ```lua
 verify: (x) -> x = 42
-#return: #ReturnType(type verify)
+#return: #ReturnType(type-of verify)
 -- #bool
 ```
 
 `keys` returns an array of a collection's keys as strings.
 
 ```lua
-keys ada
+keys-of ada
 --> #array [ 'name', 'age' ]
 ```
 
@@ -777,21 +777,21 @@ When used in a type context, it is equivalent to TypeScript's [`keyof`](https://
 
 ```lua
 #person: [name: #string, age: #number]
-#types: keys #person
+#types: keys-of #person
 -- "name" | "age"
 ```
 
-`values` returns a collection's values as an array.
+`values-of` returns a collection's values as an array.
 
 ```lua
-values ada
+values-of ada
 --> #array [ "Ada", 36 ]
 ```
 
-`entries` returns a collection's fields as an array of `(key, value)` tuples.
+`entries-of` returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
-entries ada
+entries-of ada
 --> #array [ ("name", "Ada"), ("age", 36) ]
 ```
 
