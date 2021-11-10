@@ -743,6 +743,16 @@ answer isnt #string  --> #bool true
 
 ## Helper functions
 
+### `print`
+
+An alias for the active runtime's textual output function. Usually, this is `console.log`. It returns its argument.
+
+A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
+
+```lua
+print "Hello, world!"
+```
+
 ### `type-of`
 
 Returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
@@ -793,16 +803,6 @@ Returns a collection's fields as an array of `(key, value)` tuples.
 ```lua
 entries-of ada
 --> #array [ ("name", "Ada"), ("age", 36) ]
-```
-
-### `print`
-
-An alias for the active runtime's textual output function. Usually, this is `console.log`. It returns its argument.
-
-A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
-
-```lua
-print "Hello, world!"
 ```
 
 ## Type system
