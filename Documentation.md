@@ -589,16 +589,6 @@ black-knight.speak()
 --> #string "I'm invincible!"
 ```
 
-## Output
-
-The `print` function is an alias for the active runtime's textual output function. In most cases, this is `console.log`.
-
-A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
-
-```lua
-print "Hello, world!"
-```
-
 ## Conditionals
 
 Conditionals are either the traditional `if…then…else…` construct or the ternary `…if…else…`.
@@ -751,7 +741,11 @@ answer is #number    --> #bool true
 answer isnt #string  --> #bool true
 ```
 
-`type-of` returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
+## Helper functions
+
+### `type-of`
+
+Returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
 type-of answer
@@ -766,7 +760,9 @@ verify: (x) -> x = 42
 -- #bool
 ```
 
-`keys-of` returns an array of a collection's keys as strings.
+### `keys-of`
+
+Returns an array of a collection's keys as strings.
 
 ```lua
 keys-of ada
@@ -781,18 +777,32 @@ When used in a type context, it is equivalent to TypeScript's [`keyof`](https://
 -- "name" | "age"
 ```
 
-`values-of` returns a collection's values as an array.
+### `values-of`
+
+Returns a collection's values as an array.
 
 ```lua
 values-of ada
 --> #array [ "Ada", 36 ]
 ```
 
-`entries-of` returns a collection's fields as an array of `(key, value)` tuples.
+### `entries-of`
+
+Returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
 entries-of ada
 --> #array [ ("name", "Ada"), ("age", 36) ]
+```
+
+### `print`
+
+An alias for the active runtime's textual output function. Usually, this is `console.log`. It returns its argument.
+
+A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
+
+```lua
+print "Hello, world!"
 ```
 
 ## Type system
