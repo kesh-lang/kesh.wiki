@@ -720,7 +720,7 @@ Strings should be concatenated using [interpolation](#strings).
 In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh** also has the following:
 
 - `pow` for [exponentiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation)
-- `div` for integer divide (floored division)
+- `div` for integer division (floored division)
 - `rem` for [remainder](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder) (truncated division, same sign as dividend)
 - `mod` for modulo (floored division, same sign as divisor)
 
