@@ -738,7 +738,7 @@ joe is-a human
 ```lua
 answer: 42
 
-answer is #number    --> #bool true
+answer is #number      --> #bool true
 answer is not #string  --> #bool true
 ```
 
