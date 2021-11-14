@@ -843,7 +843,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #circle: [radius: #number]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #[string]                    -- array, short for #array(#string)
+#strings: #[string]                    -- array, alternatively #array(#string)
 #result: #string | #strings            -- union
 
 #greet: (#string) -> #string           -- function
