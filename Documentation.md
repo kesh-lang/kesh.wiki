@@ -75,7 +75,7 @@ There are four primitive data types:
 - [`#truth`](https://github.com/kesh-lang/na#truth) (boolean)
 - [`#number`](https://github.com/kesh-lang/na#number) (float64)
 - [`#text`](#text) (string)
-- [`#symbol`](#symbols)
+- [`#symbol`](#symbol)
 
 Truth and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
@@ -215,7 +215,7 @@ The `[…]` literal can also represent other collection types, such as [array](#
 
 Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
-Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbols). Its values may be of any type.
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
 
 ```lua
 ada: [name: "Ada", age: 36]
@@ -354,7 +354,7 @@ people-2: <people..., jane>
 
 #### Hidden fields
 
-Using a [symbol](#symbols) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties).
+Using a [symbol](#symbol) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties).
 
 ```lua
 person: [
@@ -378,7 +378,7 @@ position.@size  --> #number 2
 
 Collection keys can be specified using inline expressions ([blocks](#blocks)).
 
-This allows secret [symbols](#symbols) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
+This allows secret [symbols](#symbol) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
 
 ```lua
 secret: @('hidden talent')  -- secret symbol
