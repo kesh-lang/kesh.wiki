@@ -105,7 +105,7 @@ greeting: "Hey, { joe.name }!"       --> #text "Hey, Joe!"
 
 Text literals may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
 
-For example, the function `raw` may be used to create a text value with interpolation but without escape sequences.
+For example, the function `raw` may be used to create a text with interpolation but without escape sequences.
 
 ```python
 path: raw"C:\Users\{ username }\Documents"
@@ -714,7 +714,7 @@ Arithmetic operators require that both operands are of the type `#number`.
 4 + #number '2'  --> #number 6
 ```
 
-Text values should be concatenated using [interpolation](#interpolation).
+Text should be concatenated using [interpolation](#interpolation).
 
 In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh** also has the following:
 
@@ -775,7 +775,7 @@ print "Hello, world!"
 
 ### `type-of`
 
-Returns the runtime type of the evaluated operand as a text value, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
+Returns the runtime type of the evaluated operand as `#text`, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
 type-of answer
@@ -792,7 +792,7 @@ verify: (x) -> x = 42
 
 ### `keys-of`
 
-Returns an array of a collection's keys as text values.
+Returns an array of a collection's keys as `#text`.
 
 ```lua
 keys-of ada
