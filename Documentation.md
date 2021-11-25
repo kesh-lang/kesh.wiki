@@ -72,8 +72,8 @@ answer
 
 There are four primitive data types:
 
-- [`#truth`](https://github.com/kesh-lang/na#booleans) (boolean)
-- [`#number`](https://github.com/kesh-lang/na#numbers) (float64)
+- [`#truth`](https://github.com/kesh-lang/na#truth) (boolean)
+- [`#number`](https://github.com/kesh-lang/na#number) (float64)
 - [`#text`](#text) (string)
 - [`#symbol`](#symbols)
 
@@ -215,7 +215,7 @@ The `[…]` literal can also represent other collection types, such as [array](#
 
 Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
-Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#numbers), [`#text`s](#text) or [`#symbol`s](#symbols). Its values may be of any type.
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbols). Its values may be of any type.
 
 ```lua
 ada: [name: "Ada", age: 36]
