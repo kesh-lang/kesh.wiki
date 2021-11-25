@@ -52,7 +52,7 @@ b       --> b is not defined (in this scope)
 
 The above example is itself a block.
 
-Blocks are used for [string interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
+Blocks are used for [text interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
 
 ### Without brackets
 
@@ -72,40 +72,40 @@ answer
 
 There are four primitive data types:
 
-- [Booleans](https://github.com/kesh-lang/na#booleans)
-- [Numbers](https://github.com/kesh-lang/na#numbers)
-- [Strings](#strings)
-- [Symbols](#symbols)
+- [`#truth`](https://github.com/kesh-lang/na#booleans) (boolean)
+- [`#number`](https://github.com/kesh-lang/na#numbers) (float64)
+- [`#text`](#text) (string)
+- [`#symbol`](#symbols)
 
-Booleans and numbers are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
+Truth and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
 Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_semantics).
 
-### Strings
+### Text
 
-Single-quoted string literals are raw strings.
+Single-quoted text literals produce raw text values.
 
-Double-quoted string literals support escape sequences and [interpolation](#interpolation).
+Double-quoted text literals support escape sequences and [interpolation](#interpolation).
 
 ```lua
-single: 'raw string'
-double: "\"escaped\" string"
+single: 'raw text'
+double: "\"escaped\" text"
 ```
 
 #### Interpolation
 
-Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within the double-quoted string literal.
+Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within a double-quoted text literal.
 
 ```lua
-answer: "The answer is { 32 + 10 }"  --> #string "The answer is 42"
-greeting: "Hey, { joe.name }!"       --> #string "Hey, Joe!"
+answer: "The answer is { 32 + 10 }"  --> #text "The answer is 42"
+greeting: "Hey, { joe.name }!"       --> #text "Hey, Joe!"
 ```
 
 #### Tagged
 
-String literals may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
+Text literals may be [tagged](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#tagged_templates) with a [function](#functions).
 
-For example, the function `raw` may be used to create a string with interpolation but without escape sequences.
+For example, the function `raw` may be used to create a text value with interpolation but without escape sequences.
 
 ```python
 path: raw"C:\Users\{ username }\Documents"
@@ -115,19 +115,19 @@ See also [embedded languages](#embedded-languages) and [regular expressions](#re
 
 #### Multiline
 
-Multiline single- and double-quoted string literals follow the same rules as [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
+Multiline single- and double-quoted text literals follow the same rules as [Julia's triple-quoted string literals](https://docs.julialang.org/en/v1/manual/strings/#Triple-Quoted-String-Literals).
 
 ```lua
 hello: '''Hello,
           world!'''
---> #string "Hello,\nworld!"
+--> #text "Hello,\nworld!"
 ```
 
 ### Symbols
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
-The naming rules of global symbols are the same as for [names](#naming). Secret symbols may be given a string description.
+The naming rules of global symbols are the same as for [names](#naming). Secret symbols may be given a text description.
 
 ```lua
 global: @cool
@@ -215,7 +215,7 @@ The `[…]` literal can also represent other collection types, such as [array](#
 
 Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
-Its keys may be [names](https://github.com/kesh-lang/na#names), whole [numbers](https://github.com/kesh-lang/na#numbers), [strings](#strings) and [symbols](#symbols). Its values may be of any type.
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#numbers), [`#text`s](#text) or [`#symbol`s](#symbols). Its values may be of any type.
 
 ```lua
 ada: [name: "Ada", age: 36]
@@ -229,7 +229,7 @@ people: [ada, joe]
 --> #object [ ada: ada, joe: joe ]
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as strings.
+Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
 
 As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
 
@@ -255,7 +255,7 @@ Array collections have all the familiar prototype [methods](#methods) from ECMAS
 
 ```lua
 people.includes joe
---> #bool true
+--> #truth true
 ```
 
 #### Other collection types
@@ -323,7 +323,7 @@ joe
 --> #object [ name: "Joe", say: (words) -> { … } ]
 
 joe.say "Hi!"
---> #string "Joe says: Hi!"
+--> #text "Joe says: Hi!"
 ```
 
 #### Concatenation
@@ -370,7 +370,7 @@ keys-of person
 It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
 
 ```lua
-person.@cool    --> #bool true
+person.@cool    --> #truth true
 position.@size  --> #number 2
 ```
 
@@ -398,20 +398,20 @@ people.0  -- number
 --> #object [ name: "Joe", age: 27 ]
 
 person.name  -- name
---> #string "Joe"
+--> #text "Joe"
 
-person.'full name'  -- string
---> #string "Joe Doe"
+person.'full name'  -- text
+--> #text "Joe Doe"
 
 person.@cool  -- symbol
---> #bool true
+--> #truth true
 ```
 
 Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
 
 ```lua
 person.{ secret }
---> #string "I can moonwalk!"
+--> #text "I can moonwalk!"
 ```
 
 The bottom prototype is the unit type [`#none`](#nothing), a collection that only ever returns itself.
@@ -485,7 +485,7 @@ Because a 1-tuple is equivalent to its value, a function may be applied to a sin
 joe: [name: "Joe", friend: true]
 
 greet joe  -- equivalent to: greet(joe)
---> #string "Hey, Joe!"
+--> #text "Hey, Joe!"
 ```
 
 Function application is right associative.
@@ -583,10 +583,10 @@ black-knight: invincible favorite-color('blue') [
 ]
 
 black-knight.color
---> #string "blue"
+--> #text "blue"
 
 black-knight.speak()
---> #string "I'm invincible!"
+--> #text "I'm invincible!"
 ```
 
 ## Conditionals
@@ -608,7 +608,7 @@ inline: if age < 13 then 'kid' else if age < 20 then 'teenager' else 'adult'
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
 
-The condition must evaluate to a `#bool`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+The condition must evaluate to a `#truth`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
@@ -621,15 +621,15 @@ Using `:` as the naming operator means `=` is free to be used as the equality op
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-answer = 42    --> #bool true (strict equality)
-answer ≠ '42'  --> #bool true (strict inequality)
+answer = 42    --> #truth true (strict equality)
+answer ≠ '42'  --> #truth true (strict inequality)
 ```
 
 Similarly, `~=` represents loose equality, and `~/=` (`~≠`) loose inequality, with automatic type [coercion](#coercion) of operands.
 
 ```lua
-answer ~= '42'  --> #bool true (loose equality)
-answer ~≠ '42'  --> #bool false (loose inequality)
+answer ~= '42'  --> #truth true (loose equality)
+answer ~≠ '42'  --> #truth false (loose inequality)
 ```
 
 ### Logical
@@ -642,13 +642,13 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#bool`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Operands must evaluate to a `#truth`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ### Coercion
 
-The coercion operator `~` coerces its operand to a `#bool`.
+The coercion operator `~` coerces its operand to a `#truth`.
 
 It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
@@ -710,11 +710,11 @@ Some [extensions](#extensions) also use it as a placeholder for a value that is 
 Arithmetic operators require that both operands are of the type `#number`.
 
 ```lua
-4 + '2'         --> a type error, not "42"
-4 + #number '2' --> #number 6
+4 + '2'          --> a type error, not "42"
+4 + #number '2'  --> #number 6
 ```
 
-Strings should be concatenated using [interpolation](#strings).
+Text values should be concatenated using [interpolation](#interpolation).
 
 In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh** also has the following:
 
@@ -729,14 +729,14 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 
 ```lua
 joe inherits primate
---> #bool true
+--> #truth true
 ```
 
 `is-a` tests whether collection A's prototype is collection B.
 
 ```lua
 joe is-a human
---> #bool true
+--> #truth true
 ```
 
 `is` and `is not` test whether a value is of a runtime [type](#type-system).
@@ -744,8 +744,8 @@ joe is-a human
 ```lua
 answer: 42
 
-answer is #number      --> #bool true
-answer is not #string  --> #bool true
+answer is #number    --> #truth true
+answer is not #text  --> #truth true
 ```
 
 `has` tests whether a collection has a value.
@@ -775,7 +775,7 @@ print "Hello, world!"
 
 ### `type-of`
 
-Returns the runtime type of the evaluated operand as a string, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
+Returns the runtime type of the evaluated operand as a text value, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
 type-of answer
@@ -787,12 +787,12 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 ```lua
 verify: (x) -> x = 42
 #return: #ReturnType(type-of verify)
--- #bool
+-- #truth
 ```
 
 ### `keys-of`
 
-Returns an array of a collection's keys as strings.
+Returns an array of a collection's keys as text values.
 
 ```lua
 keys-of ada
@@ -802,7 +802,7 @@ keys-of ada
 When used in a type context, it is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
 
 ```lua
-#person: [name: #string, age: #number]
+#person: [name: #text, age: #number]
 #keys: keys-of #person  -- "name" | "age"
 ```
 
@@ -835,19 +835,19 @@ fields-of ada
 Unlike TypeScript's interfaces, types can not be extended or changed once defined.
 
 ```lua
-#text: #string                         -- alias
+#text: #text                           -- alias
 
 #point: (#number, #number)             -- tuple
 
-#colorful: [color: #string]            -- object
+#colorful: [color: #text]              -- object
 #circle: [radius: #number]
 #colorful-circle: #colorful & #circle  -- intersection
 
-#strings: #[string]                    -- array, alternatively #array(#string)
-#result: #string | #strings            -- union
+#texts:  #[text]                       -- array, alternatively #array(#text)
+#result: #text | #texts                -- union
 
-#greet: (#string) -> #string           -- function
-#speak: (#string) => #string           -- method
+#greet: (#text) -> #text               -- function
+#speak: (#text) => #text               -- method
 
 #players: #set(#player)                -- set
 #scores: #map(#player, #number)        -- map
@@ -861,31 +861,31 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 ```lua
 #primate: [
-    tail: #bool
-    name?: #string
+    tail: #truth
+    name?: #text
 ]
 
 #human: #primate [
     tail: false  -- literal type
-    name: #string
+    name: #text
 ]
 
 joe: #human [name: "Joe"]
 
 joe is-a #human
---> #bool true
+--> #truth true
 
 joe inherits #primate
---> #bool true
+--> #truth true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
 
 ```lua
-#strings-and-numbers: [
-    #string: #string | #number
+#texts-and-numbers: [
+    #text: #text | #number
     length: #number
-    name: #string
+    name: #text
 ]
 ```
 
@@ -917,8 +917,8 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ```lua
 #walker-talker: [
-    walk: (#number) => #string
-    talk: (#string) => #string
+    walk: (#number) => #text
+    talk: (#text) => #text
 ]
 ```
 
@@ -932,7 +932,7 @@ Generics generally work as expected, using parens `(#type)` instead of angle bra
 ]
 
 number: #box(#number): [contents: 42]
-string: #box(#string): [contents: 'hello']
+text: #box(#text): [contents: 'hello']
 
 #identity(#t): (#t) -> #t
 
@@ -964,11 +964,11 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The built-in data types are (also) collections with constants and helper functions.
 
 ```lua
-#object.is(+0, -0)               --> #bool false
-#array.from position             --> #array [ 51.9972, -0.7419 ]
-#number.is-integer 42            --> #bool true
-#string.from-char-code(72, 105)  --> #string "Hi"
-#symbol.for 'size'               --> #symbol @size
+#object.is(+0, -0)             --> #truth false
+#array.from position           --> #array [ 51.9972, -0.7419 ]
+#number.is-integer 42          --> #truth true
+#text.from-char-code(72, 105)  --> #text "Hi"
+#symbol.for 'size'             --> #symbol @size
 ```
 
 #### Type conversion
@@ -976,13 +976,13 @@ The built-in data types are (also) collections with constants and helper functio
 When used as a [function](#functions), built-in data types perform type conversion.
 
 ```lua
-boolean: #bool 42        --> #bool true
-number:  #number '42'    --> #number 42
-string:  #string 42      --> #string "42"
-symbol:  #symbol 42      --> #symbol @("42")
-tuple:   #tuple 42       --> #number 42
-array:   #array 42       --> #array [ 42 ]
-object:  #object 42      --> #number [ 42 ]
+logic:   #truth 42     --> #truth true
+number:  #number '42'  --> #number 42
+text:    #text 42      --> #text "42"
+symbol:  #symbol 42    --> #symbol @("42")
+tuple:   #tuple 42     --> #number 42
+array:   #array 42     --> #array [ 42 ]
+object:  #object 42    --> #number [ 42 ]
 ```
 
 ## Modules
