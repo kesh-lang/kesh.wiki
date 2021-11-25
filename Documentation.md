@@ -123,7 +123,7 @@ hello: '''Hello,
 --> #text "Hello,\nworld!"
 ```
 
-### Symbols
+### Symbol
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
