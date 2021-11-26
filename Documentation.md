@@ -835,7 +835,7 @@ fields-of ada
 Unlike TypeScript's interfaces, types can not be extended or changed once defined.
 
 ```lua
-#text: #text                           -- alias
+#string: #text                         -- alias
 
 #point: (#number, #number)             -- tuple
 
