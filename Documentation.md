@@ -757,7 +757,7 @@ people has joe   -- array
 players has ada  -- set
 --> true
 
-ada has name     -- object
+ada has 'name'   -- object
 --> true
 ```
 
