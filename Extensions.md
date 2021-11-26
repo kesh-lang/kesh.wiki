@@ -41,7 +41,7 @@ The `mutation` directive allows block names to be redefined and collections to b
 Names in lexical scope may be marked as variable with `let` and redefined with `set`.
 
 ```lua
-let mutable: #bool
+let mutable: #truth
 set mutable: true
 ```
 
@@ -274,7 +274,7 @@ The `regex` directive enables regular expressions as an [embedded language](http
 #kesh 2021 + regex
 ```
 
-[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or string literals tagged with `regex`.
+[Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or text literals tagged with `regex`.
 
 Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
@@ -286,7 +286,7 @@ regex`(?im)^[a-z]+$`  -- leading mode modifier
 regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
-String literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
+Text literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
 
 ```lua
 hours: regex'1[0-2]|0?[1-9]'
@@ -350,8 +350,8 @@ count: () ->
     print 'done'
 
 count()
---> #string "counting"
---> #string "done"
+--> #text "counting"
+--> #text "done"
 --> #number 3
 --> #number 2
 --> #number 1
