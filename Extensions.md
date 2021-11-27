@@ -231,8 +231,13 @@ loop fields-of person as (key, value)
 loop while everything = 'ok'
     print "It's all good"
 
+-- nontraditional until loop
+loop until done
+    -- todo: process something
+    if nothing-to-do then done = true
+
 -- traditional for loop
-for { let i: 0, i < 9, incr i }
+loop { let i: 0, i < 9, incr i }
     print i
 ```
 
