@@ -447,7 +447,7 @@ Arrays are unpacked by index.
 <one, two, ...rest>: <1, 2, 3, 4>
 ```
 
-Named values may also be renamed with the [`as`](#as) operator.
+Named values may also be renamed with the [`as`](#rename) operator.
 
 <!--(lat as latitude, lon as longitude): position-->
 ```lua
@@ -693,7 +693,7 @@ rest: (...arguments) -> print arguments
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
 
-### As
+### Rename
 
 The `as` operator renames a key when unpacking.
 
