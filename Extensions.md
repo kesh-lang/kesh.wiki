@@ -128,7 +128,7 @@ The `return` directive enables the `return` keyword for explicit or early termin
 
 sqrt: (number) ->
     if number < 0 then return
-    -- calculate the square root of number
+    -- todo: calculate the square root of number
 ```
 
 ## Async
