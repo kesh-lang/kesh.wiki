@@ -285,11 +285,11 @@ The `regex` directive enables regular expressions as an [embedded language](http
 Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
-regex`(?im)^[a-z]+$`  -- leading mode modifier
+regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
 ```lua
-regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+regex`(?im)^[a-z]+$`  -- leading mode modifier
 ```
 
 Text literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
