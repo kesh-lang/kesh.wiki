@@ -83,12 +83,12 @@ Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_
 
 ### Text
 
-Single-quoted text literals produce raw text values.
+Single-quoted text literals produce verbatim text values.
 
 Double-quoted text literals support escape sequences and [interpolation](#interpolation).
 
 ```lua
-single: 'raw text'
+single: 'verbatim text'
 double: "\"escaped\" text"
 ```
 
