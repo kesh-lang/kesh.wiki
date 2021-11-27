@@ -218,7 +218,7 @@ Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
 
 ```lua
-ada: [name: "Ada", age: 36]
+ada: [name: "Ada", age: 27]
 joe: [name: "Joe", age: 27]
 ```
 
@@ -828,7 +828,7 @@ Returns a collection's values as an array.
 
 ```lua
 values-of ada
---> #array [ "Ada", 36 ]
+--> #array [ "Ada", 27 ]
 ```
 
 ### `fields-of`
@@ -837,7 +837,7 @@ Returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
 fields-of ada
---> #array [ ("name", "Ada"), ("age", 36) ]
+--> #array [ ("name", "Ada"), ("age", 27) ]
 ```
 
 ## Type system
@@ -911,13 +911,17 @@ Types may be assigned to names before a value is assigned.
 
 ```lua
 ada: #person
+-- …
+ada: [name: 'Ada', age: 27]
 ```
 
-It's possible to assign a type, then a value, in one go.
+It's also possible to assign a type, then a value, in one go.
 
 ```lua
-ada: #person: [name: "Ada", age: 36]
+ada: #person: [name: "Ada", age: 27]
 ```
+
+Though this is often redundant due to type inference and structural typing.
 
 ### Type assertion
 
