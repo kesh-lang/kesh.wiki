@@ -925,7 +925,7 @@ Though this is often redundant due to type inference and structural typing.
 
 ### Type assertion
 
-To specify a more/less specific type than what the compiler assumes, tag it to the value.
+To specify a more/less specific type than what the compiler assumes, tag it to the end of the value.
 
 ```lua
 canvas: document.get-element-by-id('main_canvas')#HTML-canvas-element
