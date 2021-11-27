@@ -693,6 +693,16 @@ rest: (...arguments) -> print arguments
 
 Due to the underlying ECMAScript runtime, the spread operator produces a shallow copy only.
 
+### As
+
+The `as` operator renames a key when unpacking.
+
+```lua
+[age as years-old]: ada
+```
+
+It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Extensions), with similar semantics.
+
 ### Placeholder
 
 The placeholder operator `_` has multiple uses.
@@ -704,16 +714,6 @@ On the receiving end of an assignment, it ignores the value. This can be useful 
 ```
 
 Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
-
-### As
-
-The `as` operator renames a key when unpacking.
-
-```lua
-[age as years-old]: ada
-```
-
-It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Extensions), with similar semantics.
 
 ### Arithmetic
 
