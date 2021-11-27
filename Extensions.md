@@ -119,6 +119,41 @@ decr count
 --> #number 1
 ```
 
+## Functional programming
+
+The `fp` directive enables operators that facilitate functional programming.
+
+```lua
+#kesh 2021 + fp
+```
+
+### Composition operators
+
+```lua
+square >> negate >> print  -- forward function composition
+print << negate << square  -- backward function composition
+```
+
+### Pipe operator
+
+The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
+
+The placeholder operator `_` may be used to place the piped value within the expression.
+
+```lua
+answer: 20
+    |> sum(_, 20)
+    |> _ + 2
+--> #number 42
+```
+
+Piping into a composed function:
+
+```lua
+answer |> square >> negate
+--> #number -6.48074069840786
+```
+
 ## Globals
 
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
@@ -170,41 +205,6 @@ The `range` directive enables numeric ranges using the `..` operator.
 
 inclusive: 1 .. 10
 exclusive: 1 .. <10
-```
-
-## Functional programming
-
-The `fp` directive enables operators that facilitate functional programming.
-
-```lua
-#kesh 2021 + fp
-```
-
-### Composition operators
-
-```lua
-square >> negate >> print  -- forward function composition
-print << negate << square  -- backward function composition
-```
-
-### Pipe operator
-
-The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
-
-The placeholder operator `_` may be used to place the piped value within the expression.
-
-```lua
-answer: 20
-    |> sum(_, 20)
-    |> _ + 2
---> #number 42
-```
-
-Piping into a composed function:
-
-```lua
-answer |> square >> negate
---> #number -6.48074069840786
 ```
 
 ## Pattern matching
