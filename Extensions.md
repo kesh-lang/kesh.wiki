@@ -75,7 +75,7 @@ The entire object may be marked as mutable with the `*` unary operator.
 ```lua
 joe: *[ name: "Joe", age: 27 ]
 set joe.name: "Joseph"
-set joe.nickname: "Joe"
+set joe.nickname: "Joey"
 ```
 
 ### Mutable collections
