@@ -104,6 +104,20 @@ Existential assignment is also useful.
 set options.duration: _ ? 100  -- provide fallback by setting to 100 only if #none
 ```
 
+### Increment and decrement
+
+One can also use helper functions `incr` (increase) and `decr` (decrease) on mutable `#number`s.
+
+```lua
+incr count
+--> #number 2
+```
+
+```lua
+decr count
+--> #number 1
+```
+
 ## Globals
 
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
@@ -238,7 +252,7 @@ loop while everything = 'ok'
     print "It's all good"
 
 -- traditional for loop
-for { let i: 0, i < 9, set i: _ + 1 }
+for { let i: 0, i < 9, incr i }
     print i
 ```
 
