@@ -88,7 +88,7 @@ Single-quoted text literals produce verbatim text values.
 Double-quoted text literals support escape sequences and [interpolation](#interpolation).
 
 ```lua
-single: 'verbatim text'
+single: '"verbatim" text'
 double: "\"escaped\" text"
 ```
 
