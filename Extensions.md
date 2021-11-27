@@ -315,7 +315,7 @@ The `avert` keyword is used to "catch" an exception thrown/raised within a `try`
 #kesh 2021 + exception
 
 check: (roentgen) ->
-    if roentgen > 3 then crash Error "Dangerous levels of roentgen"
+    if roentgen > 3 then crash Error "Dangerous levels of radiation"
 
 try { check 3.6 } avert (cause)
     console.warn Error("Well, that's not great, but it's not horrifying", [cause])
