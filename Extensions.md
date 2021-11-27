@@ -267,7 +267,7 @@ id-maker: () *=>
     let index: 0
     loop
         yield index
-        set index: _ + 1
+        incr index
 
 gen: id-maker()
 print gen.next().value  --> 0
