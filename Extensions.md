@@ -41,7 +41,7 @@ The `mutation` directive allows block names to be redefined and collections to b
 Names in lexical scope may be marked as variable with `let` and redefined with `set`.
 
 ```lua
-let mutable: #truth
+let mutable: false
 set mutable: true
 ```
 
