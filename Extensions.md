@@ -53,6 +53,12 @@ let
     age: 27
 ```
 
+```lua
+set
+    name: "Joey"
+    age: 28
+```
+
 ### Object fields
 
 Object fields may also be marked as variable, and redefined using dot notation.
