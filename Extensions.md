@@ -1,33 +1,5 @@
 These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Documentation#extensions) to the language.
 
-## Standard
-
-The `standard` directive enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
-
-```lua
-#kesh 2021 + standard
-```
-
-## Strict
-
-The `strict` directive enforces certain restrictions. For example only pure `->` functions.
-
-```lua
-#kesh 2021 + strict
-```
-
-## Web
-
-The `web` directive imports `window` from the [`global`](#globals) object.
-
-```lua
-#kesh 2021 + web
-
-alert "Hello, web!"
-```
-
-To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) must be used, as [`print`](https://github.com/kesh-lang/kesh/wiki/Documentation#output) is an alias for `console.log` in module scope.
-
 ## Mutation
 
 The `mutation` directive allows block names to be redefined and collections to be mutated.
@@ -119,6 +91,7 @@ decr count
 --> #number 1
 ```
 
+
 ## Functional programming
 
 The `fp` directive enables operators that facilitate functional programming.
@@ -154,6 +127,7 @@ answer |> square >> negate
 --> #number -6.48074069840786
 ```
 
+
 ## Globals
 
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
@@ -169,6 +143,7 @@ Math.sqrt answer
 --> #number 6.48074069840786
 ```
 
+
 ## Return
 
 The `return` directive enables the `return` keyword for explicit or early termination of functions.
@@ -180,6 +155,7 @@ sqrt: (number) ->
     if number < 0 then return
     -- todo: calculate the square root of number
 ```
+
 
 ## Async
 
@@ -196,6 +172,7 @@ await sleep 1s
 print "Hey!"
 ```
 
+
 ## Ranges
 
 The `range` directive enables numeric ranges using the `..` operator.
@@ -206,6 +183,7 @@ The `range` directive enables numeric ranges using the `..` operator.
 inclusive: 1 .. 10
 exclusive: 1 .. <10
 ```
+
 
 ## Pattern matching
 
@@ -223,6 +201,7 @@ stage: match person.age
     123 .. Infinity -> 'kurzweil'
     _          -> 'invalid'
 ```
+
 
 ## Imperative loops
 
@@ -257,6 +236,7 @@ for { let i: 0, i < 9, incr i }
     print i
 ```
 
+
 ## Generators
 
 The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [side-effecting](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions) [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) using the `yield` keyword.
@@ -276,6 +256,7 @@ print gen.next().value  --> 1
 print gen.next().value  --> 2
 ```
 
+
 ## With blocks
 
 The `with` directive enables `with` blocks, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
@@ -286,6 +267,7 @@ The `with` directive enables `with` blocks, similar to Python's [`with` statemen
 with open(filename, 'w') as file
     file.write "Hello, world!\n"
 ```
+
 
 ## Regular expressions
 
@@ -315,6 +297,7 @@ minutes: regex'(?<minutes>[0-5][0-9])'
 time: regex"\b { hours } : { minutes } \b"  -- interpolation
 ```
 
+
 ## Exceptions
 
 The `exception` directive enables exceptions and `try…avert` blocks.
@@ -335,6 +318,7 @@ try { check 3.6 } avert (cause)
 
 As the keywords imply, an exception will `crash` the program unless `avert`ed.
 
+
 ## Contracts
 
 The `contract` directive enables [Eiffel like](https://www.eiffel.org/doc/eiffel/ET-_Design_by_Contract_%28tm%29%2C_Assertions_and_Exceptions) `require` and `ensure` keywords within functions.
@@ -354,6 +338,7 @@ sqrt-int: (x) ->
     
     x |> sqrt >> floor
 ```
+
 
 ## Defer
 
@@ -377,6 +362,40 @@ count()
 --> #number 2
 --> #number 1
 ```
+
+
+## Profiles
+
+Directives may also be combined into a named profile. Some are provided by default.
+
+### Standard
+
+The `standard` directive enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
+
+```lua
+#kesh 2021 + standard
+```
+
+### Web
+
+The `web` directive imports `window` from the [`global`](#globals) object.
+
+```lua
+#kesh 2021 + web
+
+alert "Hello, web!"
+```
+
+To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) must be used, as [`print`](https://github.com/kesh-lang/kesh/wiki/Documentation#output) is an alias for `console.log` in module scope.
+
+### Strict
+
+The `strict` directive enforces certain restrictions.
+
+```lua
+#kesh 2021 + strict
+```
+
 
 ## Definition
 
