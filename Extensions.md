@@ -323,6 +323,8 @@ try { check 3.6 } avert (cause)
 
 As the keywords imply, an exception will `crash` the program unless `avert`ed.
 
+As the example implies, a crash should not be carelessly dismissed.
+
 
 ## Contracts
 
