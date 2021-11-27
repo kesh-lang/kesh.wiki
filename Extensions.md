@@ -318,7 +318,7 @@ check: (roentgen) ->
     if roentgen > 3 then crash Error "Dangerously high radiation levels"
 
 try { check 3.6 } avert (cause)
-    console.warn Error("Well, that's not great, but it's not horrifying", [cause])
+    console.info Error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
 As the keywords imply, an exception will `crash` the program unless `avert`ed.
