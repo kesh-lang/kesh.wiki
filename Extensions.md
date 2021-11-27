@@ -228,7 +228,7 @@ stage: match person.age
 The `loop` directive enables imperative loop statements with support for `break` and `continue` keywords.
 
 ```lua
-#kesh 2021 + loop + async + range
+#kesh 2021 + loop + async + range + mutable
 
 -- infinite loop
 loop
@@ -261,7 +261,7 @@ for { let i: 0, i < 9, incr i }
 The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [side-effecting](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions) [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) using the `yield` keyword.
 
 ```lua
-#kesh 2021 + generator + loop
+#kesh 2021 + generator + loop + mutable
 
 id-maker: () *=>
     let index: 0
