@@ -447,7 +447,7 @@ Arrays are unpacked by index.
 <one, two, ...rest>: <1, 2, 3, 4>
 ```
 
-Named values may also be renamed with the `as` keyword.
+Named values may also be renamed with the [`as`](#as) operator.
 
 <!--(lat as latitude, lon as longitude): position-->
 ```lua
@@ -704,6 +704,16 @@ On the receiving end of an assignment, it ignores the value. This can be useful 
 ```
 
 Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
+
+### As
+
+The `as` operator renames a key when unpacking.
+
+```lua
+[age as years-old]: ada
+```
+
+It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Extensions), with similar semantics.
 
 ### Arithmetic
 
