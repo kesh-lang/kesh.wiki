@@ -973,7 +973,7 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 #### Anything
 
-`#any` is equivalent to TypeScript's `any` and should only be used as a last resort.
+`#any` is equivalent to TypeScript's `any` and must only be used as a last resort.
 
 #### Nothing
 
