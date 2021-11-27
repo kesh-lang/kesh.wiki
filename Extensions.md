@@ -96,6 +96,7 @@ Within a `set` keyword's expression, `_` refers to the name's existing value, en
 ```lua
 let count: 0
 set count: _ + 1
+--> #number 1
 ```
 
 Existential assignment is also useful.
