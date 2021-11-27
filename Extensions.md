@@ -106,7 +106,7 @@ set options.duration: _ ? 100  -- provide fallback by setting to 100 only if #no
 
 ### Increment and decrement
 
-One can also use helper functions `incr` (increase) and `decr` (decrease) on mutable `#number`s.
+One can also use helper functions `incr` (increment) and `decr` (decrement) on mutable `#number`s.
 
 ```lua
 incr count
