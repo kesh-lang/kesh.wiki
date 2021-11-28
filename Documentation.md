@@ -32,8 +32,8 @@ It is itself an expression that evaluates to the value of its last evaluated exp
 
 ```lua
 {
-    a: 32
-    b: 10
+    a: 20
+    b: 22
     a + b
 }
 --> #number 42
@@ -43,7 +43,7 @@ For example, a block can be used to produce a value inside a temporary local sco
 
 ```lua
 a: 1
-answer: { a: 32, b: 10, a + b }
+answer: { a: 20, b: 22, a + b }
 
 answer  --> #number 42
 a       --> #number 1
@@ -60,8 +60,8 @@ Blocks can be written without brackets, using [significant indentation](https://
 
 ```lua
 answer:
-    a: 32
-    b: 10
+    a: 20
+    b: 22
     a + b
 
 answer
@@ -97,7 +97,7 @@ double: "\"escaped\" text"
 Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within a double-quoted text literal.
 
 ```lua
-answer: "The answer is { 32 + 10 }"  --> #text "The answer is 42"
+answer: "The answer is { 20 + 22 }"  --> #text "The answer is 42"
 greeting: "Hey, { joe.name }!"       --> #text "Hey, Joe!"
 ```
 
@@ -475,7 +475,7 @@ greet: [name, friend] ->
 ### Application
 
 ```lua
-sum(32, 10)  -- conceptually: sum (32, 10)
+sum(20, 22)  -- conceptually: sum (20, 22)
 --> #number 42
 ```
 
