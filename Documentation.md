@@ -719,7 +719,7 @@ It evaluates to `#none`.
 _  --> #none
 ```
 
-Some [extensions](#extensions) also use it as a placeholder for a value that is provided to the expression.
+Some [extensions](#extensions) also use it as a placeholder for a value that is provided to an expression.
 
 ### Arithmetic
 
@@ -755,7 +755,7 @@ joe is-a human
 --> #truth true
 ```
 
-`is` and `is not` test whether a value is of a runtime [type](#type-system).
+`is` and `is not` test whether a value is of a runtime type.
 
 ```lua
 answer: 42
