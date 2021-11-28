@@ -342,7 +342,7 @@ joe: [
 
 #### Changes
 
-Similarly, collections may be copied and changed with the [spread operator](#spread-and-rest).
+Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
 joe-2: [joe..., name: "Joey"]
