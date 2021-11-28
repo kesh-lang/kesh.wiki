@@ -1033,7 +1033,7 @@ Default exports are [considered harmful](https://javascript.info/import-export#a
 
 ### Imports
 
-The [`import`](https://github.com/kesh-lang/kesh/wiki/Extensions#static-imports) keyword statically imports another module's exported values by naming.
+The `import` keyword statically imports another module's exported values by naming.
 
 ```lua
 import merge: 'lodash/merge'
