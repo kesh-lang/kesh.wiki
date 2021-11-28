@@ -1025,7 +1025,7 @@ query: () -> answer
 [answer, query]  -- exported
 ```
 
-Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), and must be explicitly named.
+Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), but can be named explicitly.
 
 ```lua
 [answer, query, default: answer]
