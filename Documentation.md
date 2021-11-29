@@ -869,9 +869,9 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #scores: #map(#player, #number)        -- map
 ```
 
-#### Collection
+#### Collection types
 
-Collection types may be used as prototypes, as they are both type definitions and actual collections.
+Collection types may be used as prototypes, as they are at the same time type definitions and actual collections.
 
 Syntactically, [delegation](#delegation) to a collection type is similar to [conversion](#conversion) of runtime types. Conceptually, the new collection is "converted" to the collection type, inheriting its fields through prototypal delegation.
 
