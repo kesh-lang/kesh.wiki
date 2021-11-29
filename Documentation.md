@@ -916,7 +916,7 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 Types may be assigned to names before a value is assigned.
 
 ```lua
-ada: #person
+ada: #programmer
 -- …
 ada: [name: 'Ada', age: 27]
 ```
@@ -924,7 +924,7 @@ ada: [name: 'Ada', age: 27]
 It's also possible to assign a type, then a value, in one go.
 
 ```lua
-ada: #person: [name: "Ada", age: 27]
+ada: #programmer: [name: "Ada", age: 27]
 ```
 
 Though this is often redundant due to type inference and structural typing.
