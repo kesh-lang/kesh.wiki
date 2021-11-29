@@ -284,13 +284,13 @@ primate: [
     tail: true
 ]
 
-human: primate [
-    tail: false  -- overridden value
+human: primate [  -- delegation
+    tail: false   -- overridden value
     walks: true
     talks: true
 ]
 
-joe: human [
+joe: human [      -- delegation
     name: "Joe"
 ]
 --> #object [ name: "Joe", tail: false, talks: true, walks: true ]
@@ -883,9 +883,9 @@ Fields may be marked as optional using the [existential](#existential) operator 
     name?: #text
 ]
 
-#human: #primate [
-    tail: false  -- literal
-    name: #text  -- type
+#human: #primate [  -- delegation
+    tail: false     -- literal
+    name: #text     -- type
 ]
 
 joe: #human [name: "Joe"]
