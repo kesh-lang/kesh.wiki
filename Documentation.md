@@ -1108,11 +1108,11 @@ Alternatively, a configuration file may specify the project-wide language versio
 
 Some possible extensions are explored in [Extensions](https://github.com/kesh-lang/kesh/wiki/Extensions).
 
-## Reserved words
+## Reserved names
 
-List of reserved words in **kesh**:
+List of reserved names in **kesh**:
 
--  
+- …
 
 Any keyword may be used as a name, also within blocks. The keyword will no longer be available within that scope.
 
