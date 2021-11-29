@@ -161,7 +161,7 @@ A tuple of 2+ values is the grouping of those values. <!--The values may be [nam
 <!--
 ```lua
 lat: 51.9972
-position: (lat, lon: -0.7419)
+coordinates: (lat, lon: -0.7419)
 -- #tuple (lat: 51.9972, lon: -0.7419)
 ```
 -->
@@ -169,7 +169,7 @@ position: (lat, lon: -0.7419)
 ```lua
 lat: 51.9972
 lon: -0.7419
-position: (lat, lon)
+coordinates: (lat, lon)
 --> #tuple (51.9972, -0.7419)
 ```
 
@@ -177,18 +177,18 @@ A tuple's values are accessed using [dot notation](#field-access)<!--, either by
 
 <!--
 ```lua
-position.0    -- #number 51.9972
-position.lat  -- #number 51.9972
-position.1    -- #number -0.7419
-position.lon  -- #number -0.7419
+coordinates.0    -- #number 51.9972
+coordinates.lat  -- #number 51.9972
+coordinates.1    -- #number -0.7419
+coordinates.lon  -- #number -0.7419
 ```
 
 As the example shows, a tuple can be _both_ linear and associative at the same time.
 -->
 
 ```lua
-position.0    --> #number 51.9972
-position.1    --> #number -0.7419
+coordinates.0    --> #number 51.9972
+coordinates.1    --> #number -0.7419
 ```
 
 Tuples are used for the basic grouping of values, [nesting](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Grouping) of expressions, [function](#functions) parameter definitions and arguments, [multiple return values](#multiple-return-values), the [unit type](#nothing) and more.
@@ -371,7 +371,7 @@ It is still accessible by [dot notation](#field-access). For example, [tuples](#
 
 ```lua
 person.@cool    --> #truth true
-position.@size  --> #number 2
+coordinates.@size  --> #number 2
 ```
 
 #### Computed keys
@@ -429,7 +429,7 @@ person.foo.bar
 
 Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
 
-<!--(lon, lat): position-->
+<!--(lon, lat): coordinates-->
 
 ```lua
 (name, age): ("Joe", 27)
@@ -449,7 +449,7 @@ Arrays are unpacked by index.
 
 Named values may also be renamed with the [`as`](#rename) operator.
 
-<!--(lat as latitude, lon as longitude): position-->
+<!--(lat as latitude, lon as longitude): coordinates-->
 ```lua
 [name as who]: person
 ```
@@ -989,7 +989,7 @@ The runtime data types are (also) collections with constants and helper function
 
 ```lua
 #object.is(+0, -0)             --> #truth false
-#array.from position           --> #array [ 51.9972, -0.7419 ]
+#array.from coordinates        --> #array [ 51.9972, -0.7419 ]
 #number.is-integer 42          --> #truth true
 #text.from-char-code(72, 105)  --> #text "Hi"
 #symbol.for 'size'             --> #symbol @size
