@@ -927,8 +927,6 @@ It's also possible to assign a type, then a value, in one go.
 ada: #programmer: [name: "Ada", age: 27]
 ```
 
-Though this is often redundant due to type inference and structural typing.
-
 ### Type assertion
 
 To specify a more/less specific type than what the compiler assumes, tag it to the end of the value.
