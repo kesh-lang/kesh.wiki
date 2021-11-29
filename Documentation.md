@@ -1112,8 +1112,7 @@ Some possible extensions are explored in [Extensions](https://github.com/kesh-la
 
 List of reserved words in **kesh**:
 
-```lua
-```
+-  
 
 Any keyword may be used as a name, also within blocks. The keyword will no longer be available within that scope.
 
