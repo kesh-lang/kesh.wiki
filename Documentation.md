@@ -873,6 +873,8 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 
 Collection types may be used as prototypes, as they are both type definitions and actual collections.
 
+Syntactically, [delegation](#delegation) to a collection type is similar to [conversion](#conversion) of runtime types. Conceptually, the new collection is "converted" to the collection type, inheriting its fields through prototypal delegation.
+
 Fields may be marked as optional using the [existential](#existential) operator `?`.
 
 ```lua
@@ -882,8 +884,8 @@ Fields may be marked as optional using the [existential](#existential) operator 
 ]
 
 #human: #primate [
-    tail: false  -- literal type
-    name: #text
+    tail: false  -- literal
+    name: #text  -- type
 ]
 
 joe: #human [name: "Joe"]
@@ -979,9 +981,9 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
-### Built-in types
+### Runtime types
 
-The built-in data types are (also) collections with constants and helper functions.
+The runtime data types are (also) collections with constants and helper functions.
 
 ```lua
 #object.is(+0, -0)             --> #truth false
@@ -993,7 +995,7 @@ The built-in data types are (also) collections with constants and helper functio
 
 #### Type conversion
 
-When used as a [function](#functions), built-in data types perform type conversion.
+When used as a [function](#functions), runtime data types perform type conversion.
 
 ```lua
 logic:   #truth 42     --> #truth true
