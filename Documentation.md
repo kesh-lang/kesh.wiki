@@ -367,11 +367,10 @@ keys-of person
 --> #array [ "name" ]
 ```
 
-It is still accessible by [dot notation](#field-access). For example, [tuples](#tuples) have a `@size` key returning the number of values in the tuple.
+It is still accessible by [dot notation](#field-access).
 
 ```lua
 person.@cool    --> #truth true
-coordinates.@size  --> #number 2
 ```
 
 #### Computed keys
@@ -992,7 +991,7 @@ The runtime data types are (also) collections with constants and helper function
 #array.from coordinates        --> #array [ 51.9972, -0.7419 ]
 #number.is-integer 42          --> #truth true
 #text.from-char-code(72, 105)  --> #text "Hi"
-#symbol.for 'size'             --> #symbol @size
+#symbol.for 'cool'             --> #symbol @cool
 ```
 
 #### Type conversion
