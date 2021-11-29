@@ -880,17 +880,19 @@ Conceptually, the new collection is "converted" to the collection type, inheriti
 Fields may be marked as optional using the [existential](#existential) operator `?`.
 
 ```lua
-#primate: [
-    tail: #truth
-    name?: #text
+#primate: [         -- definition
+    tail: #truth    -- type
+    name?: #text    -- type (optional field)
 ]
 
 #human: #primate [  -- delegation
     tail: false     -- literal
-    name: #text     -- type
+    name: #text     -- type (required field)
 ]
 
-joe: #human [name: "Joe"]
+joe: #human [       -- delegation
+    name: "Joe"     -- literal
+]
 
 joe is-a #human
 --> #truth true
