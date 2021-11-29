@@ -873,7 +873,7 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 
 Collection types may be used as prototypes, as they are at the same time type definitions and actual collections.
 
-Syntactically, [delegation](#delegation) to a collection type is similar to [conversion](#type-conversion) of runtime types. Conceptually, the new collection is "converted" to the collection type, inheriting its fields through prototypal delegation.
+Syntactically, [delegation](#delegation) to a collection type is the same as [conversion](#type-conversion) of runtime types. Conceptually, the new collection is "converted" to the collection type, inheriting its fields through prototypal delegation.
 
 Fields may be marked as optional using the [existential](#existential) operator `?`.
 
