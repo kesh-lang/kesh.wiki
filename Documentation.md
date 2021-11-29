@@ -290,7 +290,7 @@ human: primate [  -- delegation
     talks: true
 ]
 
-joe: human [      -- delegation
+joe: human [  -- delegation
     name: "Joe"
 ]
 --> #object [ name: "Joe", tail: false, talks: true, walks: true ]
@@ -309,7 +309,7 @@ It also avoids the problematic [`this`](#methods).
 ```lua
 new-person: (spec) ->
     [name ? "Anonymous"]: spec  -- unpacked field from spec
-    a-human: human(spec)  -- private field (composition)
+    a-human: human(spec)        -- private field (composition)
     
     say: (words) -> a-human.speak "{ name } says: { words }"  -- no this
     
