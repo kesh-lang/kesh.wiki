@@ -308,12 +308,12 @@ It also avoids the problematic [`this`](#methods).
 
 ```lua
 new-person: (spec) ->
-    [name]: spec
+    [name ? "Anonymous"]: spec  -- unpacked field from spec
     a-human: human(spec)  -- private field (composition)
     
-    say: (words) -> a-human.talk "{ name } says: { words }"
+    say: (words) -> a-human.speak "{ name } says: { words }"  -- no this
     
-    [name, say]  -- public fields
+    [name, say]  -- public fields returned from function
 
 joe: new-person [
     name: "Joe"
