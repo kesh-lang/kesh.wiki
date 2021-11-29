@@ -1114,7 +1114,7 @@ List of reserved names in **kesh**:
 
 - 
 
-Any keyword may be used as a name, also within blocks. The keyword will no longer be available within that scope.
+_Any_ keyword may be used as a name, also within blocks. The keyword will no longer be available within that scope.
 
 The IDE or compiler may raise a warning when using a keyword as a name.
 
