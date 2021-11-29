@@ -309,9 +309,9 @@ It also avoids the problematic [`this`](#methods).
 ```lua
 new-person: (spec) ->
     [name]: spec
-    the-human: human(spec)  -- private field (composition)
+    a-human: human(spec)  -- private field (composition)
     
-    say: (words) -> the-human.talk "{ name } says: { words }"
+    say: (words) -> a-human.talk "{ name } says: { words }"
     
     [name, say]  -- public fields
 
