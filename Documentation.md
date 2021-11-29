@@ -1124,7 +1124,7 @@ The IDE or compiler may raise a warning when using a keyword as a name.
 -- this is a line comment
 ```
 
-Compiler warnings may be silenced using a `hush` comment.
+IDE/compiler warnings may be silenced using a `hush` comment.
 
 ```lua
 noisy code  -- hush
