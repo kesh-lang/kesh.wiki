@@ -704,15 +704,13 @@ It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Exte
 
 ### Placeholder
 
-The placeholder operator `_` has multiple uses.
-
-On the receiving end of an assignment, it ignores the value. This can be useful when unpacking.
+The placeholder operator `_` may be used to ignore a value when [unpacking](#unpacking).
 
 ```lua
 (_, answer): (true, 42)
 ```
 
-Some [extensions](#extensions) also use it as a placeholder for a value that is provided to an expression.
+For some [extensions](#extensions), it is used a placeholder for a value that is provided to an expression.
 
 ### Arithmetic
 
