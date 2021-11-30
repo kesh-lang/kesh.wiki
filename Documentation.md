@@ -712,12 +712,6 @@ On the receiving end of an assignment, it ignores the value. This can be useful 
 (_, answer): (true, 42)
 ```
 
-It evaluates to `#none`.
-
-```lua
-_  --> #none
-```
-
 Some [extensions](#extensions) also use it as a placeholder for a value that is provided to an expression.
 
 ### Arithmetic
