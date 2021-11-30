@@ -746,13 +746,13 @@ joe is-a human
 --> #truth true
 ```
 
-`is` and `is not` test whether a value is of a runtime type.
+`is` and `isnt` test whether a value is of a runtime type.
 
 ```lua
 answer: 42
 
 answer is #number    --> #truth true
-answer is not #text  --> #truth true
+answer isnt #text  --> #truth true
 ```
 
 `has` tests whether a collection has a value.
