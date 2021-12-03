@@ -704,10 +704,20 @@ It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Exte
 
 ### Placeholder
 
-The placeholder operator `_` may be used to ignore a value when [unpacking](#unpacking).
+The placeholder operator `_` has multiple uses.
+
+When [unpacking](#unpacking), it can be used to ignore a value.
 
 ```lua
 (_, answer): (true, 42)
+```
+
+When used as a function argument, it's syntactic sugar for the identity function `(item) -> item`.
+
+```
+items.filter(_.checked).map(_.value)
+-- is equivalent to
+items.filter((item) -> item.checked).map((item) -> item.value)
 ```
 
 For some [extensions](#extensions), it is used a placeholder for a value that is provided to an expression.
