@@ -26,7 +26,7 @@ It _is_ possible to redefine a name, but this is [opt-in](https://github.com/kes
 
 ## Blocks
 
-A block is a sequence of declarations and expressions, with lexical scoping and shadowing of names.
+A block is a sequence of declarations and expressions, in that order by convention, with lexical scoping and shadowing of names.
 
 It is itself an expression that evaluates to the value of its last evaluated expression.
 
