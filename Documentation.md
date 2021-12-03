@@ -714,7 +714,7 @@ When [unpacking](#unpacking), it can be used to ignore a value.
 
 When used as a function argument, it's syntactic sugar for the identity function `(item) -> item`.
 
-```
+```lua
 items.filter(_.checked).map(_.value)
 -- is equivalent to
 items.filter((item) -> item.checked).map((item) -> item.value)
