@@ -67,7 +67,7 @@ people.push joe
 set joe.(name, age): ('Joey', 28)
 ```
 
-The above line is equivalent to:
+The above line achieves the same as:
 
 ```lua
 (name, age): ('Joey', 28)
