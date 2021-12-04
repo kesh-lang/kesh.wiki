@@ -61,7 +61,7 @@ people.push joe
 
 [Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
-### Collection mutation by unpacking
+### Mutation by unpacking
 
 ```lua
 set joe.(name, age): ('Joey', 28)
