@@ -61,6 +61,20 @@ people.push joe
 
 [Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
+### Collection mutation by unpacking
+
+```lua
+set joe.(name, age): ('Joey', 28)
+```
+
+The above line is equivalent to:
+
+```lua
+(name, age): ('Joey', 28)
+set joe.name: name
+set joe.age: age
+```
+
 ### Augmented assignment
 
 Within a `set` keyword's expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
