@@ -40,6 +40,20 @@ joe: [ let name: "Joe", age: 27 ]
 set joe.name: "Joseph"
 ```
 
+#### Unpacking to object fields
+
+```lua
+set joe.(name, age): ('Joey', 28)
+```
+
+The above line achieves the same as:
+
+```lua
+(name, age): ('Joey', 28)
+set joe.name: name
+set joe.age: age
+```
+
 ### Mutable objects
 
 The entire object may be marked as mutable with the `*` unary operator.
@@ -60,20 +74,6 @@ people.push joe
 ```
 
 [Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
-
-### Mutation by unpacking
-
-```lua
-set joe.(name, age): ('Joey', 28)
-```
-
-The above line achieves the same as:
-
-```lua
-(name, age): ('Joey', 28)
-set joe.name: name
-set joe.age: age
-```
 
 ### Augmented assignment
 
