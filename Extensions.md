@@ -301,19 +301,19 @@ The `regex` directive enables regular expressions as an [embedded language](http
 Code literals compile down to native [`RegExp`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/RegExp) objects.
 
 ```lua
-regex('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
 ```
 
 ```lua
-regex`(?im)^[a-z]+$`  -- leading mode modifier
+re`(?im)^[a-z]+$`  -- leading mode modifier
 ```
 
 Text literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
 
 ```lua
-hours: regex'1[0-2]|0?[1-9]'
-minutes: regex'(?<minutes>[0-5][0-9])'
-time: regex"\b { hours } : { minutes } \b"  -- interpolation
+hours: re'1[0-2]|0?[1-9]'
+minutes: re'(?<minutes>[0-5][0-9])'
+time: re"\b { hours } : { minutes } \b"  -- interpolation
 ```
 
 
