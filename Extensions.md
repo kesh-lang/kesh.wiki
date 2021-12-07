@@ -93,15 +93,15 @@ set options.duration: _ ? 100  -- provide fallback by setting to 100 only if #no
 
 ### Increment and decrement
 
-One can also use helper functions `incr` (increment) and `decr` (decrement) on mutable `#number`s.
+One can also use helper functions `increment` and `decrement` on mutable `#number`s.
 
 ```lua
-incr count
+increment count
 --> #number 2
 ```
 
 ```lua
-decr count
+decrement count
 --> #number 1
 ```
 
@@ -251,7 +251,7 @@ loop until done
     if nothing-to-do then done = true
 
 -- traditional for loop
-loop for { let i: 0, i < 9, incr i }
+loop for { let i: 0, i < 9, increment i }
     print i
 ```
 
@@ -267,7 +267,7 @@ id-maker: () *=>
     let index: 0
     loop
         yield index
-        incr index
+        increment index
 
 gen: id-maker()
 print gen.next().value  --> 0
