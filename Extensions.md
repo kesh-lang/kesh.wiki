@@ -84,7 +84,7 @@ people.push joe
 
 ### Augmented assignment
 
-Within a `set` keyword's expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
+Within a `set`'s expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
 
 ```lua
 let count: 0
@@ -226,7 +226,7 @@ stage: match person.age
 
 ## Imperative loops
 
-The `loop` directive enables imperative loops with support for `break` and `continue` keywords.
+The `loop` directive enables imperative loops with support for `break` and `continue` statements.
 
 ```lua
 #kesh 2021 + loop + async + range + mutation
@@ -326,7 +326,7 @@ time: re"\\b { hours } : { minutes } \\b"  -- interpolation
 
 ## Exceptions
 
-The `exception` directive enables exceptions and `try…avert` blocks.
+The `exception` directive enables exceptions and `try…avert` statements.
 
 The `crash` keyword is used to "throw" or "raise" an exception.
 
@@ -349,11 +349,11 @@ As the example implies, a crash should not be carelessly dismissed.
 
 ## Contracts
 
-The `contract` directive enables [Eiffel like](https://www.eiffel.org/doc/eiffel/ET-_Design_by_Contract_%28tm%29%2C_Assertions_and_Exceptions) `require` and `ensure` keywords within functions.
+The `contract` directive enables [Eiffel like](https://www.eiffel.org/doc/eiffel/ET-_Design_by_Contract_%28tm%29%2C_Assertions_and_Exceptions) `require` and `ensure` statements within functions.
 
-Each of the keywords evaluate one (inline) or more (block) conditions (expressions) that must be fulfilled.
+Each of the statements evaluate one (inline) or more (block) conditions (expressions) that must be fulfilled.
 
-For the `ensure` keyword, `result` refers to the return value of the function.
+For the `ensure` statement, `result` refers to the return value of the function.
 
 ```lua
 #kesh 2021 + contract + fp
