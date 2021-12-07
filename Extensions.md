@@ -255,7 +255,7 @@ while everything = 'ok'
 -- nontraditional until loop
 until done
     -- todo: process something
-    if nothing-to-do then done = true
+    if nothing-to-do then set done: true
 
 -- traditional for loop
 for { let i: 0, i < 9, increment i }
