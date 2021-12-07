@@ -56,6 +56,11 @@ set joe.age: age
 
 This also works with objects and arrays.
 
+```lua
+set joe.[name, age]: [name: 'Joey', age: 28]
+set joe.<name, age>: <'Joey', 28>
+```
+
 ### Mutable objects
 
 The entire object may be marked as mutable with the `*` unary operator.
