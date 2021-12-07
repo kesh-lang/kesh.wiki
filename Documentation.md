@@ -363,7 +363,7 @@ person: [
 ]
 --> #object [ name: "Joe", @cool: true ]
 
-keys-of person
+keys person
 --> #array [ "name" ]
 ```
 
@@ -790,12 +790,12 @@ A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program
 print "Hello, world!"
 ```
 
-### `type-of`
+### `type`
 
 Returns the runtime type of the evaluated operand as `#text`, equivalent to ECMAScript's [`typeof`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/typeof) operator.
 
 ```lua
-type-of answer
+type answer
 --> 'number'
 ```
 
@@ -803,16 +803,16 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 
 ```lua
 verify: (x) -> x = 42
-#return: #ReturnType(type-of verify)
+#return: #ReturnType(type verify)
 -- #truth
 ```
 
-### `keys-of`
+### `keys`
 
 Returns an array of a collection's keys as `#text`.
 
 ```lua
-keys-of ada
+keys ada
 --> #array [ 'name', 'age' ]
 ```
 
@@ -820,24 +820,24 @@ When used in a type context, it is equivalent to TypeScript's [`keyof`](https://
 
 ```lua
 #person: [name: #text, age: #number]
-#keys: keys-of #person  -- "name" | "age"
+#keys: keys #person  -- "name" | "age"
 ```
 
-### `values-of`
+### `values`
 
 Returns a collection's values as an array.
 
 ```lua
-values-of ada
+values ada
 --> #array [ "Ada", 27 ]
 ```
 
-### `fields-of`
+### `fields`
 
 Returns a collection's fields as an array of `(key, value)` tuples.
 
 ```lua
-fields-of ada
+fields ada
 --> #array [ ("name", "Ada"), ("age", 27) ]
 ```
 
