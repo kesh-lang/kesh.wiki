@@ -167,7 +167,7 @@ Math.sqrt answer
 
 ## Return
 
-The `return` directive enables the `return` keyword for explicit or early termination of functions.
+The `return` directive enables the `return` statement for explicit or early termination of functions.
 
 ```lua
 #kesh 2021 + return
