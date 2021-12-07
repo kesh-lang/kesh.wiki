@@ -249,16 +249,16 @@ loop fields-of person as (key, value)
     print(key, value)
 
 -- traditional while loop
-loop while everything = 'ok'
+while everything = 'ok'
     print "It's all good"
 
 -- nontraditional until loop
-loop until done
+until done
     -- todo: process something
     if nothing-to-do then done = true
 
 -- traditional for loop
-loop for { let i: 0, i < 9, increment i }
+for { let i: 0, i < 9, increment i }
     print i
 ```
 
