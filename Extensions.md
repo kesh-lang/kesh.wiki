@@ -251,7 +251,7 @@ loop until done
     if nothing-to-do then done = true
 
 -- traditional for loop
-loop { let i: 0, i < 9, incr i }
+loop for { let i: 0, i < 9, incr i }
     print i
 ```
 
