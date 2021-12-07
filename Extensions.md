@@ -226,7 +226,7 @@ stage: match person.age
 
 ## Imperative loops
 
-The `loop` directive enables imperative loop statements with support for `break` and `continue` keywords.
+The `loop` directive enables imperative loops with support for `break` and `continue` keywords.
 
 ```lua
 #kesh 2021 + loop + async + range + mutation
