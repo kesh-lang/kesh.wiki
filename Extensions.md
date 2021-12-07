@@ -320,7 +320,7 @@ Text literals are evaluated at runtime, which require the `XRegExp` module to be
 ```lua
 hours: re'1[0-2]|0?[1-9]'
 minutes: re'(?<minutes>[0-5][0-9])'
-time: re"\b { hours } : { minutes } \b"  -- interpolation
+time: re"\\b { hours } : { minutes } \\b"  -- interpolation
 ```
 
 
