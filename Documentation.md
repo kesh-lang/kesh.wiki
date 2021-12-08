@@ -515,7 +515,8 @@ diff  --> #number 58
 [Variadic functions](https://en.wikipedia.org/wiki/Variadic_function) are possible with the [rest operator](#spread-and-rest).
 
 ```lua
-sum: (...numbers) -> numbers.reduce (acc, num) -> acc + num
+sum: (...numbers) ->
+    numbers.reduce (acc, num) -> acc + num
 
 sum(1, 2, 3)
 --> #number 6
@@ -566,13 +567,15 @@ The compiler should warn when using a method in a way that may cause problems.
 Like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_semantics#Decorators), only without special syntax. They're simply (factory) functions applied to values.
 
 ```lua
-invincible: (collection) -> [collection..., name: "invincible"]  -- concatenation
+invincible: (collection) ->
+    [collection..., name: "invincible"]  -- concatenation
 
-favorite-color: (color) -> (collection) -> [collection..., color]  -- currying
+favorite-color: (color) -> (collection) ->
+    [collection..., color]               -- currying
 
 logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
     -- todo: perform logging
-    function.apply(this, arguments...)  -- function application with the spread operator
+    function.apply(this, arguments...)   -- function application with the spread operator
 ```
 
 ```lua
