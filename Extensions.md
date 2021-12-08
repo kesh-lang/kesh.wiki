@@ -201,8 +201,8 @@ The `range` directive enables numeric ranges using the `..` operator.
 ```lua
 #kesh 2021 + range
 
-inclusive: 1 .. 10
-exclusive: 1 .. <10
+inclusive: 1..10
+exclusive: 1..<10
 ```
 
 
@@ -236,11 +236,11 @@ loop
     await client.listen()
 
 -- repeat a block x times using a range (iterable)
-loop 1 .. 3
+loop 1..3
     print "hey"
 
 -- loop over an iterable's elements
-loop 1 .. 10 as number
+loop 1..10 as number
     if number mod 3 = 0 then continue
     print number
 
@@ -402,7 +402,7 @@ The `defer` directive enables the `defer` keyword, similar to that of [Go](https
 count: () ->
     print 'counting'
     
-    loop 1 .. 3 as number
+    loop 1..3 as number
         defer print number
     
     print 'done'
