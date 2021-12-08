@@ -244,7 +244,7 @@ people: array[ada, joe] -- array of objects
 --> #array [ ada, joe ]
 ```
 
-Because arrays are so common, the more concise `<…>` may be used as syntax suger for `array[ … ]`.
+Because arrays are so common, the more concise `< … >` may be used as syntax suger for `array[ … ]`.
 
 ```lua
 people: <ada, joe>
