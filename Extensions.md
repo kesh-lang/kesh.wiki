@@ -312,7 +312,7 @@ gen.next().value  --> 1
 gen.next().value  --> 2
 ```
 
-The `yield-from` keyword delegates to another generator, equivalent to ECMAScript's [`yield*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield*).
+The `yield-from` keyword delegates to another generator or iterable, equivalent to ECMAScript's [`yield*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield*).
 
 ```lua
 func-1: () *=> yield 42
