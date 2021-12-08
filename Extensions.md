@@ -266,7 +266,7 @@ The `loop` statement [iterates an iterable](https://developer.mozilla.org/en-US/
 
 The `while` and `until` statements loop on the basis of a predicate.
 
-The `for` statement is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to define the expressions.
+The `for` statement is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to specify iteration parameters.
 
 Loops are statements, not expressions, and don't return a value. However, they can be named, making it possible to `break` or `continue` a specific nested loop by name. Yes, this happens to be identical to ECMAScript's [`label`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label) statement.
 
