@@ -280,7 +280,12 @@ outer: loop
         print "This point will never be reached"
     
     print "Exited the outer loop"
+
+--> #text "Entered the outer loop"
+--> #text "Entered the inner loop"
+--> #text "Exited the outer loop"
 ```
+
 
 ## Generators
 
