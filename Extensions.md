@@ -245,7 +245,7 @@ loop 1..10 as number
     print number
 
 -- loop over a collection's own enumerable fields
-loop fields-of person as (key, value)
+loop fields person as (key, value)
     print(key, value)
 
 -- traditional while loop
