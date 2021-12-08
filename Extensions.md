@@ -271,10 +271,10 @@ The `for` statement is equivalent to ECMAScript's [`for`](https://developer.mozi
 Loops are statements, not expressions, and don't return a value. However, they can be named, making it possible to `break` or `continue` a specific loop by name. Yes, this happens to be identical to ECMAScript's [`label`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label) statement.
 
 ```lua
-outer: loop
+outer: loop {
     print "Entered the outer loop"
     
-    inner: loop
+    inner: loop {
         print "Entered the inner loop"
         
         -- This would break only the inner loop
@@ -284,8 +284,10 @@ outer: loop
         break outer
         
         print "This point will never be reached"
+    }
     
     print "Exited the outer loop"
+}
 
 --> #text "Entered the outer loop"
 --> #text "Entered the inner loop"
