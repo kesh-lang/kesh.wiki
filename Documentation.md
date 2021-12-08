@@ -200,7 +200,7 @@ Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](
 Collections represent more advanced data structures of keyed and indexed values.
 
 ```lua
-[ … values … ]
+[ …values… ]
 ```
 
 The default type of collection is [object](#objects).
