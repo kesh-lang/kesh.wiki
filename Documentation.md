@@ -312,7 +312,7 @@ new-person: (spec) ->
     a-human: human(spec)        -- private field (composition)
     
     say: (words) ->
-        a-human.speak "{ name } says: { words }"  -- no this
+        a-human.speak("{ name } says: { words }")  -- no this
     
     [name, say]  -- public fields returned from function
 
