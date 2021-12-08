@@ -323,7 +323,7 @@ joe: new-person [
 joe
 --> #object [ name: "Joe", say: (words) -> { … } ]
 
-joe.say "Hi!"
+joe.say("Hi!")
 --> #text "Joe says: Hi!"
 ```
 
