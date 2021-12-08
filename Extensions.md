@@ -307,9 +307,18 @@ id-maker: () *=>
         increment index
 
 gen: id-maker()
-print gen.next().value  --> 0
-print gen.next().value  --> 1
-print gen.next().value  --> 2
+gen.next().value  --> 0
+gen.next().value  --> 1
+gen.next().value  --> 2
+```
+
+The `yield-from` statement delegates to another generator, equivalent to ECMAScript's [`yield*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield*).
+
+```lua
+func-1: () *=> yield 42
+func-2: () *=> yield-from func-1()
+iterator: func-2()
+iterator.next().value  --> 42
 ```
 
 
