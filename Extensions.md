@@ -262,6 +262,25 @@ for { let i: 0, i < 9, increment i }
     print i
 ```
 
+Loops are statements, not expressions, and don't return a value. However, they can be named, making it possible to `break` or `continue` a specific nested loop by name. Yes, this happens to be identical to ECMAScript's [`label`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label) statement.
+
+```lua
+outer: loop
+    print "Entered the outer loop"
+    
+    inner: loop
+        print "Entered the inner loop"
+        
+        -- This would break only the inner loop
+        --break
+        
+        -- This breaks the outer loop
+        break outer
+        
+        print "This point will never be reached"
+    
+    print "Exited the outer loop"
+```
 
 ## Generators
 
