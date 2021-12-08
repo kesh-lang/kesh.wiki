@@ -324,14 +324,31 @@ iterator.next().value  --> 42
 
 ## With blocks
 
-The `with` directive enables `with` blocks, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
+The `with` directive enables `with` blocks for generators, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
+
+This is useful in a number of scenarios. A common one is to ensure that a resource is released after use.
 
 ```lua
 #kesh 2021 + with
 
-with open(filename, 'w') as file
-    file.write "Hello, world!\n"
+open: async (path) *=>
+    file: await fs.open(path)
+    print "file opened"
+
+    yield file
+
+    file.close()
+    print "file closed"
+
+with await open("./hello.txt") as file
+    print file.contents
+
+--> #text "file opened"
+--> #text "Hello, world!"
+--> #text "file closed"
 ```
+
+
 
 
 ## Regular expressions
