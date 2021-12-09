@@ -61,10 +61,10 @@ set joe.[name, age]: [ name: 'Joey', age: 28 ]
 set joe.<name, age>: <'Joey', 28>
 ```
 
-This mirrors the syntax for field access using an inline expression.
+This mirrors the syntax for field access with an inline expression.
 
 ```lua
-set joe.{field}: value
+set joe.{key}: value
 ```
 
 ### Mutable objects
