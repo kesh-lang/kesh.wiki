@@ -149,6 +149,27 @@ answer |> square >> negate
 ```
 
 
+### Placeholder
+
+The `placeholder` directive enables extra functionality for the `_` placeholder.
+
+When [unpacking](#unpacking), it can be used to ignore a value.
+
+```lua
+(_, answer): (true, 42)
+```
+
+When used as part of a function argument, it's syntactic sugar for the identity function `(x) -> x`.
+
+```lua
+items.filter(_.checked).map(_.value)
+-- is equivalent to
+items.filter((item) -> item.checked).map((item) -> item.value)
+```
+
+This is in addition to its use by other extensions. Other extensions have higher precedence than this.
+
+
 ## Globals
 
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
