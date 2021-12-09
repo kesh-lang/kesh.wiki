@@ -712,26 +712,6 @@ The `as` operator renames a key when unpacking.
 
 It is also used by some [extensions](https://github.com/kesh-lang/kesh/wiki/Extensions), with similar semantics.
 
-### Placeholder
-
-The placeholder operator `_` has multiple uses.
-
-When [unpacking](#unpacking), it can be used to ignore a value.
-
-```lua
-(_, answer): (true, 42)
-```
-
-When used as part of a function argument, it's syntactic sugar for the identity function `(x) -> x`.
-
-```lua
-items.filter(_.checked).map(_.value)
--- is equivalent to
-items.filter((item) -> item.checked).map((item) -> item.value)
-```
-
-For some [extensions](#extensions), it is used a placeholder for a value that is provided to an expression.
-
 ### Arithmetic
 
 Arithmetic operators require that both operands are of the type `#number`.
