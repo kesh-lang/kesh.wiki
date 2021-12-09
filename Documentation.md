@@ -568,14 +568,14 @@ Like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_seman
 
 ```lua
 invincible: (collection) ->
-    [collection..., name: "invincible"]  -- concatenation
+    [collection..., name: "invincible"]     -- concatenation
 
-favorite-color: (color) -> (collection) ->
-    [collection..., color]               -- currying
+favorite-color: (color) -> (collection) ->  -- currying
+    [collection..., color]
 
-logged: (function) => (...arguments) ->  -- variadic parameters with the rest operator
+logged: (function) => (...arguments) ->     -- variadic parameters with the rest operator
     -- todo: perform logging
-    function.apply(this, arguments...)   -- function application with the spread operator
+    function.apply(this, arguments...)      -- function application with the spread operator
 ```
 
 ```lua
