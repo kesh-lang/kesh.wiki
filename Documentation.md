@@ -545,7 +545,7 @@ A side-effecting function will not implicitly return its last evaluated expressi
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript's `function`s that can often lead to problems.
 
-To prevent headache, `->` functions are equivalent to [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
+To prevent headache, `->` functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
 
 In contrast, `=>` [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) are functions _having_ a binding to `this`.
 
