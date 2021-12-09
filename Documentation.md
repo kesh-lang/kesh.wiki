@@ -722,7 +722,7 @@ When [unpacking](#unpacking), it can be used to ignore a value.
 (_, answer): (true, 42)
 ```
 
-When used as a function argument, it's syntactic sugar for the identity function `(x) -> x`.
+When used as part of a function argument, it's syntactic sugar for the identity function `(x) -> x`.
 
 ```lua
 items.filter(_.checked).map(_.value)
