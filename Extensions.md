@@ -428,7 +428,7 @@ sqrt-int: (x) ->
 
 ## Defer
 
-The `defer` directive enables the `defer` keyword, similar to that of [Go](https://tour.golang.org/flowcontrol/12).
+The `defer` directive enables the `defer` statement, similar to that of [Go](https://tour.golang.org/flowcontrol/12).
 
 ```lua
 #kesh 2021 + defer + loop + range
