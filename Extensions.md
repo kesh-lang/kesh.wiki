@@ -132,7 +132,7 @@ print << negate << square  -- backward function composition
 
 The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
 
-The placeholder operator `_` may be used to place the piped value within the expression.
+The `_` placeholder may be used to place the piped value within the expression.
 
 ```lua
 answer: 20
@@ -229,7 +229,7 @@ exclusive: 1..<10
 
 ## Pattern matching
 
-The `match` directive enables pattern matching using the `match` keyword and placeholder operator `_`.
+The `match` directive enables pattern matching using the `match` keyword and `_` placeholder.
 
 ```lua
 #kesh 2021 + match + range
