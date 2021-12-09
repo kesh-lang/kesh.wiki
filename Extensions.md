@@ -61,7 +61,7 @@ people.push joe
 
 [Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
-#### Unpacking
+### Unpacking
 
 Multiple fields can be redefined in one go by unpacking to an object.
 
