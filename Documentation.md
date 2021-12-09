@@ -564,7 +564,7 @@ person: [
 ]
 ```
 
-All **kesh** code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 The compiler should warn when using a method in a way that may cause problems.
 
