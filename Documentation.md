@@ -528,7 +528,7 @@ sum(1, 2, 3)
 --> #number 6
 ```
 
-Due to the underlying ECMAScript runtime, the rest operator returns an array, not a tuple.
+Due to the underlying ECMAScript runtime, the rest operator returns an array, not a tuple. Which can be handy.
 
 ### Side-effecting functions
 
