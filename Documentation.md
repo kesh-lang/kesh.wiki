@@ -553,7 +553,7 @@ In contrast, `=>` [methods](https://en.wikipedia.org/wiki/Method_(computer_progr
 set document.query-selector('.button').onclick: () => alert this.inner-HTML
 ```
 
-Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. It's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
+Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. In **kesh**, it's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
 
 Methods are typically created within a collection literal using the method declaration shorthand.
 
