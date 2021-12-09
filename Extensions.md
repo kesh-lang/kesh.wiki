@@ -63,7 +63,7 @@ people.push joe
 
 ### Unpacking
 
-Multiple fields can be redefined in one go by unpacking to an object.
+Multiple object fields can be redefined in one go by unpacking to the object.
 
 ```lua
 set joe.(name, age): ('Joey', 28)
