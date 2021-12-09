@@ -149,7 +149,7 @@ answer |> square >> negate
 ```
 
 
-### Placeholder
+## Placeholder
 
 The `placeholder` directive enables extra functionality for the `_` placeholder.
 
