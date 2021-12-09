@@ -771,7 +771,7 @@ joe is-a human
 ```lua
 answer: 42
 
-answer is #number    --> #truth true
+answer is #number  --> #truth true
 answer isnt #text  --> #truth true
 ```
 
@@ -813,8 +813,7 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 
 ```lua
 verify: (x) -> x = 42
-#return: #ReturnType(type verify)
--- #truth
+#return: #ReturnType(type verify)  -- #truth
 ```
 
 ### `keys`
