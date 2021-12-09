@@ -427,14 +427,6 @@ person.foo.bar
 
 [Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
-Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
-
-<!--(lon, lat): coordinates-->
-
-```lua
-(name, age): ("Joe", 27)
-```
-
 Objects are unpacked by key.
 
 ```lua
@@ -447,14 +439,22 @@ Arrays are unpacked by index.
 <one, two, ...rest>: <1, 2, 3, 4>
 ```
 
-Named values may also be renamed with the `as` [rename operator](#rename).
+Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
+
+<!--(lon, lat): coordinates-->
+
+```lua
+(name, age): ("Joe", 27)
+```
+
+Named values may be renamed with the `as` [rename operator](#rename).
 
 <!--(lat as latitude, lon as longitude): coordinates-->
 ```lua
 [name as who]: person
 ```
 
-And a default value provided with the `?` [existential operator](#existential).
+A default value may be provided with the `?` [existential operator](#existential).
 
 ```lua
 [name ? "Anonymous"] : person
