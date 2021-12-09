@@ -40,7 +40,30 @@ joe: [ let name: "Joe", age: 27 ]
 set joe.name: "Joseph"
 ```
 
-#### Unpacking to object fields
+### Mutable objects
+
+The entire object may be marked as mutable with the `*` unary operator.
+
+```lua
+joe: *[ name: "Joe", age: 27 ]
+set joe.age: 28
+set joe.nickname: "Joey"
+```
+
+### Mutable collections
+
+Arrays and other indexed collections may also be marked as mutable.
+
+```lua
+people: *array[]
+people.push joe
+```
+
+[Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
+
+#### Unpacking
+
+Multiple fields can be redefined in one go by unpacking to an object.
 
 ```lua
 set joe.(name, age): ('Joey', 28)
@@ -66,27 +89,6 @@ This mirrors the syntax for field access with an inline expression.
 ```lua
 set joe.{key}: value
 ```
-
-### Mutable objects
-
-The entire object may be marked as mutable with the `*` unary operator.
-
-```lua
-joe: *[ name: "Joe", age: 27 ]
-set joe.age: 28
-set joe.nickname: "Joey"
-```
-
-### Mutable collections
-
-Arrays and other indexed collections may also be marked as mutable.
-
-```lua
-people: *array[]
-people.push joe
-```
-
-[Keyed collections](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Keyed_collections) are always mutable.
 
 ### Augmented assignment
 
