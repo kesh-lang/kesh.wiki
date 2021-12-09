@@ -447,11 +447,17 @@ Arrays are unpacked by index.
 <one, two, ...rest>: <1, 2, 3, 4>
 ```
 
-Named values may also be renamed with the [`as`](#rename) operator.
+Named values may also be renamed with the `as` [rename operator](#rename).
 
 <!--(lat as latitude, lon as longitude): coordinates-->
 ```lua
 [name as who]: person
+```
+
+And a default value provided with the `?` [existential operator](#existential).
+
+```lua
+[name ? "Anonymous"] : person
 ```
 
 ## Functions
