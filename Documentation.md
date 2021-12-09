@@ -1047,7 +1047,7 @@ Default exports are [considered harmful](https://javascript.info/import-export#a
 
 ### Imports
 
-The `import` keyword statically imports another module's exported values by naming.
+The `import` declaration statically imports another module's exported values.
 
 ```lua
 import merge: 'lodash.merge'
