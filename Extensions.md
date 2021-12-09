@@ -153,7 +153,7 @@ answer |> square >> negate
 
 The `placeholder` directive enables extra functionality for the `_` placeholder.
 
-When [unpacking](#unpacking), it can be used to ignore a value.
+When unpacking, it can be used to ignore a value.
 
 ```lua
 (_, answer): (true, 42)
