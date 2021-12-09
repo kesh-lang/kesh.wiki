@@ -54,11 +54,17 @@ set joe.name: name
 set joe.age: age
 ```
 
-This also works with objects and arrays.
+Unpacking also works with objects and arrays.
 
 ```lua
 set joe.[name, age]: [ name: 'Joey', age: 28 ]
 set joe.<name, age>: <'Joey', 28>
+```
+
+This mirrors the syntax for field access using an inline expression.
+
+```lua
+set joe.{field}: value
 ```
 
 ### Mutable objects
