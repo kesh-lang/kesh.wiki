@@ -524,8 +524,8 @@ diff  --> #number 58
 sum: (...numbers) ->
     numbers.reduce (acc, num) -> acc + num
 
-sum(1, 2, 3)
---> #number 6
+sum(1, 2, 3, 4)
+--> #number 10
 ```
 
 Due to the underlying ECMAScript runtime, the rest operator returns an array, not a tuple. Which can be handy.
