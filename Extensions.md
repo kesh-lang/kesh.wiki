@@ -522,7 +522,7 @@ function query(question): {
     if (~question) {
         return answer
     } else {
-        throw Error('Question is required')
+        throw Error('No question, no answer')
     }
 }
 ```
