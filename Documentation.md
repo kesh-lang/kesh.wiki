@@ -473,7 +473,7 @@ The function's body is an expression, either inline or a [block](#blocks).
 ```lua
 sum: (a, b) -> a + b
 
-greet: [name, friend] ->
+greet: [name, friend ? false] ->
     greeting: 'Hey' if friend else 'Hello'
     "{ greeting }, { name }!"
 ```
