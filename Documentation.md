@@ -218,8 +218,8 @@ Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
 
 ```lua
-ada: [name: "Ada", age: 27]
-joe: [name: "Joe", age: 27]
+ada: [name: 'Ada', age: 27]
+joe: [name: 'Joe', age: 27]
 ```
 
 If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
@@ -291,7 +291,7 @@ human: primate [  -- delegation
 ]
 
 joe: human [  -- delegation
-    name: "Joe"
+    name: 'Joe'
 ]
 --> #object [ name: "Joe", tail: false, talks: true, walks: true ]
 ```
@@ -308,7 +308,7 @@ It also avoids the problematic [`this`](#methods).
 
 ```lua
 new-person: (spec) ->
-    [name ? "Anonymous"]: spec  -- unpacked field from spec
+    [name ? 'Anonymous']: spec  -- unpacked field from spec
     a-human: human(spec)        -- private field (composition)
     
     say: (words) ->
@@ -317,7 +317,7 @@ new-person: (spec) ->
     [name, say]  -- public fields returned from function
 
 joe: new-person [
-    name: "Joe"
+    name: 'Joe'
 ]
 
 joe
@@ -337,7 +337,7 @@ This is achieved by using the [spread operator](#spread-and-rest) to copy all en
 joe: [
     primate...
     human...
-    name: "Joe"
+    name: 'Joe'
 ]
 ```
 
@@ -346,7 +346,7 @@ joe: [
 Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
-joe-2: [joe..., name: "Joey"]
+joe-2: [joe..., name: 'Joey']
 ```
 
 ```lua
@@ -359,7 +359,7 @@ Using a [symbol](#symbol) as a field's key will make the field [non-enumerable](
 
 ```lua
 person: [
-    name: "Joe"
+    name: 'Joe'
     @cool: true
 ]
 --> #object [ name: "Joe", @cool: true ]
@@ -384,8 +384,8 @@ This allows secret [symbols](#symbol) to be used as keys. To [access](#field-acc
 secret: @('hidden talent')  -- secret symbol
 
 person: [
-    name: "Joe"
-    { secret }: "I can moonwalk!"
+    name: 'Joe'
+    { secret }: 'I can moonwalk!'
 ]
 ```
 
@@ -457,7 +457,7 @@ Named values may be renamed with the `as` [rename operator](#rename).
 A default value may be provided with the `?` [existential operator](#existential).
 
 ```lua
-[name ? "Anonymous"]: person
+[name ? 'Anonymous']: person
 ```
 
 ## Functions
@@ -474,7 +474,7 @@ The function's body is an expression, either inline or a [block](#blocks).
 sum: (a, b) -> a + b
 
 greet: [name, friend] ->
-    greeting: "Hey" if friend else "Hello"
+    greeting: 'Hey' if friend else 'Hello'
     "{ greeting }, { name }!"
 ```
 
@@ -488,7 +488,7 @@ sum(20, 22)  -- conceptually: sum (20, 22)
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: [name: "Joe", friend: true]
+joe: [name: 'Joe', friend: true]
 
 greet joe  -- equivalent to: greet(joe)
 --> #text "Hey, Joe!"
@@ -559,7 +559,7 @@ Methods are typically declared in a collection literal using the method declarat
 
 ```lua
 person: [
-    name: "Joe"
+    name: 'Joe'
     speak(): "Hi, I'm { this.name }."
 ]
 ```
@@ -574,7 +574,7 @@ Like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_seman
 
 ```lua
 invincible: (collection) ->
-    [collection..., name: "invincible"]     -- concatenation
+    [collection..., name: 'invincible']     -- concatenation
 
 favorite-color: (color) -> (collection) ->  -- currying
     [collection..., color]
@@ -586,8 +586,8 @@ logged: (function) => (...arguments) ->     -- variadic parameters with the rest
 
 ```lua
 black-knight: invincible favorite-color('blue') [
-    name: "The Black Knight"
-    color: "black"
+    name: 'The Black Knight'
+    color: 'black'
     speak: logged () => "I'm { this.name }!"
 ]
 
@@ -664,8 +664,8 @@ It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/
 ```lua
 truthy: []
 
-if ~truthy then print "It is truthy"
---> "It is truthy"
+if ~truthy then print 'It is truthy'
+--> 'It is truthy'
 ```
 
 ### Existential
@@ -682,13 +682,13 @@ if page.title? and page.author?
 As a binary operator, it functions as the [nullish coalescing operator](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Nullish_coalescing_operator), evaluating to the right operand if the left is `#none`.
 
 ```lua
-title: page.title ? "Default title"
+title: page.title ? 'Default title'
 ```
 
 This is logically equivalent to:
 
 ```lua
-title: page.title if page.title? else "Default title"
+title: page.title if page.title? else 'Default title'
 ```
 
 ### Spread and rest
@@ -777,7 +777,7 @@ An alias for the active runtime's textual output function. Usually, this is `con
 A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
 
 ```lua
-print "Hello, world!"
+print 'Hello, world!'
 ```
 
 ### `type`
@@ -881,7 +881,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
 ]
 
 joe: #human [       -- delegation
-    name: "Joe"     -- literal
+    name: 'Joe'     -- literal
 ]
 
 joe is-a #human
@@ -906,15 +906,15 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 Types may be assigned to names before a value is assigned.
 
 ```lua
-ada: #programmer
+name: #string
 -- …
-ada: [name: 'Ada', age: 27]
+name: 'Ada'
 ```
 
 It's also possible to assign a type, then a value, in one go.
 
 ```lua
-ada: #programmer: [name: "Ada", age: 27]
+name: #string: 'Ada'
 ```
 
 ### Type assertion
@@ -1039,7 +1039,7 @@ Exported objects may be [unpacked](#unpacking) upon import.
 -- file: seeker.kesh
 import [query]: 'oracle.kesh'
 
-query "What is the answer to the ultimate question of life, the universe, and everything?"
+query 'What is the answer to the ultimate question of life, the universe, and everything?'
 --> #number 42
 ```
 
