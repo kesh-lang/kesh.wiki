@@ -20,15 +20,11 @@ set mutable: true
 Multiple variables may be defined together as a block of names. The block must only contain name declarations.
 
 ```lua
-let
-    name: "Joe"
-    age: 27
+let { name: "Joe", age: 27 }
 ```
 
 ```lua
-set
-    name: "Joey"
-    age: 28
+set { name: "Joey", age: 28 }
 ```
 
 ### Object fields
