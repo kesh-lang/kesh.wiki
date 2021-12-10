@@ -507,6 +507,20 @@ The `strict` directive enforces certain restrictions.
 #kesh 2021 + strict
 ```
 
+### Oldschool
+
+The `oldschool` directive enables oldschool keywords that went out of fashion a long time ago. Purely for nostalgic effect.
+
+```lua
+#kesh 2021 + oldschool
+
+const answer: 42
+
+function query: (question) -> {
+    return answer
+}
+```
+
 
 ## Definition
 
