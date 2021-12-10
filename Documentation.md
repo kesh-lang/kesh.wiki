@@ -481,7 +481,16 @@ greet: [name, friend] ->
 ### Application
 
 ```lua
-sum(20, 22)  -- conceptually: sum (20, 22)
+sum(20, 22)  -- equivalent to: sum (20, 22)
+--> #number 42
+```
+
+The argument `(20, 22)` is simply a tuple of two values. It could also be a declared tuple, passed by name.
+
+```lua
+numbers: (20, 22)
+
+sum numbers
 --> #number 42
 ```
 
@@ -498,6 +507,13 @@ Function application is right associative.
 
 ```lua
 print greet joe  -- equivalent to: print(greet(joe))
+```
+
+To have a tuple be received _as a tuple_ instead of unpacked, the aptly named `.tuply` method can be used.
+
+```lua
+print (1, 2, 3)        --> #text "1 2 3"
+print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 ```
 
 Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting), you cannot use a function before it is defined, logically enough.
