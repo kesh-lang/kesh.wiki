@@ -511,7 +511,7 @@ The `strict` directive enforces certain restrictions.
 
 ### Old school
 
-The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago. Purely for nostalgic effect.
+The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago.
 
 ```lua
 #kesh 2021 + oldschool
@@ -519,9 +519,15 @@ The `oldschool` directive enables obsolete keywords that went out of fashion a l
 const answer: 42
 
 function query: (question) -> {
-    return answer
+    if (question) {
+        return answer
+    } else {
+        throw Error('Question is required')
+    }
 }
 ```
+
+Please don't.
 
 
 ## Definition
