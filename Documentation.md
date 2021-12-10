@@ -444,7 +444,7 @@ Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwis
 <!--(lon, lat): coordinates-->
 
 ```lua
-(name, age): ("Joe", 27)
+(name, age): ('Joe', 27)
 ```
 
 Named values may be renamed with the `as` [rename operator](#rename).
