@@ -487,7 +487,7 @@ sum(20, 22)  -- equivalent to: sum (20, 22)
 --> #number 42
 ```
 
-The argument could also be an already declared tuple, passed by name.
+The argument could also be a previously declared tuple, passed by name.
 
 ```lua
 numbers: (20, 22)
