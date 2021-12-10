@@ -519,7 +519,7 @@ The `oldschool` directive enables obsolete keywords that went out of fashion a l
 const answer: 42
 
 function query(question): {
-    if (question) {
+    if (~question) {
         return answer
     } else {
         throw Error('Question is required')
