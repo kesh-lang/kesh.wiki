@@ -436,7 +436,7 @@ Objects are unpacked by key.
 Arrays are unpacked by index.
 
 ```lua
-<one, two, ...rest>: <1, 2, 3, 4>
+<head, ...tail>: <1, 2, 3>
 ```
 
 Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
