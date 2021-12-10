@@ -480,6 +480,8 @@ greet: [name, friend] ->
 
 ### Application
 
+A function is applied to its argument, which can be a tuple of values.
+
 ```lua
 sum(20, 22)  -- equivalent to: sum (20, 22)
 --> #number 42
