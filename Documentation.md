@@ -602,7 +602,7 @@ black-knight.speak()
 
 Conditionals are either a traditional `if…(then)…else…` construct or the more concise ternary `…if…else…` operator.
 
-`then` is only required for the inline form of the traditional construct, whcih doesn't allow nested `if`s, only `if else`.
+`then` is only required for the inline form of the traditional construct, which doesn't allow nothing, only `if else`.
 
 ```lua
 traditional: if age < 13
