@@ -507,7 +507,7 @@ The `strict` directive enforces certain restrictions.
 #kesh 2021 + strict
 ```
 
-### Oldschool
+### Old school
 
 The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago. Purely for nostalgic effect.
 
