@@ -511,7 +511,7 @@ Function application is right associative.
 print greet joe  -- equivalent to: print(greet(joe))
 ```
 
-To have a tuple be received _as a tuple_ instead of unpacked, the aptly named `.tuply` method can be used.
+To have a tuple be received _as a tuple_ instead of unpacked as values, the aptly named `.tuply` method can be used.
 
 ```lua
 print (1, 2, 3)        --> #text "1 2 3"
