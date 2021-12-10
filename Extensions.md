@@ -509,7 +509,7 @@ The `strict` directive enforces certain restrictions.
 
 ### Oldschool
 
-The `oldschool` directive enables oldschool keywords that went out of fashion a long time ago. Purely for nostalgic effect.
+The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago. Purely for nostalgic effect.
 
 ```lua
 #kesh 2021 + oldschool
