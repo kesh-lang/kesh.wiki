@@ -160,7 +160,7 @@ The `placeholder` directive enables extra functionality for the `_` placeholder.
 When unpacking, it can be used to ignore a value.
 
 ```lua
-#kesh 2021 + 
+#kesh 2021 + placeholder
 
 (_, answer): (true, 42)
 ```
