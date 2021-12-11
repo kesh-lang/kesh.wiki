@@ -29,4 +29,4 @@ Not exactly BNF:
 
     block      > line (> declaration) > expression (> …)
     collection > line (> declaration) > expression (> …)
-    tuple      > line > expression
+    tuple      > line > expression (> …)
