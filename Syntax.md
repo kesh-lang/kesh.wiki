@@ -1,5 +1,3 @@
-    block > line > (declaration >) expression
-
 ## Lines
 
 - Code is evaluated line-by-line, top to bottom
@@ -18,10 +16,17 @@
 - A collection `[]` consists of lines. Depending on the collection type, its lines are either:
   1. [Declaration](https://en.wikipedia.org/wiki/Declaration_(computer_programming)) lines, for objects
   2. [Expression](https://en.wikipedia.org/wiki/Expression_(computer_science)) lines, for other types
-- A collection  [reference](https://en.wikipedia.org/wiki/Reference_(computer_science))
+- A collection is a [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)) type
 
 ## Tuples
 
 - A tuple `()` consists of expression lines only
-- A tuple's value is a reference, although it would ideally be a value
+- A tuple is a reference type, ideally it would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics)
 
+---
+
+Not exactly BNF:
+
+    block      > line (> declaration) > expression (> …)
+    collection > line (> declaration) > expression (> …)
+    tuple      > line > expression
