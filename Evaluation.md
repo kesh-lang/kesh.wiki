@@ -21,13 +21,22 @@
 - A collection `[]` consists of lines
   - Declaration lines in objects
   - Expression lines in other types
-- A collection is a [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)) type
+- Collection is a [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)) type
 
 ## Tuples
 
 - A tuple `()` consists of lines
   - Expression lines
-- A tuple is a reference type, ideally it would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics)
+- Tuple is a reference type, ideally it would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics)
+
+## Functions
+
+- A function `->` is a callable collection
+- A function consists of parameters and a body
+- Its parameters is the unpacking of its argument, as either a tuple or a collection
+  - The unpacked argument's values are available to the function body's scope
+- Its body is an expression, typically a block
+- Function is a reference type
 
 ---
 
@@ -36,3 +45,4 @@ Not exactly BNF:
     block      > line (> declaration) > expression (> …)
     collection > line (> declaration) > expression (> …)
     tuple      > line > expression (> …)
+    function   > expression (> …)
