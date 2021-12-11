@@ -19,14 +19,14 @@
 ## Collections
 
 - A collection `[]` consists of lines
-  - Declaration lines for objects
-  - Expression lines for other types
+  - Only declaration lines for objects
+  - Only expression lines for other types
 - A collection is a [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)) type
 
 ## Tuples
 
 - A tuple `()` consists lines
-  - Expression lines
+  - Only expression lines
 - A tuple is a reference type, ideally it would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics)
 
 ---
