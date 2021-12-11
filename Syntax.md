@@ -1,6 +1,6 @@
 ## Blocks
 
-> Everything is a block
+> It's all blocks
 
 - A block consists of lines. There are two types of lines:
   1. [Declaration](https://en.wikipedia.org/wiki/Declaration_(computer_programming)) lines
