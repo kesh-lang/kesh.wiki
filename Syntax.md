@@ -3,7 +3,7 @@
 ## Lines
 
 - Code is evaluated line-by-line, top to bottom
-- A sequence of lines are separated by either newline or comma `,`
+- Lines are separated by either newline or comma `,`
 
 ## Blocks
 
