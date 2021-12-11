@@ -25,7 +25,7 @@
 
 ## Tuples
 
-- A tuple `()` consists lines
+- A tuple `()` consists of lines
   - Expression lines
 - A tuple is a reference type, ideally it would have [value semantics](https://en.wikipedia.org/wiki/Value_semantics)
 
