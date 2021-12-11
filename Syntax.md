@@ -1,3 +1,5 @@
+**kesh** is line-oriented.
+
 ## Lines
 
 - Code is evaluated line-by-line, top to bottom
