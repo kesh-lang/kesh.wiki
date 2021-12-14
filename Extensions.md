@@ -493,7 +493,7 @@ result: 1 + 2 * 3
 result: 1 + (2 * 3)
 ```
 
-Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may still be used to group expressions.
+Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used to group expressions.
 
 ```lua
 result: 1 + 2 * 3
