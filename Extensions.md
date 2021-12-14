@@ -518,6 +518,7 @@ Some candidates:
 - [`mutation`](#mutation)
 - [`fp`](#functional-programming)
 - [`placeholder`](#placeholder)
+- [`globals`](#globals)
 - [`return`](#return)
 - [`async`](#async)
 - [`range`](#ranges)
