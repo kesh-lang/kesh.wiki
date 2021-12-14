@@ -494,6 +494,8 @@ result: 1 + (2 * 3)
 --> 7
 ```
 
+There's no implicit order of operations.
+
 Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used to group expressions.
 
 ```lua
