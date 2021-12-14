@@ -493,7 +493,7 @@ result: 1 + 2 * 3
 result: 1 + (2 * 3)
 ```
 
-Without `order` enabled, mathematical expressions will be evaluated left-to-right.
+Without `order` enabled, mathematical expressions are strictly evaluated left-to-right.
 
 ```lua
 result: 1 + 2 * 3
