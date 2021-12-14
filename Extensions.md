@@ -479,7 +479,7 @@ count()
 
 ## Order of operations
 
-The `order` directive enables [order of operations](https://en.wikipedia.org/wiki/Order_of_operations) for [arithmetic operators](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic), also known as PEMDAS or BODMAS.
+The `order` directive enables explicit [order of operations](https://en.wikipedia.org/wiki/Order_of_operations) for [arithmetic operators](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic), also known as PEMDAS or BODMAS.
 
 It enables a formatter that makes order of operations explicit by inserting parens, for improved readability.
 
