@@ -491,6 +491,7 @@ result: 1 + 2 * 3
 
 -- after save:
 result: 1 + (2 * 3)
+--> 7
 ```
 
 Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used to group expressions.
