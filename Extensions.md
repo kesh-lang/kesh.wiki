@@ -351,9 +351,9 @@ iterator.next().value  --> 42
 ```
 
 
-## With blocks
+## With
 
-The `with` directive enables `with` blocks for generators, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
+The `with` directive enables `with` statements for generators, similar to Python's [`with` statement](https://www.python.org/dev/peps/pep-0343/).
 
 This is useful in a number of scenarios. A common one is to ensure that a resource is released after use.
 
