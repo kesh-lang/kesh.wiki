@@ -477,16 +477,40 @@ count()
 ```
 
 
+## Order of operations
+
+The `order` directive enables [order of operations](https://en.wikipedia.org/wiki/Order_of_operations) evaluation of [arithmetic operators](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic), also known as PEMDAS, BODMAS or BEDMAS.
+
+It also enables a formatter that makes order of operations explicit by inserting parentheses, improving readability.
+
+```lua
+#kesh 2021 + order
+
+-- before save:
+result: 1 + 2 * 3
+
+-- after save:
+result: 1 + (2 * 3)
+```
+
+Without `order` enabled, mathematical expressions will be evaluated left-to-right.
+
+```lua
+result: 1 + 2 * 3
+--> 9
+```
+
+
 ## Profiles
 
-Directives may also be combined into a named profile. Some are provided by default.
+Directives may also be combined into a named profile. These are provided by the compiler.
 
 ### Standard
 
 The `standard` directive enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
 
 ```lua
-#kesh 2021 + standard
+#kesh 2021 standard
 ```
 
 ### Web
@@ -494,7 +518,7 @@ The `standard` directive enables all the [standard](https://en.wikipedia.org/wik
 The `web` directive imports `window` from the [`global`](#globals) object.
 
 ```lua
-#kesh 2021 + web
+#kesh 2021 web
 
 alert "Hello, web!"
 ```
@@ -506,7 +530,7 @@ To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US
 The `strict` directive enforces certain restrictions.
 
 ```lua
-#kesh 2021 + strict
+#kesh 2021 strict
 ```
 
 ### Old school
@@ -514,7 +538,7 @@ The `strict` directive enforces certain restrictions.
 The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago.
 
 ```lua
-#kesh 2021 + oldschool
+#kesh 2021 oldschool
 
 const answer: 42
 
