@@ -509,6 +509,10 @@ Directives may also be combined into a named profile. These are provided by the 
 
 The `standard` directive enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
 
+```lua
+#kesh 2021 standard
+```
+
 Some candidates:
 
 - [`mutation`](#mutation)
@@ -521,10 +525,6 @@ Some candidates:
 - [`regex`](#regular-expressions)
 - [`exception`](#exceptions)
 - [`order`](#order-of-operations)
-
-```lua
-#kesh 2021 standard
-```
 
 ### Web
 
