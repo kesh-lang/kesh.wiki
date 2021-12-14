@@ -481,7 +481,7 @@ count()
 
 The `order` directive enables explicit [order of operations](https://en.wikipedia.org/wiki/Order_of_operations) for [arithmetic operators](https://github.com/kesh-lang/kesh/wiki/Documentation#arithmetic), also known as PEMDAS or BODMAS.
 
-It enables a formatter that makes order of operations explicit by inserting parens, for improved readability.
+It enables a source code formatter that makes order of operations explicit by inserting parens.
 
 ```lua
 #kesh 2021 + order
@@ -493,7 +493,7 @@ result: 1 + 2 * 3
 result: 1 + (2 * 3)
 ```
 
-Without `order` enabled, mathematical expressions are strictly evaluated left-to-right.
+Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may still be used to group expressions.
 
 ```lua
 result: 1 + 2 * 3
