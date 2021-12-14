@@ -173,7 +173,7 @@ items.filter(_.checked).map(_.value)
 items.filter((item) -> item.checked).map((item) -> item.value)
 ```
 
-This is in addition to its use by other extensions. Other extensions have higher precedence than this.
+This is in addition to its use by other extensions.
 
 
 ## Globals
