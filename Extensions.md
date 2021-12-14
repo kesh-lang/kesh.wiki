@@ -397,7 +397,7 @@ re`(?im)^[a-z]+$`  -- leading mode modifier
 ```
 
 ```lua
-re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- with flags
+re('gi')`\b(?<word>[a-z]+)\s+\k<word>\b`  -- flags as argument
 ```
 
 Text literals are evaluated at runtime, which require the `XRegExp` module to be automatically [imported](https://github.com/kesh-lang/kesh/wiki/Documentation#imports).
