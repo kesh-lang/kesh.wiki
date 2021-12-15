@@ -427,6 +427,12 @@ person.foo.bar
 
 [Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
 
+Tuples are unpacked by index.
+
+```lua
+(name, age): ('Joe', 27)
+```
+
 Objects are unpacked by key.
 
 ```lua
@@ -445,12 +451,6 @@ In fact, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/
 <first, ...rest>: 'Hello'
 first  --> 'H'
 rest   --> 'ello'
-```
-
-Tuples are unpacked by index.
-
-```lua
-(name, age): ('Joe', 27)
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
