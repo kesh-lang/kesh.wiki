@@ -502,11 +502,8 @@ There's no implicit order of operations.
 Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used to group expressions.
 
 ```lua
-print 1 + 2 * 3 - 4 / 5
---> 1
-
-print 1 + 2 * 3 - (4 / 5)  -- manually grouped
---> 8.2
+print 1 + 2 * 3 - 4 / 5    --> 1
+print 1 + 2 * 3 - (4 / 5)  --> 8.2
 ```
 
 
