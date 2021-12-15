@@ -509,17 +509,17 @@ print 1 + 2 * 3 - (4 / 5)  --> 8.2
 
 ## Profiles
 
-Directives may also be combined into a named profile. These are provided by the compiler.
+Directives may also be grouped into a named profile. The following are provided by the compiler.
 
 ### Standard
 
-The `standard` directive enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
+The `standard` profile enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
 
 ```lua
 #kesh 2021 standard
 ```
 
-Some candidates:
+Some candidates for inclusion:
 
 - [`mutation`](#mutation)
 - [`fp`](#functional-programming)
@@ -538,7 +538,7 @@ Some candidates:
 
 ### Web
 
-The `web` directive imports `window` from the [`global`](#globals) object.
+The `web` profile imports `window` from the [`global`](#globals) object.
 
 ```lua
 #kesh 2021 web
@@ -550,7 +550,7 @@ To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US
 
 ### Strict
 
-The `strict` directive enforces certain restrictions.
+The `strict` profile enforces certain restrictions.
 
 ```lua
 #kesh 2021 strict
@@ -558,7 +558,7 @@ The `strict` directive enforces certain restrictions.
 
 ### Archaic
 
-The `archaic` directive enables obsolete keywords that went out of fashion a long time ago.
+The `archaic` profile enables obsolete keywords that went out of fashion a long time ago.
 
 ```lua
 #kesh 2021 archaic
