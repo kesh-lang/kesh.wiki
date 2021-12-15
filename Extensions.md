@@ -499,7 +499,7 @@ print ((1 + 2) * 3) - (4 / 5)  --> 8.2
 
 There's no implicit order of operations.
 
-Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used for grouping.
+Without `order` enabled, mathematical expressions are evaluated left-to-right, with parens used for grouping.
 
 ```lua
 print 1 + 2 * 3 - 4 / 5    --> 1
