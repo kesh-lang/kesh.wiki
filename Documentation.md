@@ -439,17 +439,22 @@ Arrays are unpacked by index.
 <head, ...tail>: <1, 2, 3>
 ```
 
-Tuples are unpacked by <!--name, if the tuple has a value of that name, otherwise by--> index.
+In fact, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol) may be unpacked with `<>`.
 
-<!--(lon, lat): coordinates-->
+```lua
+<first, ...rest>: 'Hello'
+first  --> 'H'
+rest   --> 'ello'
+```
+
+Tuples are unpacked by index.
 
 ```lua
 (name, age): ('Joe', 27)
 ```
 
-Named values may be renamed with the `as` [rename operator](#rename).
+Collection keys may be renamed with the `as` [rename operator](#rename).
 
-<!--(lat as latitude, lon as longitude): coordinates-->
 ```lua
 [name as who]: person
 ```
