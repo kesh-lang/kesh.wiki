@@ -556,12 +556,12 @@ The `strict` directive enforces certain restrictions.
 #kesh 2021 strict
 ```
 
-### Old school
+### Archaic
 
-The `oldschool` directive enables obsolete keywords that went out of fashion a long time ago.
+The `archaic` directive enables obsolete keywords that went out of fashion a long time ago.
 
 ```lua
-#kesh 2021 oldschool
+#kesh 2021 archaic
 
 const answer: 42
 
@@ -569,7 +569,7 @@ function query(question): {
     if (~question) {
         return answer
     } else {
-        throw Error('No question, no answer')
+        throw new Error('No question, no answer')
     }
 }
 ```
