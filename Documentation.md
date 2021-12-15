@@ -433,7 +433,9 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Objects are unpacked by key.
+Collections may be unpacked either by keys using `[]` or by [iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) of its values using `<>`.
+
+Objects are typically unpacked by key.
 
 ```lua
 [name, age, ...rest]: person
@@ -445,12 +447,12 @@ Arrays are unpacked by index.
 <head, ...tail>: <1, 2, 3>
 ```
 
-In fact, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol) may be unpacked with `<>`.
+Other [iterables](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol), such as `#text`s, may also be unpacked with `<>`.
 
 ```lua
 <first, ...rest>: 'Hello'
-first  --> 'H'
-rest   --> 'ello'
+first  --> #text 'H'
+rest   --> #text 'ello'
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
@@ -929,7 +931,7 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 Types may be assigned to names before a value is assigned.
 
 ```lua
-name: #string
+name: #text
 -- …
 name: 'Ada'
 ```
@@ -937,7 +939,7 @@ name: 'Ada'
 It's also possible to assign a type, then a value, in one go.
 
 ```lua
-name: #string: 'Ada'
+name: #text: 'Ada'
 ```
 
 ### Type assertion
