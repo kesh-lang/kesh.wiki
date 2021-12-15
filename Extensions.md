@@ -487,11 +487,11 @@ It activates a source code formatter that enforces order of operations by insert
 #kesh 2021 + order
 
 -- before save:
-result: 1 + 2 * 3
+print 1 + 2 * 3 - 4 / 5
 
 -- after save:
-result: 1 + (2 * 3)
---> 7
+print 1 + (2 * 3) - (4 / 5)
+--> 6.2
 ```
 
 There's no implicit order of operations.
@@ -499,8 +499,11 @@ There's no implicit order of operations.
 Without `order` enabled, mathematical expressions are evaluated left-to-right. Parens may be used to group expressions.
 
 ```lua
-result: 1 + 2 * 3
---> 9
+print 1 + 2 * 3 - 4 / 5
+--> 1
+
+print 1 + 2 * 3 - (4 / 5)  -- manually grouped
+--> 8.2
 ```
 
 
