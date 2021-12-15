@@ -433,8 +433,6 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Collections may be unpacked either by keys using `[]` or by [iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) using `<>`.
-
 Objects are typically unpacked by key.
 
 ```lua
@@ -447,9 +445,12 @@ Arrays are typically unpacked by index.
 <head, ...tail>: <1, 2, 3>
 ```
 
-Other [iterables](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol), such as `#text`s, can also be unpacked with `<>`.
+Any collection may be unpacked by keys using `[]`, and any iterable by [iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) using `<>`.
 
 ```lua
+[length]: <1, 2, 3>
+length  --> #number 3
+
 <first, ...rest>: 'Hello'
 first  --> #text 'H'
 rest   --> #text 'ello'
