@@ -1146,3 +1146,9 @@ IDE/compiler warnings may be silenced using a `hush` comment.
 ```lua
 noisy code  -- hush
 ```
+
+The debugger may be invoked with a `debug` comment.
+
+```lua
+problematic code  -- debug
+```
