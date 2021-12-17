@@ -26,3 +26,9 @@ import JSON
 import Math
 import Promise
 ```
+
+Or only specific fields from those.
+
+```lua
+import [abs, ceil]: Math
+```
