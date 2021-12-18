@@ -19,8 +19,8 @@
 ## Collections
 
 - A collection `[]` consists of lines
-  - Declaration lines in objects
-  - Expression lines in other types
+  - Declaration lines if object
+  - Expression lines if other type
 - Collection is a [reference](https://en.wikipedia.org/wiki/Reference_(computer_science)) type
 
 ## Tuples
