@@ -72,12 +72,12 @@ answer
 
 There are four primitive data types:
 
-- [`#truth`](https://github.com/kesh-lang/na#truth) (boolean)
+- [`#logic`](https://github.com/kesh-lang/na#logic) (boolean)
 - [`#number`](https://github.com/kesh-lang/na#number) (float64)
 - [`#text`](#text) (string)
 - [`#symbol`](#symbol)
 
-Truth and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
+Logic and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
 Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_semantics).
 
@@ -255,7 +255,7 @@ Array collections have all the familiar prototype [methods](#methods) from ECMAS
 
 ```lua
 people.includes joe
---> #truth true
+--> #logic true
 ```
 
 #### Other collection types
@@ -371,7 +371,7 @@ keys person
 It is still accessible by [dot notation](#field-access).
 
 ```lua
-person.@cool    --> #truth true
+person.@cool    --> #logic true
 ```
 
 #### Computed keys
@@ -404,7 +404,7 @@ person.'full name'  -- text
 --> #text "Joe Doe"
 
 person.@cool  -- symbol
---> #truth true
+--> #logic true
 ```
 
 Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
@@ -643,7 +643,7 @@ inline: if age < 13 then 'kid' else if age < 20 then 'teenager' else 'adult'
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
 
-The condition must evaluate to a `#truth`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+The condition must evaluate to a `#logic`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
@@ -656,15 +656,15 @@ Using `:` as the naming operator means `=` is free to be used as the equality op
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-answer = 42    --> #truth true (strict equality)
-answer ≠ '42'  --> #truth true (strict inequality)
+answer = 42    --> #logic true (strict equality)
+answer ≠ '42'  --> #logic true (strict inequality)
 ```
 
 Similarly, `~=` represents loose equality, and `~/=` (`~≠`) loose inequality, with automatic type [coercion](#coercion) of operands.
 
 ```lua
-answer ~= '42'  --> #truth true (loose equality)
-answer ~≠ '42'  --> #truth false (loose inequality)
+answer ~= '42'  --> #logic true (loose equality)
+answer ~≠ '42'  --> #logic false (loose inequality)
 ```
 
 ### Logical
@@ -677,13 +677,13 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#truth`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Operands must evaluate to a `#logic`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ### Coercion
 
-The coercion operator `~` coerces its operand to a `#truth`.
+The coercion operator `~` coerces its operand to a `#logic`.
 
 It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
@@ -762,14 +762,14 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 
 ```lua
 joe inherits primate
---> #truth true
+--> #logic true
 ```
 
 `is-a` tests whether collection A's prototype is collection B.
 
 ```lua
 joe is-a human
---> #truth true
+--> #logic true
 ```
 
 `is` and `isnt` test whether a value is of a runtime type.
@@ -777,8 +777,8 @@ joe is-a human
 ```lua
 answer: 42
 
-answer is #number  --> #truth true
-answer isnt #text  --> #truth true
+answer is #number  --> #logic true
+answer isnt #text  --> #logic true
 ```
 
 `has` tests whether a collection has a value.
@@ -819,7 +819,7 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 
 ```lua
 verify: (x) -> x = 42
-#return: #ReturnType(type verify)  -- #truth
+#return: #ReturnType(type verify)  -- #logic
 ```
 
 ### `keys`
@@ -897,7 +897,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 ```lua
 #primate: [         -- definition
-    tail: #truth    -- type
+    tail: #logic    -- type
     name?: #text    -- type (optional field)
 ]
 
@@ -911,10 +911,10 @@ joe: #human [       -- delegation
 ]
 
 joe is-a #human
---> #truth true
+--> #logic true
 
 joe inherits #primate
---> #truth true
+--> #logic true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
@@ -1004,9 +1004,9 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 The runtime data types are (also) collections with constants and helper functions.
 
 ```lua
-#object.is(+0, -0)             --> #truth false
+#object.is(+0, -0)             --> #logic false
 #array.from coordinates        --> #array [ 51.9972, -0.7419 ]
-#number.is-integer 42          --> #truth true
+#number.is-integer 42          --> #logic true
 #text.from-char-code(72, 105)  --> #text "Hi"
 #symbol.for 'cool'             --> #symbol @cool
 ```
@@ -1016,7 +1016,7 @@ The runtime data types are (also) collections with constants and helper function
 When used as a [function](#functions), runtime data types perform type conversion.
 
 ```lua
-logic:   #truth 42     --> #truth true
+logic:   #logic 42     --> #logic true
 number:  #number '42'  --> #number 42
 text:    #text 42      --> #text "42"
 symbol:  #symbol 42    --> #symbol @("42")
