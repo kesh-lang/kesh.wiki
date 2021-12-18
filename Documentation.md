@@ -452,8 +452,8 @@ Any collection may be unpacked by keys using `[]`, and any iterable by [iteratio
 length  --> #number 3
 
 <first, ...rest>: 'Hello'
-first  --> #text 'H'
-rest   --> #text 'ello'
+first  --> #text "H"
+rest   --> #text "ello"
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
@@ -691,7 +691,7 @@ It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/
 truthy: []
 
 if ~truthy then print 'It is truthy'
---> 'It is truthy'
+--> #text "It is truthy"
 ```
 
 ### Existential
@@ -785,13 +785,13 @@ answer isnt #text  --> #logic true
 
 ```lua
 people has joe   -- array
---> true
+--> #logic true
 
 players has ada  -- set
---> true
+--> #logic true
 
 ada has 'name'   -- object
---> true
+--> #logic true
 ```
 
 ## Helper functions
@@ -812,7 +812,7 @@ Returns the runtime type of the evaluated operand as `#text`, equivalent to ECMA
 
 ```lua
 type answer
---> 'number'
+--> #text "number"
 ```
 
 When used in a type context, it returns the compile time type, equivalent to TypeScript's [`typeof`](https://www.typescriptlang.org/docs/handbook/2/typeof-types.html) operator.
