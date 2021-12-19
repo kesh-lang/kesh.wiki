@@ -254,8 +254,8 @@ people: <ada, joe>
 Array collections have all the familiar prototype [methods](#methods) from ECMAScript.
 
 ```lua
-people.includes joe
---> #logic true
+people.index-of joe
+--> #number 1
 ```
 
 #### Other collection types
