@@ -37,4 +37,4 @@
     - The unpacked argument's values exist in the function scope
   - Its body is an expression, typically a block
 - A function is a callable collection
-- Function is a reference type
+- Function is a reference type, being a collection
