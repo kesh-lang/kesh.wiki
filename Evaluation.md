@@ -13,8 +13,9 @@
 - A block `{}` consists of lines
   - Declaration lines
   - Expression lines
+- A block has its own (lexical) scope
 - A block's value is the value of its last evaluated expression line
-- A block is itself an expression
+- A block is an expression
 
 ## Collections
 
@@ -33,7 +34,7 @@
 
 - A function `->` consists of parameters and a body
   - Its parameters is the unpacking of its argument, as either a tuple or a collection
-    - The unpacked argument's values are available to the function body's scope
+    - The unpacked argument's values exist in the function scope
   - Its body is an expression, typically a block
 - A function is a callable collection
 - Function is a reference type
