@@ -308,7 +308,7 @@ It also avoids the problematic [`this`](#methods).
 
 ```lua
 new-person: (options) ->
-    [name ? 'Anonymous']: options  -- unpacked field from options
+    [name ? 'Anonymous']: options  -- unpacked field
     a-human: human(options)        -- private field (composition)
     
     say: (words) ->
