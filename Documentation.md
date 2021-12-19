@@ -376,7 +376,7 @@ person.@cool    --> #logic true
 
 #### Computed keys
 
-Collection keys can be specified using inline expressions ([blocks](#blocks)).
+Collection keys can be specified as an expression by using a 1-tuple.
 
 This allows secret [symbols](#symbol) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
 
@@ -385,7 +385,7 @@ secret: @('hidden talent')  -- secret symbol
 
 person: [
     name: 'Joe'
-    { secret }: 'I can moonwalk!'
+    (secret): 'I can moonwalk!'
 ]
 ```
 
@@ -407,10 +407,10 @@ person.@cool  -- symbol
 --> #logic true
 ```
 
-Like [computed keys](#computed-keys), the key may be specified using an inline expression ([block](#blocks)).
+Like [computed keys](#computed-keys), a collection's key may be specified using a 1-tuple.
 
 ```lua
-person.{ secret }
+person.(secret)
 --> #text "I can moonwalk!"
 ```
 
