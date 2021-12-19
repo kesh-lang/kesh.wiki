@@ -1,4 +1,4 @@
-**kesh** is what JavaScript might have looked like if it was designed today, without its historical baggage.
+**kesh** is what JavaScript (Mocha) might have looked like if it was designed today, without its historical baggage.
 
 <sub>Note: This is a work in progress. Nothing is written in stone.</sub>
 
