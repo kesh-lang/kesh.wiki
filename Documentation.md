@@ -371,7 +371,8 @@ keys person
 It is still accessible by [dot notation](#field-access).
 
 ```lua
-person.@cool    --> #logic true
+person.@cool
+--> #logic true
 ```
 
 #### Computed keys
