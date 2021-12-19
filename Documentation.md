@@ -307,7 +307,7 @@ This technique doesn't use prototypal inheritance, and allows fine grained contr
 It also avoids the problematic [`this`](#methods).
 
 ```lua
-new-person: (options) ->
+make-person: (options) ->
     [name ? 'Anonymous']: options  -- unpacked field
     a-human: human(options)        -- private field (composition)
     
@@ -316,7 +316,7 @@ new-person: (options) ->
     
     [name, say]  -- public fields returned from function
 
-joe: new-person [
+joe: make-person [
     name: 'Joe'
 ]
 
