@@ -462,7 +462,7 @@ rest   --> #text "ello"
 Collection keys may be renamed with the `as` [rename operator](#rename).
 
 ```lua
-[name as who]: person
+['full name' as name]: person
 ```
 
 A default value may be provided with the `?` [existential operator](#existential).
