@@ -442,6 +442,7 @@ Objects are typically unpacked by key.
 Arrays are typically unpacked by index.
 
 ```lua
+array[head, ...tail]: array[1, 2, 3]
 <head, ...tail>: <1, 2, 3>
 ```
 
