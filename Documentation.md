@@ -1002,19 +1002,7 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
-### Runtime types
-
-The runtime data types are (also) collections with constants and helper functions.
-
-```lua
-#object.is(+0, -0)             --> #logic false
-#array.from coordinates        --> #array [ 51.9972, -0.7419 ]
-#number.is-integer 42          --> #logic true
-#text.from-char-code(72, 105)  --> #text "Hi"
-#symbol.for 'cool'             --> #symbol @cool
-```
-
-#### Type conversion
+### Type conversion
 
 When used as a [function](#functions), runtime data types perform type conversion.
 
