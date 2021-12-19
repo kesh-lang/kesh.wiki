@@ -251,7 +251,7 @@ people: <ada, joe>
 --> #array [ ada, joe ]
 ```
 
-Array collections have all the familiar prototype [methods](#methods) from ECMAScript.
+Array collections have all the familiar prototype methods from ECMAScript.
 
 ```lua
 people.index-of joe
