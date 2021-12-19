@@ -45,9 +45,9 @@ For example, a block can be used to produce a value inside a temporary local sco
 a: 1
 answer: { a: 20, b: 22, a + b }
 
-answer  --> #number 42
 a       --> #number 1
 b       --> b is not defined (in this scope)
+answer  --> #number 42
 ```
 
 The above example is itself a block.
