@@ -36,5 +36,5 @@
   - Its parameters is the unpacking of its argument, as either a tuple or a collection
     - The unpacked argument's values exist in the function scope
   - Its body is an expression, typically a block
-- A function is a callable collection
-- Function is a reference type, being a collection
+- Function is a reference type, being also a collection
+  - A function is a callable collection
