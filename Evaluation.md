@@ -31,9 +31,9 @@
 
 ## Functions
 
-- A function `->` is a callable collection
-- A function consists of parameters and a body
-- Its parameters is the unpacking of its argument, as either a tuple or a collection
-  - The unpacked argument's values are available to the function body's scope
-- Its body is an expression, typically a block
+- A function `->` consists of parameters and a body
+  - Its parameters is the unpacking of its argument, as either a tuple or a collection
+    - The unpacked argument's values are available to the function body's scope
+  - Its body is an expression, typically a block
+- A function is a callable collection
 - Function is a reference type
