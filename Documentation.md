@@ -308,8 +308,8 @@ It also avoids the problematic [`this`](#methods).
 
 ```lua
 make-person: (options) ->
-    [name]: options  -- unpacked field
-    a-human: human(options)        -- private field (composition)
+    [name]: options          -- unpacked field
+    a-human: human(options)  -- field (composition)
     
     say: (words) ->
         a-human.speak("{ name } says: { words }")  -- no this
