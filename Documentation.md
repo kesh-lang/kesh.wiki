@@ -307,9 +307,9 @@ This technique doesn't use prototypal inheritance, and allows fine grained contr
 It also avoids the problematic [`this`](#methods).
 
 ```lua
-new-person: (spec) ->
-    [name ? 'Anonymous']: spec  -- unpacked field from spec
-    a-human: human(spec)        -- private field (composition)
+new-person: (options) ->
+    [name ? 'Anonymous']: options  -- unpacked field from options
+    a-human: human(options)        -- private field (composition)
     
     say: (words) ->
         a-human.speak("{ name } says: { words }")  -- no this
