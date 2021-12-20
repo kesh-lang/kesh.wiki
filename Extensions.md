@@ -70,12 +70,6 @@ set joe.[name, age]: [ name: 'Joey', age: 28 ]
 set joe.<name, age>: <'Joey', 28>
 ```
 
-This mirrors the syntax for field access with an inline expression.
-
-```lua
-set joe.{key}: value
-```
-
 ### Augmented assignment
 
 Within a `set`'s expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
