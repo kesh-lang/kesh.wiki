@@ -149,7 +149,7 @@ When unpacking, it can be used to ignore a value.
 (_, answer): (true, 42)
 ```
 
-When used as part of a function argument, it's a placeholder (syntax sugar) for the identity function `(x) -> x`.
+When used as part of a function argument, it's a placeholder for the identity function `(x) -> x` (syntax sugar).
 
 ```lua
 items.filter(_.checked).map(_.value)
