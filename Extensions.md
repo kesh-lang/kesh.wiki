@@ -477,8 +477,8 @@ print 1 + 2 * 3 - 4 / 5
 print (1 + 2) * 3 - 4 / 5
 
 -- after save:
-print 1 + (2 * 3) - (4 / 5)    --> 6.2
-print ((1 + 2) * 3) - (4 / 5)  --> 8.2
+print 1 + (2 * 3) - (4 / 5)  --> 6.2
+print (1 + 2) * 3 - (4 / 5)  --> 8.2
 ```
 
 There's no implicit order of operations.
