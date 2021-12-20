@@ -226,7 +226,7 @@ If no key is specified and the value is provided by an identifier, that identifi
 
 ```lua
 people: [ada, joe]
---> #object [ ada: #object [ name: 'Ada', age: 27 ], joe: #object [ name: 'Joe', age: 27 ] ]
+--> #object [ ada: #object [ … ], joe: #object [ … ] ]
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
