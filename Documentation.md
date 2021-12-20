@@ -241,14 +241,14 @@ As in ECMAScript, an array is a collection whose values are implicitly assigned 
 
 ```lua
 people: array[ada, joe] -- array of objects
---> #array [ ada, joe ]
+--> #array [ #object [ … ], #object [ … ] ]
 ```
 
 Because arrays are so common, the more concise `< … >` may be used as syntax suger for `array[ … ]`.
 
 ```lua
 people: <ada, joe>
---> #array [ ada, joe ]
+--> #array [ #object [ … ], #object [ … ] ]
 ```
 
 Array collections have all the familiar prototype methods from ECMAScript.
