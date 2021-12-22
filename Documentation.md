@@ -445,7 +445,7 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Objects are typically unpacked by key.
+Objects are unpacked by key.
 
 ```lua
 [name, age, ...rest]: person
