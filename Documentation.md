@@ -461,9 +461,9 @@ length  --> #number 3
 Any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `( )`. The rest operator will create an [array](#arrays).
 
 ```lua
-(first, ...rest): 'Hello'
+(first, ...rest): 'Hey'
 first  --> #text "H"
-rest   --> #array [ "e", "l", "l", "o" ]
+rest   --> #array [ "e", "y" ]
 ```
 
 Arrays are typically unpacked by index using iteration.
