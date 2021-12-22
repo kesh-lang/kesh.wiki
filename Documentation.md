@@ -127,7 +127,7 @@ hello: '''Hello,
 
 [Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols are either global or secret.
 
-The naming rules of global symbols are the same as for [names](#naming). Secret symbols may be given a text description.
+The naming rules of global symbols are the same as for [names](#declarations). Secret symbols may be given a text description.
 
 ```lua
 global: @cool
@@ -154,7 +154,7 @@ something: (42)  --> #number 42
 nothing: ()      --> #none
 ```
 
-A tuple of 2+ values is the grouping of those values. <!--The values may be [named](#naming).-->
+A tuple of 2+ values is the grouping of those values. <!--The values may be [named](#declarations).-->
 
 <!--If no name is specified, and the value is provided by an identifier, that identifier's name is used as the value's name.-->
 
@@ -237,14 +237,23 @@ As in ECMAScript, [primitive values](#primitive-data-types) are automatically [b
 
 Arrays are equivalent to ECMAScript's [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
-As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
+As in ECMAScript, an array is simply a collection whose values are implicitly assigned 0-indexed numeric keys.
+
+```lua
+numbers: [1, 2, 3]
+--> #array [ 1, 2, 3 ]
+```
+
+The above syntax works with literals, but not with names, as they would be interpreted as object fields.
+
+Instead, the more explicit `array[ ]` literal can be used to create an array of [named](#declarations) values.
 
 ```lua
 people: array[ada, joe] -- array of objects
 --> #array [ #object [ … ], #object [ … ] ]
 ```
 
-Because arrays are so common, the more concise `< … >` may be used as syntax suger for `array[ … ]`.
+The more concise `< … >` can also be used as syntax suger for `array[ ]`.
 
 ```lua
 people: <ada, joe>
@@ -254,8 +263,8 @@ people: <ada, joe>
 Array collections have all the familiar prototype methods from ECMAScript.
 
 ```lua
-people.index-of joe
---> #number 1
+people.index-of ada
+--> #number 0
 ```
 
 #### Other collection types
