@@ -203,9 +203,16 @@ Collections represent more advanced data structures of keyed and indexed values.
 [ …values… ]
 ```
 
-The default type of collection is [object](#objects).
+<!-- The default type of collection is [object](#objects). -->
 
-The `[ ]` literal can also represent other collection types, such as [array](#arrays), [set, map and more](#other-collection-types).
+The default collection is a bare collection of either keyed or indexed values. A bare collection has no prototype.
+
+```lua
+keyed:   [answer: 42]  --> #collection [ answer: 42 ]
+indexed: [1, 2, 3]     --> #collection [ 1, 2, 3 ]
+```
+
+The `[ ]` literal is more often used to represent <!--other-->specific collection types<!--,--> such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
@@ -218,14 +225,14 @@ Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
 
 ```lua
-ada: [name: 'Ada', age: 27]
-joe: [name: 'Joe', age: 27]
+ada: object[name: 'Ada', age: 27]
+joe: object[name: 'Joe', age: 27]
 ```
 
 If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
 
 ```lua
-people: [ada, joe]
+people: object[ada, joe]
 --> #object [ ada: #object [ … ], joe: #object [ … ] ]
 ```
 
@@ -239,28 +246,21 @@ Arrays are equivalent to ECMAScript's [Array](https://developer.mozilla.org/en-U
 
 As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
+<!--
 ```lua
-numbers: [1, 2, 3]
---> #array [ 1, 2, 3 ]
+numbers: array[1, 2, 3]
+-- > #array [ 1, 2, 3 ]
 ```
 
 The above syntax works with literals, but not with names, as they would be interpreted as [object](#objects) fields.
 
 To create an array from [names](#declarations), the more explicit `array[ ]` literal can be used.
+-->
 
 ```lua
 people: array[ada, joe]
---> #array [ #object [ … ], #object [ … ] ]
-```
-
-<!--
-Alternatively, the more concise `< >` literal may be used.
-
-```lua
-people: <ada, joe>
 -- > #array [ #object [ … ], #object [ … ] ]
 ```
--->
 
 Array collections have all the familiar prototype methods from ECMAScript's `Array`.
 
@@ -291,7 +291,7 @@ As a prototype-based language, inheritance is achieved by [delegation](https://e
 Delegation is done by applying an existing collection to a collection literal, just like [function application](#application).
 
 ```lua
-primate: [
+primate: object [
     tail: true
 ]
 
@@ -325,7 +325,7 @@ new-person: (options) ->
     say: (words) ->
         a-human.speak("{ name } says: { words }")  -- no this
     
-    [name, say]  -- public fields returned from function
+    object[name, say]  -- public fields returned from function
 
 joe: new-person [
     name: 'Joe'
@@ -345,7 +345,7 @@ Another alternative is [concatenation](https://en.wikipedia.org/wiki/Prototype-b
 This is achieved by using the [spread operator](#spread-and-rest) to copy all enumerable fields from an existing collection.
 
 ```lua
-joe: [
+joe: object[
     primate...
     human...
     name: 'Joe'
@@ -357,7 +357,7 @@ joe: [
 Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
-joe-2: [joe..., name: 'Joey']
+joe-2: object[joe..., name: 'Joey']
 ```
 
 ```lua
@@ -369,7 +369,7 @@ people-2: array[people..., jane]
 Using a [symbol](#symbol) as a field's key will make the field [non-enumerable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Enumerability_and_ownership_of_properties).
 
 ```lua
-person: [
+person: object[
     name: 'Joe'
     @cool: true
 ]
@@ -395,7 +395,7 @@ This allows secret [symbols](#symbol) to be used as keys. To [access](#field-acc
 ```lua
 secret: @('hidden talent')  -- secret symbol
 
-person: [
+person: object[
     name: 'Joe'
     (secret): 'I can moonwalk!'
 ]
@@ -469,8 +469,8 @@ rest   --> #array [ "e", "y" ]
 Arrays are unpacked by index, either explicitly or by iteration.
 
 ```lua
-array[head, ...tail]: [1, 2, 3]
-(head, ...tail): [1, 2, 3]
+array[head, ...tail]: array[1, 2, 3]
+(head, ...tail): array[1, 2, 3]
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
@@ -491,7 +491,7 @@ Functions are first-class citizens with closure.
 
 All functions have an arity of 1. That single parameter/argument can of course be a [tuple](#tuples) of zero or multiple values.
 
-The definition of a function's parameter(s) must be a tuple or a collection, [unpacking](#unpacking) the argument.
+The definition of a function's parameter(s) is the [unpacking](#unpacking) of a tuple or a collection (arguments).
 
 The function's body is an expression, either inline or a [block](#blocks).
 
@@ -524,7 +524,7 @@ sum numbers
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: [name: 'Joe', friend: true]
+joe: object[name: 'Joe', friend: true]
 
 greet joe  -- equivalent to: greet(joe)
 --> #text "Hey, Joe!"
@@ -601,7 +601,7 @@ Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. In **kesh*
 Methods are typically declared in a collection literal using the method declaration shorthand.
 
 ```lua
-person: [
+person: object[
     name: 'Joe'
     speak(): "Hi, I'm { this.name }."
 ]
@@ -617,10 +617,10 @@ Like [Python's decorators](https://en.wikipedia.org/wiki/Python_syntax_and_seman
 
 ```lua
 invincible: (collection) ->
-    [collection..., name: 'invincible']     -- concatenation
+    collection [name: 'invincible']         -- delegation
 
 favorite-color: (color) -> (collection) ->  -- currying
-    [collection..., color]
+    object[collection..., color]            -- concatentation
 
 logged: (function) => (...arguments) ->     -- variadic parameters with the rest operator
     -- todo: perform logging
@@ -739,7 +739,7 @@ title: page.title if page.title? else 'Default title'
 `...` is used for both [spread](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Spread_syntax) and [rest](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/rest_parameters) operators. Unlike ECMAScript, the spread operator must appear _after_ the identifier.
 
 ```lua
-spread: [items..., item]
+spread: object[items..., item]
 rest: (...arguments) -> print arguments
 ```
 
@@ -913,18 +913,18 @@ Conceptually, the new collection is "converted" to the collection type, inheriti
 Fields may be marked as optional using the [existential](#existential) operator `?`.
 
 ```lua
-#primate: [         -- definition
-    tail: #logic    -- type
-    name?: #text    -- type (optional field)
+#primate: #object [  -- definition
+    tail: #logic     -- type
+    name?: #text     -- type (optional field)
 ]
 
-#human: #primate [  -- delegation
-    tail: false     -- literal
-    name: #text     -- type (required field)
+#human: #primate [   -- delegation
+    tail: false      -- literal
+    name: #text      -- type (required field)
 ]
 
-joe: #human [       -- delegation
-    name: 'Joe'     -- literal
+joe: #human [        -- delegation
+    name: 'Joe'      -- literal
 ]
 
 joe is-a #human
@@ -952,12 +952,6 @@ Types may be assigned to names before a value is assigned.
 name: #text
 -- …
 name: 'Ada'
-```
-
-It's also possible to assign a type, then a value, in one go.
-
-```lua
-name: #text: 'Ada'
 ```
 
 ### Type assertion
@@ -1027,7 +1021,6 @@ text:    #text 42      --> #text "42"
 symbol:  #symbol 42    --> #symbol @("42")
 tuple:   #tuple 42     --> #number 42
 array:   #array 42     --> #array [ 42 ]
-object:  #object 42    --> #number [ 42 ]
 ```
 
 ## Modules
@@ -1050,7 +1043,7 @@ query: () -> answer
 [answer, query]  -- exported
 ```
 
-Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), but can be named explicitly.
+Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), but can be named explicitly if needed.
 
 ```lua
 [answer, query, default: answer]
