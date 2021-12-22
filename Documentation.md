@@ -253,7 +253,7 @@ people: array[ada, joe]
 --> #array [ #object [ … ], #object [ … ] ]
 ```
 
-Alternatively, the more concise `< >` literal may be used as syntax suger for `array[ ]`.
+Alternatively, the more concise `< >` literal may be used.
 
 ```lua
 people: <ada, joe>
