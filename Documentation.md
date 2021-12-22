@@ -253,12 +253,14 @@ people: array[ada, joe]
 --> #array [ #object [ … ], #object [ … ] ]
 ```
 
+<!--
 Alternatively, the more concise `< >` literal may be used.
 
 ```lua
 people: <ada, joe>
---> #array [ #object [ … ], #object [ … ] ]
+-- > #array [ #object [ … ], #object [ … ] ]
 ```
+-->
 
 Array collections have all the familiar prototype methods from ECMAScript.
 
@@ -435,7 +437,7 @@ person.foo.bar
 
 ### Unpacking
 
-[Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for [rest parameters](#spread-and-rest).
+[Tuples](#tuples) and [collections](#collections) may be [unpacked](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Destructuring_assignment), with support for the [rest operator](#spread-and-rest).
 
 Tuples are unpacked by index.
 
@@ -449,23 +451,27 @@ Objects are typically unpacked by key.
 [name, age, ...rest]: person
 ```
 
-Arrays are typically unpacked by index.
+Any collection may be unpacked by keys with `[ ]`.
 
 ```lua
-array[head, ...tail]: array[1, 2, 3]
-
-<head, ...tail>: <1, 2, 3>
+[length]: [1, 2, 3]
+length  --> #number 3
 ```
 
-Any collection may be unpacked by keys using `[ ]`, any iterable by [iteration](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) using `< >`.
+Any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `( )`. The rest operator will create an [array](#arrays).
 
 ```lua
-[length]: <1, 2, 3>
-length  --> #number 3
-
-<first, ...rest>: 'Hello'
+(first, ...rest): 'Hello'
 first  --> #text "H"
-rest   --> #text "ello"
+rest   --> #array [ "e", "l", "l", "o" ]
+```
+
+Arrays are typically unpacked by iteration.
+
+```lua
+(head, ...tail): [1, 2, 3]
+head  --> #number 1
+tail  --> #array [ 2, 3 ]
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
