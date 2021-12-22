@@ -237,7 +237,7 @@ As in ECMAScript, [primitive values](#primitive-data-types) are automatically [b
 
 Arrays are equivalent to ECMAScript's [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
-As in ECMAScript, an array is simply a collection whose values are implicitly assigned 0-indexed numeric keys.
+As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
 
 ```lua
 numbers: [1, 2, 3]
