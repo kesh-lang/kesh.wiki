@@ -361,7 +361,7 @@ joe-2: [joe..., name: 'Joey']
 ```
 
 ```lua
-people-2: <people..., jane>
+people-2: array[people..., jane]
 ```
 
 #### Hidden fields
