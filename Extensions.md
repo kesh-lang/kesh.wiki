@@ -149,6 +149,7 @@ When unpacking, it can be used to ignore a value.
 (_, answer): (true, 42)
 ```
 
+<!--
 When used as part of a function argument, it's a placeholder for the identity function `(x) -> x` (syntax sugar).
 
 ```lua
@@ -158,6 +159,7 @@ items.filter((item) -> item.checked).map((item) -> item.value)
 ```
 
 This is in addition to its use by other extensions.
+-->
 
 
 ## Globals
