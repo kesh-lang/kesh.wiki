@@ -445,20 +445,20 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Objects are unpacked by key.
+Objects may be unpacked by keys.
 
 ```lua
 [name, age, ...rest]: person
 ```
 
-Any collection may be unpacked by keys with `[ ]`.
+In fact, any collection may be unpacked by keys using `[ ]`.
 
 ```lua
-[length]: [1, 2, 3]
-length  --> #number 3
+[length]: array[joe, ada]
+length  --> #number 2
 ```
 
-Any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `( )`. The rest operator will create an [array](#arrays).
+Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `( )`. The rest operator produces an [array](#arrays), not a tuple.
 
 ```lua
 (first, ...rest): 'Hey'
@@ -466,12 +466,11 @@ first  --> #text "H"
 rest   --> #array [ "e", "y" ]
 ```
 
-Arrays are typically unpacked by index using iteration.
+Arrays are unpacked by index, either explicitly or by iteration.
 
 ```lua
+array[head, ...tail]: [1, 2, 3]
 (head, ...tail): [1, 2, 3]
-head  --> #number 1
-tail  --> #array [ 2, 3 ]
 ```
 
 Collection keys may be renamed with the `as` [rename operator](#rename).
