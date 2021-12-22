@@ -244,7 +244,7 @@ numbers: [1, 2, 3]
 --> #array [ 1, 2, 3 ]
 ```
 
-The above syntax works with literals, but not with names, as they would be interpreted as object fields.
+The above syntax works with literals, but not with names, as they would be interpreted as [object](#objects) fields.
 
 Instead, the more explicit `array[ ]` literal can be used to create an array of [named](#declarations) values.
 
