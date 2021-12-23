@@ -199,7 +199,7 @@ Collections represent various data structures of keyed and indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
-The `[ ]` literal creates a basic [collection](https://gist.github.com/joakim/78c8c3596f3b00cbac8da2eb22257c03) of values that are keyed or implicitly indexed.
+The `[ ]` literal creates a [plain collection](https://gist.github.com/joakim/78c8c3596f3b00cbac8da2eb22257c03) of values that are keyed or implicitly indexed.
 
 ```lua
 keyed:    [answer: 42]          --> #collection [ answer: 42 ]
@@ -255,7 +255,7 @@ people: array[ada, joe]
 -- > #array [ #object [ … ], #object [ … ] ]
 ```
 
-Unlike basic collections and objects, values provided by identifiers will not create keys of those names.
+Unlike plain collections and objects, values provided by identifiers will not create keys of those names.
 
 Arrays inherit all the familiar prototype methods from ECMAScript's `Array`.
 
