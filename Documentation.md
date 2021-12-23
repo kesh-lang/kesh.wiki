@@ -898,7 +898,7 @@ fields(joe, true)
 
 ### `clone`
 
-Creates an exact clone of a collection, including all properties.
+Creates an exact clone of a collection, including its properties and prototype chain.
 
 ```lua
 clone joe
