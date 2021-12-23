@@ -199,7 +199,7 @@ Collections represent data structures of keyed and indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
-The `[ ]` literal creates a basic collection of keyed or implicitly indexed values.
+The `[ ]` literal creates a basic collection of values that are either keyed or implicitly indexed.
 
 ```lua
 keyed:    [answer: 42]          --> #collection [ answer: 42 ]
