@@ -218,7 +218,7 @@ keyed: [answer]  --> #collection [ answer: 42 ]
 
 Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
 
-Collection is also used to represent advanced data structures, such as ECMAScript's [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
+`[ ]` can also represent more advanced data structures, such as ECMAScript's [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
