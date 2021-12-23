@@ -902,6 +902,7 @@ Creates an exact clone of a collection, including all properties.
 
 ```lua
 clone joe
+--> #collection [ name: "Joe", tail: false, talks: true, walks: true ]
 ```
 
 ## Type system
