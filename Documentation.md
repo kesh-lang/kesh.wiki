@@ -208,7 +208,7 @@ keyed:   [answer: 42]  --> #collection [ answer: 42 ]
 indexed: [1, 2, 3]     --> #collection [ 1, 2, 3 ]
 ```
 
-The `[ ]` literal is more commonly used to represent more advanced collection types, such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
+The `[ ]` literal is commonly used to represent more advanced collection types, such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
