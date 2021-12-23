@@ -173,7 +173,7 @@ coordinates: (lat, lon)
 --> #tuple (51.9972, -0.7419)
 ```
 
-A tuple's values are accessed using [dot notation](#field-access)<!--, either by index or by name-->.
+A tuple is 0-indexed. Its values are accessed using [dot notation](#field-access)<!--, either by index or by name-->.
 
 <!--
 ```lua
@@ -201,14 +201,26 @@ Collections represent data structures of keyed and indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
-The `[ ]` literal creates a basic collection of either keyed or indexed values. A basic collection has no prototype methods.
+The `[ ]` literal creates a basic collection of keyed or 0-indexed values.
 
 ```lua
-keyed:   [answer: 42]  --> #collection [ answer: 42 ]
-indexed: [1, 2, 3]     --> #collection [ 1, 2, 3 ]
+keyed:    [answer: 42]          --> #collection [ answer: 42 ]
+indexed:  [1, 2, 3]             --> #collection [ 1, 2, 3 ]
+combined: [1, 2, 3, length: 3]  --> #collection [ 1, 2, 3, length: 3 ]
 ```
 
-It is also used to represent more advanced collection types, such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
+
+If no key is specified and the value is provided by an identifier, that identifier's name will be used as the value's key.
+
+```lua
+answer: 42
+keyed: [answer]  --> #collection [ answer: 42 ]
+```
+
+Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
+
+The `[ ]` literal is also used to represent more advanced collection types, such as ECMAScript's [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
@@ -218,52 +230,33 @@ It is also used to represent more advanced collection types, such as [object](#o
 
 Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object).
 
-Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
-
 ```lua
 ada: object[name: 'Ada', age: 27]
 joe: object[name: 'Joe', age: 27]
-```
-
-If no key is specified and the value is provided by an identifier, that identifier's name is used as the value's key.
-
-```lua
 people: object[ada, joe]
---> #object [ ada: #object [ … ], joe: #object [ … ] ]
 ```
 
-Objects inherit all the familiar prototype methods from ECMAScript's `Object`.
+Objects inherit all its familiar prototype methods.
 
 ```lua
-people.to-string()
+ada.to-string()
 --> #text "[object Object]"
 ```
 
-Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
-
-As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and [functions](#functions) are (also) objects.
+As in ECMAScript, [primitive values](#primitive-data-types) are automatically [boxed](https://en.wikipedia.org/wiki/Object_type_(object-oriented_programming)#Autoboxing) as objects when needed, and even [functions](#functions) are (also) objects.
 
 #### Arrays
 
 Arrays are equivalent to ECMAScript's [Array](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array).
 
-As in ECMAScript, an array is a collection whose values are implicitly assigned 0-indexed numeric keys.
-
-<!--
-```lua
-numbers: array[1, 2, 3]
--- > #array [ 1, 2, 3 ]
-```
-
-The above syntax works with literals, but not with names, as they would be interpreted as [object](#objects) fields.
-
-To create an array from [names](#declarations), the more explicit `array[ ]` literal can be used.
--->
+As in ECMAScript, an array is an object whose values are implicitly assigned 0-indexed numeric keys.
 
 ```lua
 people: array[ada, joe]
 -- > #array [ #object [ … ], #object [ … ] ]
 ```
+
+Unlike basic collections and objects, values provided by identifiers will not create keys of those names.
 
 Arrays inherit all the familiar prototype methods from ECMAScript's `Array`.
 
