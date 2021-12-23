@@ -199,7 +199,7 @@ Collections represent a number of data structures with keyed and indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
-The `[ ]` literal creates a [plain collection](https://gist.github.com/joakim/78c8c3596f3b00cbac8da2eb22257c03) of values that are keyed or implicitly indexed.
+The `[ ]` literal creates a [plain collection](https://gist.github.com/joakim/78c8c3596f3b00cbac8da2eb22257c03) of values that are either keyed or implicitly indexed.
 
 ```lua
 keyed:    [answer: 42]          --> #collection [ answer: 42 ]
