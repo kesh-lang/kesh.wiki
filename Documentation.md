@@ -138,7 +138,7 @@ Symbols may be used as [hidden fields](#hidden-fields) of collections.
 
 ## Composite data types
 
-There are two composite data types:
+There are two fundamental composite data types:
 
 - [Tuples](#tuples)
 - [Collections](#collections)
