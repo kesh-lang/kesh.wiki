@@ -64,8 +64,7 @@ answer:
     b: 22
     a + b
 
-answer
---> #number 42
+answer  --> #number 42
 ```
 
 ## Primitive data types
