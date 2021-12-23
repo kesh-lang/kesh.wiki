@@ -896,6 +896,14 @@ fields(joe, true)
 --> #array [ ("name", "Joe"), ("tail", false), ("talks", true), ("walks", true) ]
 ```
 
+### `clone`
+
+Creates an exact clone of a collection, including all properties.
+
+```lua
+clone joe
+```
+
 ## Type system
 
 **kesh** builds on TypeScript's gradual and structural type system, with certain differences.
