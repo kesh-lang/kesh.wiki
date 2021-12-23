@@ -197,22 +197,18 @@ Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](
 
 ### Collections
 
-Collections represent more advanced data structures of keyed and indexed values.
-
-```lua
-[ …values… ]
-```
+Collections represent data structures of keyed and indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
-The default collection is a bare collection of either keyed or indexed values. A bare collection has no prototype.
+The `[ ]` literal creates a basic collection of either keyed or indexed values. A basic collection has no prototype methods.
 
 ```lua
 keyed:   [answer: 42]  --> #collection [ answer: 42 ]
 indexed: [1, 2, 3]     --> #collection [ 1, 2, 3 ]
 ```
 
-The `[ ]` literal is more often used to represent <!--other-->specific collection types<!--,--> such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
+The `[ ]` literal is more commonly used to represent more advanced collection types, such as [object](#objects), [array](#arrays), [set, map and more](#other-collection-types).
 
 <!--Unlike tuple values, individual collection values must be _either_ associative or linear. Collections are reference types.-->
 
@@ -234,6 +230,13 @@ If no key is specified and the value is provided by an identifier, that identifi
 ```lua
 people: object[ada, joe]
 --> #object [ ada: #object [ … ], joe: #object [ … ] ]
+```
+
+Objects inherit all the familiar prototype methods from ECMAScript's `Object`.
+
+```lua
+people.to-string()
+--> #text "[object Object]"
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
@@ -262,7 +265,7 @@ people: array[ada, joe]
 -- > #array [ #object [ … ], #object [ … ] ]
 ```
 
-Array collections have all the familiar prototype methods from ECMAScript's `Array`.
+Arrays inherit all the familiar prototype methods from ECMAScript's `Array`.
 
 ```lua
 people.index-of ada
@@ -291,7 +294,7 @@ As a prototype-based language, inheritance is achieved by [delegation](https://e
 Delegation is done by applying an existing collection to a collection literal, just like [function application](#application).
 
 ```lua
-primate: object [
+primate: [
     tail: true
 ]
 
@@ -304,7 +307,7 @@ human: primate [  -- delegation
 joe: human [  -- delegation
     name: 'Joe'
 ]
---> #object [ name: "Joe", tail: false, talks: true, walks: true ]
+--> #collection [ name: "Joe", tail: false, talks: true, walks: true ]
 ```
 
 Conceptually, a collection is (also) a function returning a copy of the provided collection with itself applied as prototype.
@@ -319,20 +322,20 @@ It also avoids the problematic [`this`](#methods).
 
 ```lua
 new-person: (options) ->
-    [name]: options          -- private field (unpacked from options)
-    a-human: human(options)  -- private field (composition)
+    [name]: options           -- private field (unpacked from options)
+    human: new-human options  -- private field (composition)
     
     say: (words) ->
-        a-human.speak("{ name } says: { words }")  -- no this
+        human.speak("{ name } says: { words }")  -- no this needed
     
-    object[name, say]  -- public fields returned from function
+    [name, say]  -- public fields returned from function
 
 joe: new-person [
     name: 'Joe'
 ]
 
 joe
---> #object [ name: "Joe", say: (words) -> { … } ]
+--> #collection [ name: "Joe", say: (words) -> { … } ]
 
 joe.say("Hi!")
 --> #text "Joe says: Hi!"
@@ -345,7 +348,7 @@ Another alternative is [concatenation](https://en.wikipedia.org/wiki/Prototype-b
 This is achieved by using the [spread operator](#spread-and-rest) to copy all enumerable fields from an existing collection.
 
 ```lua
-joe: object[
+joe: [
     primate...
     human...
     name: 'Joe'
@@ -357,11 +360,11 @@ joe: object[
 Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
-joe-2: object[joe..., name: 'Joey']
+joe-changed: object[joe..., name: 'Joey']
 ```
 
 ```lua
-people-2: array[people..., jane]
+people-changed: array[people..., jane]
 ```
 
 #### Hidden fields
@@ -445,7 +448,7 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Objects may be unpacked by keys.
+Objects can be unpacked by keys.
 
 ```lua
 [name, age, ...rest]: person
@@ -466,10 +469,9 @@ first  --> #text "H"
 rest   --> #array [ "e", "y" ]
 ```
 
-Arrays are unpacked by index, either explicitly or by iteration.
+Arrays are unpacked by index by using iteration.
 
 ```lua
-array[head, ...tail]: array[1, 2, 3]
 (head, ...tail): array[1, 2, 3]
 ```
 
@@ -524,7 +526,7 @@ sum numbers
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: object[name: 'Joe', friend: true]
+joe: [name: 'Joe', friend: true]
 
 greet joe  -- equivalent to: greet(joe)
 --> #text "Hey, Joe!"
@@ -841,11 +843,18 @@ verify: (x) -> x = 42
 
 ### `keys`
 
-Returns an array of a collection's keys as `#text`.
+Returns an array of a collection's own enumerable keys as `#text`.
 
 ```lua
-keys ada
---> #array [ 'name', 'age' ]
+keys joe
+--> #array [ 'name' ]
+```
+
+If the second argument is `true`, it also returns any inherited enumerable keys.
+
+```lua
+keys(joe, true)
+--> #array [ 'name', 'tail', 'talks', 'walks' ]
 ```
 
 When used in a type context, it is equivalent to TypeScript's [`keyof`](https://www.typescriptlang.org/docs/handbook/2/keyof-types.html) operator.
@@ -857,20 +866,34 @@ When used in a type context, it is equivalent to TypeScript's [`keyof`](https://
 
 ### `values`
 
-Returns a collection's values as an array.
+Returns a collection's own enumerable values as an array.
 
 ```lua
-values ada
---> #array [ "Ada", 27 ]
+values joe
+--> #array [ "Joe" ]
+```
+
+If the second argument is `true`, it also returns any inherited enumerable values.
+
+```lua
+values(joe, true)
+--> #array [ "Joe", false, true, true ]
 ```
 
 ### `fields`
 
-Returns a collection's fields as an array of `(key, value)` tuples.
+Returns a collection's own enumerable fields as an array of `(key, value)` tuples.
 
 ```lua
-fields ada
---> #array [ ("name", "Ada"), ("age", 27) ]
+fields joe
+--> #array [ ("name", "Joe") ]
+```
+
+If the second argument is `true`, it also returns any inherited enumerable fields.
+
+```lua
+fields(joe, true)
+--> #array [ ("name", "Joe"), ("tail", false), ("talks", true), ("walks", true) ]
 ```
 
 ## Type system
