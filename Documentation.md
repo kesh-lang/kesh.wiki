@@ -169,8 +169,7 @@ coordinates: (lat, lon: -0.7419)
 ```lua
 lat: 51.9972
 lon: -0.7419
-coordinates: (lat, lon)
---> #tuple (51.9972, -0.7419)
+coordinates: (lat, lon)  --> #tuple (51.9972, -0.7419)
 ```
 
 A tuple is 0-indexed. Its values are accessed using [dot notation](#field-access)<!--, either by index or by name-->.
