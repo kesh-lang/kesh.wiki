@@ -231,6 +231,7 @@ Objects are equivalent to ECMAScript's [Object](https://developer.mozilla.org/en
 ```lua
 ada: object[name: 'Ada', age: 27]
 joe: object[name: 'Joe', age: 27]
+
 people: object[ada, joe]
 ```
 
