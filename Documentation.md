@@ -461,7 +461,7 @@ first  --> #text "H"
 rest   --> #array [ "e", "y" ]
 ```
 
-Arrays are unpacked by index by using iteration.
+Arrays are unpacked by iteration (that is, by index).
 
 ```lua
 <head, ...tail>: [1, 2, 3]
