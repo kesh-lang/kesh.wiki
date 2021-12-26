@@ -459,7 +459,7 @@ Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScrip
 <first, ...rest>: 'Hey'
 ```
 
-Arrays are unpacked by iteration (that is, by index).
+Arrays can be unpacked by iteration (that is, by index).
 
 ```lua
 <head, ...tail>: [1, 2, 3]
