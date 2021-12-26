@@ -457,8 +457,6 @@ Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScrip
 
 ```lua
 <first, ...rest>: 'Hey'
-first  --> #text "H"
-rest   --> #array [ "e", "y" ]
 ```
 
 Arrays are unpacked by iteration (that is, by index).
