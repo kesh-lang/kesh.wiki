@@ -352,7 +352,7 @@ joe: [
 Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
-joe-changed: object[joe..., name: 'Joey']
+joe-changed: [joe..., name: 'Joey']
 ```
 
 ```lua
