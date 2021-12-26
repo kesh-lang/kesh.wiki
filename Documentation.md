@@ -970,13 +970,17 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 
 ### Type annotation
 
-Types may be assigned to names before a value is assigned.
+The type of a name may be declared before a value is assigned.
 
 ```lua
 name: #text
+
 -- …
+
 name: 'Ada'
 ```
+
+As in TypeScript, the name cannot be used before it has been assigned a value.
 
 ### Type assertion
 
