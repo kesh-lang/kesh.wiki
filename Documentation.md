@@ -440,7 +440,7 @@ Tuples are unpacked by index.
 (name, age): ('Joe', 27)
 ```
 
-Objects can be unpacked by keys.
+Objects are typically unpacked by keys.
 
 ```lua
 [name, age, ...rest]: person
@@ -459,7 +459,7 @@ Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScrip
 <first, ...rest>: 'Hey'
 ```
 
-Arrays can be unpacked by iteration (that is, by index).
+Arrays are typically unpacked by iteration (that is, by index).
 
 ```lua
 <head, ...tail>: [1, 2, 3]
