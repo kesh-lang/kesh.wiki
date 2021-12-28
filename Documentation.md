@@ -302,7 +302,7 @@ joe: human [  -- delegation
 --> #collection [ name: "Joe", tail: false, talks: true, walks: true ]
 ```
 
-Conceptually, a collection is (also) a function taking a collection and returning a copy with itself applied as prototype.
+Conceptually, a collection is (also) a function taking a collection, returning a copy of it with itself applied as prototype.
 
 #### Composition
 
