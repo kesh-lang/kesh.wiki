@@ -248,38 +248,38 @@ The `loop` directive enables imperative loop statements with support for `break`
 loop
     await client.listen()
 
--- repeat a block x times using a range (iterable)
-loop 1..3
+-- repeat a block x times
+loop 3
     print "hey"
 
 -- loop over an iterable's elements
-loop 1..10 as number
+loop each 1..10 as number
     if number mod 3 = 0 then continue
     print number
 
 -- loop over a collection's own enumerable fields
-loop fields person as (key, value)
-    print(key, value)
+loop each score as (player, points)
+    print("{ player.name }: { points } points")
 
 -- traditional while loop
-while everything = 'ok'
+loop while everything = 'ok'
     print "It's all good"
 
--- nontraditional until loop
-until done
+-- untraditional until loop
+loop until done
     -- todo: process something
     if nothing-to-do then set done: true
 
 -- traditional for loop
-for { let i: 0, i < 9, increment i }
+loop for { let i: 0, i < 9, increment i }
     print i
 ```
 
-The `loop` statement [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols).
+The `each` loop [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols).
 
-The `while` and `until` statements loop on the basis of a predicate.
+The `while` and `until` loops loop on the basis of a predicate.
 
-The `for` statement is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to specify iteration parameters.
+The `for` loop is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to specify iteration parameters.
 
 Loops are statements, not expressions, and don't return a value. However, they can be named, making it possible to `break` or `continue` a specific loop by name. Yes, this happens to be identical to ECMAScript's [`label`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label) statement.
 
