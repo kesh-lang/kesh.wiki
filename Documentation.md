@@ -453,7 +453,7 @@ In fact, any collection may be unpacked by keys using `[ ]`.
 length  --> #number 2
 ```
 
-Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `< >`. The rest operator produces an [array](#arrays), not a tuple.
+Similarly, any [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) collection may be unpacked by iteration using `< >`. The rest operator always produces an [array](#arrays).
 
 ```lua
 <first, ...rest>: 'Hey'
