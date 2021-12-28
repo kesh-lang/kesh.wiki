@@ -612,7 +612,7 @@ invincible: (collection) ->
     collection [name: 'invincible']         -- delegation
 
 favorite-color: (color) -> (collection) ->  -- currying
-    object[collection..., color]            -- concatentation
+    [collection..., color]                  -- concatentation
 
 logged: (function) => (...arguments) ->     -- variadic parameters with the rest operator
     -- todo: perform logging
