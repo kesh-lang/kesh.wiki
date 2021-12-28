@@ -273,7 +273,7 @@ players: set[]
 players.add ada
 players.add joe
 
-points: map[
+score: map[
     (ada, 22)
     (joe, 20)  -- (key, value) where the key can be of any type
 ]
