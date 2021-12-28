@@ -281,7 +281,7 @@ points: map[
 
 #### Delegation
 
-As a prototype-based language, inheritance is achieved by [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
+As a prototype-based language, inheritance is achieved with [delegation](https://en.wikipedia.org/wiki/Delegation_(object-oriented_programming)) (single, [differential](https://en.wikipedia.org/wiki/Differential_inheritance) inheritance).
 
 Delegation is done by applying an existing collection to a collection literal, just like [function application](#application).
 
@@ -318,7 +318,7 @@ new-person: (options) ->
     human: new-human options  -- private field (composition)
     
     say: (words) ->
-        human.speak("{ name } says: { words }")  -- no this needed
+        human.speak("{ name } says: { words }")  -- no "this" needed
     
     [name, say]  -- public fields returned from function
 
