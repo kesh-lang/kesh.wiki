@@ -103,13 +103,13 @@ decrement count
 
 ## Functional programming
 
-The `fp` directive enables operators that facilitate functional programming.
+The `fp` directive enables [compose](#compose-operators) and [pipe](#pipe-operator) operators, and imports all functions from [`rambda`](https://github.com/selfrefactor/rambda) into the module scope.
 
 ```lua
 #kesh 2021 + fp
 ```
 
-### Composition operators
+### Compose operators
 
 ```lua
 square >> negate >> print  -- forward function composition
