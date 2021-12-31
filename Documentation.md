@@ -492,9 +492,9 @@ sum: (a, b) -> a + b
 ```
 
 ```lua
-greet: [name, friend ? false] ->
-    greeting: 'Hey' if friend else 'Hello'
-    "{ greeting }, { name }!"
+greet: [name, age] ->
+    name: name if age > 12 else 'kid'
+    "Hey, { name }!"
 ```
 
 ### Application
@@ -518,7 +518,7 @@ sum numbers
 Because a 1-tuple is equivalent to its value, a function may be applied to a single value without the use of parens.
 
 ```lua
-joe: [name: 'Joe', friend: true]
+joe: [name: 'Joe', age: 27]
 
 greet joe  -- equivalent to: greet(joe)
 --> #text "Hey, Joe!"
