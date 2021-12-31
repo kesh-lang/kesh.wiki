@@ -111,21 +111,23 @@ The `fp` directive enables [compose](#compose-operators) and [pipe](#pipe-operat
 
 ### Compose operators
 
+The forward `>>` and backward `<<` composition operators compose [unary functions](https://en.wikipedia.org/wiki/Unary_function).
+
 ```lua
-square >> negate >> print  -- forward function composition
-print << negate << square  -- backward function composition
+square >> negate >> print  -- forward composition
+print << negate << square  -- backward composition
 ```
 
 ### Pipe operator
 
 The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
 
-The `_` placeholder may be used to place the piped value within the expression.
+The `_` placeholder is used to place the piped value within the expression.
 
 ```lua
-answer: 20
-    |> sum(_, 20)
-    |> _ + 2
+answer: [1, 2, 3, 4]
+    |> sum _          -- function application
+    |> _ * 4 + 2      -- inline expression
 --> #number 42
 ```
 
