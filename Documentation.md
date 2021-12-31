@@ -530,6 +530,8 @@ Function application is right associative.
 print greet joe  -- equivalent to: print(greet(joe))
 ```
 
+Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting). A function cannot be used before it is defined, logically enough.
+
 #### Of tuples
 
 To have a tuple be received _as a tuple_ instead of unpacked as values, the aptly named `.tuply` method can be used.
@@ -538,8 +540,6 @@ To have a tuple be received _as a tuple_ instead of unpacked as values, the aptl
 print (1, 2, 3)        --> #text "1 2 3"
 print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 ```
-
-Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting), you cannot use a function before it is defined, logically enough.
 
 ### Multiple return values
 
