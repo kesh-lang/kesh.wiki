@@ -1,5 +1,14 @@
 **kesh** is what JavaScript (Mocha) might have looked like if it was designed today, without its historical baggage.
 
+```lua
+import [features]: 'javascript'
+import [type-system]: 'typescript'
+
+good-parts: features.filter (part) -> part.good
+
+kesh: essence(good-parts) + type-system + extensions
+```
+
 <sub>Note: This is a work in progress. Nothing is written in stone.</sub>
 
 ## Values
