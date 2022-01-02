@@ -209,32 +209,20 @@ print "Hey!"
 ```
 
 
-## Ranges
-
-The `range` directive enables numeric ranges using the `..` operator.
-
-```lua
-#kesh 2021 + range
-
-inclusive: 1..10
-exclusive: 1..<10
-```
-
-
 ## Pattern matching
 
 The `match` directive enables pattern matching using the `match` keyword and `_` placeholder.
 
 ```lua
-#kesh 2021 + match + range
+#kesh 2021 + match
 
 stage: match person.age
     0          -> 'infant'
     1 | 2      -> 'toddler'
-    3 .. <18   -> 'kid'
-    18 .. <60  -> 'adult'
-    60 .. <123 -> 'senior'
-    123 .. Infinity -> 'kurzweil'
+    <3..18>    -> 'kid'
+    <18..60>   -> 'adult'
+    <60..123>  -> 'senior'
+    <123..>    -> 'kurzweil'
     _          -> 'invalid'
 ```
 
@@ -244,7 +232,7 @@ stage: match person.age
 The `loop` directive enables imperative loop statements with support for `break` and `continue` statements.
 
 ```lua
-#kesh 2021 + loop + async + range + mutation
+#kesh 2021 + loop + async + mutation
 
 -- infinite loop
 loop
@@ -255,7 +243,7 @@ loop 3
     print "hey"
 
 -- loop over an iterable's elements
-loop each 1..10 as number
+loop each <1..10> as number
     if number mod 3 = 0 then continue
     print number
 
@@ -446,12 +434,12 @@ sqrt-int: (x) ->
 The `defer` directive enables the `defer` statement, similar to that of [Go](https://tour.golang.org/flowcontrol/12).
 
 ```lua
-#kesh 2021 + defer + loop + range
+#kesh 2021 + defer + loop
 
 count: () ->
     print 'counting'
     
-    loop 1..3 as number
+    loop <1..3> as number
         defer print number
     
     print 'done'
@@ -515,7 +503,6 @@ Some candidates for inclusion:
 - [`globals`](#globals)
 - [`return`](#return)
 - [`async`](#async)
-- [`range`](#ranges)
 - [`loop`](#imperative-loops)
 - [`generator`](#generators)
 - [`with`](#with)
