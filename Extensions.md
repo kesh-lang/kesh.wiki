@@ -219,10 +219,10 @@ The `match` directive enables pattern matching using the `match` keyword and `_`
 stage: match person.age
     0          -> 'infant'
     1 | 2      -> 'toddler'
-    <3..18>    -> 'kid'
-    <18..60>   -> 'adult'
+    <3..17>    -> 'kid'
+    <18..59>   -> 'adult'
     <60..123>  -> 'senior'
-    <123..>    -> 'kurzweil'
+    <124..>    -> 'kurzweil'
     _          -> 'invalid'
 ```
 
