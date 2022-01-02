@@ -786,14 +786,14 @@ When wrapped in a collection literal, it creates a collection having those value
 
 ```lua
 numbers: [1..3]
-characters: set[a..f]
+characters: set['a'..'f']
 ```
 
 When wrapped in an iterable literal, it creates an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) producing those values. An iterable can be infinite.
 
 ```lua
 infinite-numbers: <1..>
-alphabet: <a..z>
+alphabet: <'a'..'z'>
 ```
 
 ### Introspection
