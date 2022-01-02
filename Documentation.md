@@ -785,7 +785,7 @@ The range operator `..` creates an inclusive range of numbers or characters.
 When wrapped in a collection literal, it creates a collection having those values.
 
 ```lua
-numbers: [1..3]
+numbers: [0..9]
 characters: set['a'..'f']
 ```
 
