@@ -787,9 +787,9 @@ When wrapped in a collection `[ ]`, it creates a collection having those values.
 ```lua
 numbers: [1..3]
 characters: set[a..f]
-``
+```
 
-When wrapped in an iterable `< >`, it creates an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol) producing those values. An iterable can be infinite.
+When wrapped in an iterable `< >`, it creates an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) producing those values. An iterable can be infinite.
 
 ```lua
 infinite-numbers: <1..>
