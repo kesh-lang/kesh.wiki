@@ -778,6 +778,24 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 - `rem` for [remainder](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Remainder) (truncated division, same sign as dividend)
 - `pow` for [exponentiation](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/Exponentiation)
 
+### Range
+
+The range operator `..` creates an inclusive range of numbers or characters.
+
+When wrapped in a collection `[ ]`, it creates a collection having those values.
+
+```lua
+numbers: [1..3]
+characters: set[a..f]
+``
+
+When wrapped in an iterable `< >`, it creates an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols#the_iterable_protocol) producing those values. An iterable can be infinite.
+
+```lua
+infinite-numbers: <1..>
+alphabet: <a..z>
+```
+
 ### Introspection
 
 `inherits` tests whether collection A has collection B somewhere in its [prototype chain](#delegation).
