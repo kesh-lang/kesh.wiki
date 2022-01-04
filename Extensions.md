@@ -217,13 +217,13 @@ The `match` directive enables pattern matching using the `match` keyword and `_`
 #kesh 2021 + match
 
 stage: match person.age
-    0          -> 'infant'
-    1 | 2      -> 'toddler'
-    <3..17>    -> 'kid'
-    <18..59>   -> 'adult'
-    <60..123>  -> 'senior'
-    <124..>    -> 'kurzweil'
-    _          -> 'invalid'
+    0        -> 'infant'
+    1 | 2    -> 'toddler'
+    3..17    -> 'kid'
+    18..59   -> 'adult'
+    60..123  -> 'senior'
+    124..    -> 'kurzweil'
+    _        -> 'invalid'
 ```
 
 
@@ -243,7 +243,7 @@ loop 3
     print "hey"
 
 -- loop over an iterable's elements
-loop each <1..10> as number
+loop each 1..10 as number
     if number mod 3 = 0 then continue
     print number
 
@@ -439,7 +439,7 @@ The `defer` directive enables the `defer` statement, similar to that of [Go](htt
 count: () ->
     print 'counting'
     
-    loop <1..3> as number
+    loop 1..3 as number
         defer print number
     
     print 'done'
