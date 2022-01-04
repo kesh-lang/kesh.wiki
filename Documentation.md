@@ -780,20 +780,19 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 
 ### Range
 
-The range operator `..` creates an inclusive range of numbers or characters.
+The range operator `..` creates an inclusive range of numbers or characters. A numeric iterable can be infinite.
+
+```lua
+infinite: 1..
+numbers: 1..7
+letters: 'a'..'z'
+```
 
 When wrapped in a collection literal, it creates a collection having those values.
 
 ```lua
 numbers: [0..9]
 characters: set['a'..'f']
-```
-
-When wrapped in an iterable literal, it creates an [iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) producing those values. A numeric iterable can be infinite.
-
-```lua
-infinite-numbers: <1..>
-alphabet: <'a'..'z'>
 ```
 
 ### Introspection
