@@ -243,12 +243,12 @@ loop 3
     print "hey"
 
 -- loop over an iterable's elements
-loop each 1..10 as number
+loop 1..10 as number
     if number mod 3 = 0 then continue
     print number
 
 -- loop over a collection's own enumerable fields
-loop each score as (player, points)
+loop score as (player, points)
     print("{ player.name }: { points } points")
 
 -- traditional while loop
@@ -265,11 +265,11 @@ loop for { let i: 0, i < 9, increment i }
     print i
 ```
 
-The `each` loop [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols).
+`loop` [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) by default.
 
-The `while` and `until` loops loop on the basis of a predicate.
+`loop while` and `loop until` loops on the basis of a predicate.
 
-The `for` loop is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to specify iteration parameters.
+`loop for` is equivalent to ECMAScript's [`for`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/for) loop, except using a block to specify iteration parameters.
 
 Loops are statements, not expressions, and don't return a value. However, they can be named, making it possible to `break` or `continue` a specific loop by name. Yes, this happens to be identical to ECMAScript's [`label`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/label) statement.
 
