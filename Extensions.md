@@ -70,6 +70,14 @@ set joe.[name, age]: [ name: 'Joey', age: 28 ]
 set joe.(name, age): ['Joey', 28]
 ```
 
+Unpacking can also redefine using all of another object's enumerable fields in one go using the [spread/rest operator](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest) `...`.
+
+```lua
+set joe.[...]: [ name: 'Joey', age: 28 ]
+```
+
+This is equivalent to ECMAScript's [`Object.assign`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object/assign).
+
 ### Augmented assignment
 
 Within a `set`'s expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
