@@ -265,7 +265,7 @@ loop for { let i: 0, i < 9, increment i }
     print i
 ```
 
-`loop` [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) by default.
+`loop` [iterates an iterable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Iteration_protocols) or a `#number` by default.
 
 `loop while` and `loop until` loops on the basis of a predicate.
 
