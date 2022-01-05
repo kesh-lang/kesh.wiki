@@ -70,7 +70,7 @@ set joe.[name, age]: [ name: 'Joey', age: 28 ]
 set joe.(name, age): ['Joey', 28]
 ```
 
-Unpacking can also redefine using all of another object's enumerable fields in one go using the [spread/rest operator](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest) `...`.
+It's also possible to unpack all of another object's enumerable fields with the [spread/rest operator](https://github.com/kesh-lang/kesh/wiki/Documentation#spread-and-rest) `...`.
 
 ```lua
 set joe.[...]: [ name: 'Joey', age: 28 ]
