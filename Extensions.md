@@ -308,21 +308,21 @@ outer: loop {
 
 ## Generators
 
-The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [side-effecting](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions) [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) using the `yield` keyword.
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [side-effecting](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions) [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) producing values with the `yield` keyword.
 
 ```lua
 #kesh 2021 + generator + loop + mutation
 
-id-maker: () *=>
+id-maker: gen () *=>
     let index: 0
     loop
         yield index
         increment index
 
-gen: id-maker()
-gen.next().value  --> 0
-gen.next().value  --> 1
-gen.next().value  --> 2
+generator: id-maker()
+generator.next().value  --> 0
+generator.next().value  --> 1
+generator.next().value  --> 2
 ```
 
 The `yield-from` keyword delegates to another generator or iterable, equivalent to ECMAScript's [`yield*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield*).
@@ -330,8 +330,8 @@ The `yield-from` keyword delegates to another generator or iterable, equivalent 
 ```lua
 func-1: () *=> yield 42
 func-2: () *=> yield-from func-1()
-iterator: func-2()
-iterator.next().value  --> 42
+generator: func-2()
+generator.next().value  --> 42
 ```
 
 
@@ -344,7 +344,7 @@ This is useful in a number of scenarios. A common one is to ensure that a resour
 ```lua
 #kesh 2021 + with
 
-open: async (path) *=>
+open: async gen (path) *=>  -- async generator function
     file: await fs.open(path)
     print "file opened"
 
