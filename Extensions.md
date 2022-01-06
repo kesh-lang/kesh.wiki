@@ -308,7 +308,7 @@ outer: loop {
 
 ## Generators
 
-The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [side-effecting](https://github.com/kesh-lang/kesh/wiki/Documentation#side-effecting-functions) [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) producing values with the `yield` keyword.
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) producing values with the `yield` keyword.
 
 ```lua
 #kesh 2021 + generator + loop + mutation
