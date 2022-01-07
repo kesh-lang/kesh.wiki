@@ -469,7 +469,7 @@ The `order` directive enables explicit [order of operations](https://en.wikipedi
 
 It activates a source code formatter that enforces order of operations by inserting parens, respecting any existing groups.
 
-This improves readability by removing ambiguity.
+This improves readability by removing ambiguity when order of operations is expected.
 
 ```lua
 #kesh 2021 + order
