@@ -780,12 +780,13 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 
 ### Range
 
-The range operator `..` creates an inclusive range of numbers or characters. A numeric iterable can be infinite.
+The range operator `..` creates an inclusive or infinite range of numbers or characters.
 
 ```lua
-infinite: 1..
 numbers: 1..7
 letters: 'a'..'z'
+infinite-numbers: 1..
+infinite-unicode-characters: 'À'..
 ```
 
 When wrapped in a collection literal, it creates a collection having those values.
