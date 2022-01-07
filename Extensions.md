@@ -80,7 +80,7 @@ This is equivalent to ECMAScript's [`Object.assign`](https://developer.mozilla.o
 
 ### Augmented assignment
 
-Within a `set`'s expression, `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
+Within a `set`'s expression, the placeholder operator `_` refers to the name's existing value, enabling [augmented assignment](https://en.wikipedia.org/wiki/Augmented_assignment).
 
 ```lua
 let count: 0
@@ -221,7 +221,7 @@ print "Hey!"
 
 ## Pattern matching
 
-The `match` directive enables pattern matching using the `match` keyword and `_` placeholder.
+The `match` directive enables pattern matching using the `match` keyword.
 
 ```lua
 #kesh 2021 + match
@@ -233,7 +233,7 @@ stage: match person.age
     18..59   -> 'adult'
     60..123  -> 'senior'
     124..    -> 'kurzweil'
-    _        -> 'invalid'
+    #any     -> 'invalid'
 ```
 
 
