@@ -785,6 +785,9 @@ The range operator `..` creates an inclusive or infinite range of numbers or cha
 ```lua
 numbers: 1..7
 letters: 'a'..'z'
+```
+
+```lua
 infinite-numbers: 1..
 infinite-unicode-characters: 'À'..
 ```
