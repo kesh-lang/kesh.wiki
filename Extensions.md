@@ -130,14 +130,16 @@ print << negate << square  -- backward composition
 
 The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
 
-The `_` placeholder is used to place the piped value within the expression.
+The `^` placeholder is used to place the piped value within the expression.
 
 ```lua
 answer: [1, 2, 3, 4]
-    |> sum _          -- function application
-    |> _ * 4 + 2      -- inline expression
+    |> sum ^          -- function application
+    |> ^ * 4 + 2      -- inline expression
 --> #number 42
 ```
+
+Pipes implement the [smart mix](https://github.com/tc39/proposal-pipeline-operator/wiki#proposal-4-smart-mix) TC39 proposal.
 
 Piping into a composed function:
 
