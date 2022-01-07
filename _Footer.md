@@ -1,0 +1,2 @@
+This programming language only exists as a design. I'm unlikely to ever get the chance to write a compiler for it.  
+Feel free to steal any parts of it that you like. Ideas are better stolen than forgotten. (They're not my ideas anyway.)
