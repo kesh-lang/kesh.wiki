@@ -21,7 +21,7 @@ Everything is an expression, except for declarations.
 
 ## Declarations
 
-Values may be [named](https://github.com/kesh-lang/na#names) using the `:` operator.
+Values may be [named](https://github.com/kesh-lang/na#names) with `:`.
 
 ```lua
 answer: 42
