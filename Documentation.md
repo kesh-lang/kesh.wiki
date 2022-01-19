@@ -216,7 +216,7 @@ indexed:  [1, 2, 3]             --> #collection [ 1, 2, 3 ]
 combined: [1, 2, 3, length: 3]  --> #collection [ 1, 2, 3, length: 3 ]
 ```
 
-Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`s](https://github.com/kesh-lang/na#number), [`#text`s](#text) or [`#symbol`s](#symbol). Its values may be of any type.
+Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`](https://github.com/kesh-lang/na#number)s, [`#text`](#text)s or [`#symbol`](#symbol)s. Its values may be of any type.
 
 If no key is specified and the value is provided by an identifier, that identifier's name will be used as the value's key.
 
