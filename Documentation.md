@@ -204,7 +204,7 @@ Due to the underlying ECMAScript runtime, tuples are reference types. [Ideally](
 
 ### Collections
 
-Collections represent various data structures with keyed and indexed values.
+Collections represent various data structures with keyed/indexed values.
 
 <!-- The default type of collection is [object](#objects). -->
 
