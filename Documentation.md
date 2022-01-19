@@ -407,7 +407,7 @@ person: object[
 
 ### Field access
 
-A tuple or collection's values may be accessed using dot notation.
+A tuple or collection's values may be accessed using the `.` operator.
 
 ```lua
 people.0  -- number
