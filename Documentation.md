@@ -91,13 +91,13 @@ Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_
 
 ### Text
 
-Single-quoted text literals produce verbatim text values. `''` within a verbatim text produces a `'`.
+Single-quoted text literals produce verbatim text values.
 
 Double-quoted text literals support escape sequences and [interpolation](#interpolation).
 
 ```lua
-single: 'it''s a "verbatim" text'
-double: "it's an \"escaped\" text"
+single: 'a "verbatim" text'
+double: "an \"escaped\" text"
 ```
 
 #### Interpolation
