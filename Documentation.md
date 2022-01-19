@@ -841,7 +841,7 @@ ada has 'name'   -- object
 
 ### `print`
 
-An alias for the active runtime's textual output function. Usually, this is `console.log`.
+An alias for the active runtime's output function. Usually, this is `console.log`.
 
 A simple [Hello World](https://en.wikipedia.org/wiki/%22Hello,_World!%22_program) program is therefore:
 
