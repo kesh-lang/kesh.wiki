@@ -925,15 +925,15 @@ fields(joe, true)
 Creates a shallow copy of a collection.
 
 ```lua
-joe-2: copy joe
+joe2: copy joe
 ```
 
 If the second argument is `true`, it retains the prototype chain.
 
 ```lua
-joe-2: copy(joe, true)
+joe2: copy(joe, true)
 
-joe-2 is-a human
+joe2 is-a human
 --> #logic true
 ```
 
@@ -942,15 +942,15 @@ joe-2 is-a human
 Creates a [structured clone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone) of a collection (a deep copy).
 
 ```lua
-joe-2: clone joe
+joe2: clone joe
 ```
 
 If the second argument is `true`, it also copies the prototype chain.
 
 ```lua
-joe-2: clone(joe, true)
+joe2: clone(joe, true)
 
-joe-2 is-a human
+joe2 is-a human
 --> #logic true
 ```
 
