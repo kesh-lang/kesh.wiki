@@ -920,13 +920,38 @@ fields(joe, true)
 --> #array [ ("name", "Joe"), ("tail", false), ("talks", true), ("walks", true) ]
 ```
 
-### `clone`
+### `copy`
 
-Creates an exact clone of a collection, including its properties and prototype chain.
+Creates a shallow copy of a collection.
 
 ```lua
-clone joe
---> #collection [ name: "Joe", tail: false, talks: true, walks: true ]
+joe-2: copy joe
+```
+
+If the second argument is `true`, it retains the prototype chain.
+
+```lua
+joe-2: copy(joe, true)
+
+joe-2 is-a human
+--> #logic true
+```
+
+### `clone`
+
+Creates a [structured clone](https://developer.mozilla.org/en-US/docs/Web/API/structuredClone) of a collection (a deep copy).
+
+```lua
+joe-2: clone joe
+```
+
+If the second argument is `true`, it also copies the prototype chain.
+
+```lua
+joe-2: clone(joe, true)
+
+joe-2 is-a human
+--> #logic true
 ```
 
 ## Type system
