@@ -5,7 +5,7 @@ These are some possible [extensions](https://github.com/kesh-lang/kesh/wiki/Docu
 The `mutation` directive allows block names to be redefined and collections to be mutated.
 
 ```lua
-#kesh 2021 + mutation
+kesh 2021 + mutation
 ```
 
 ### Block names
@@ -114,7 +114,7 @@ decrement count
 The `fp` directive enables [compose](#compose-operators) and [pipe](#pipe-operator) operators, and imports all functions from [`rambda`](https://github.com/selfrefactor/rambda) into the module scope.
 
 ```lua
-#kesh 2021 + fp
+kesh 2021 + fp
 ```
 
 ### Compose operators
@@ -156,7 +156,7 @@ The `placeholder` directive enables extra functionality for the `_` placeholder.
 When unpacking, it can be used to ignore a value.
 
 ```lua
-#kesh 2021 + placeholder
+kesh 2021 + placeholder
 
 (_, answer): (true, 42)
 ```
@@ -179,7 +179,7 @@ This is in addition to its use by other extensions.
 The `globals` directive imports all fields of the [`global` object](https://developer.mozilla.org/en-US/docs/Glossary/Global_object) into the module scope.
 
 ```lua
-#kesh 2021 + globals + mutation
+kesh 2021 + globals + mutation
 
 set global.answer: 42
 answer
@@ -195,7 +195,7 @@ Math.sqrt answer
 The `return` directive enables the `return` statement for explicit or early termination of functions.
 
 ```lua
-#kesh 2021 + return
+kesh 2021 + return
 
 sqrt: (number) ->
     if number < 0 then return
@@ -208,7 +208,7 @@ sqrt: (number) ->
 The `async` directive enables the `async` and `await` keywords.
 
 ```lua
-#kesh 2021 + async + globals
+kesh 2021 + async + globals
 
 sleep: async (seconds) ->
     Promise (resolve) -> set-timeout(resolve, seconds * 1000ms)
@@ -224,7 +224,7 @@ print "Hey!"
 The `match` directive enables pattern matching using the `match` keyword.
 
 ```lua
-#kesh 2021 + match
+kesh 2021 + match
 
 stage: match person.age
     0        -> 'infant'
@@ -242,7 +242,7 @@ stage: match person.age
 The `loop` directive enables imperative loop statements with support for `break` and `continue` statements.
 
 ```lua
-#kesh 2021 + loop + async + mutation
+kesh 2021 + loop + async + mutation
 
 -- infinite loop
 loop
@@ -313,7 +313,7 @@ outer: loop {
 The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) producing values with the `yield` keyword.
 
 ```lua
-#kesh 2021 + generator + loop + mutation
+kesh 2021 + generator + loop + mutation
 
 id-maker: gen () *=>
     let index: 0
@@ -344,7 +344,7 @@ The `with` directive enables `with` statements for generators, similar to Python
 This is useful in a number of scenarios. A common one is to ensure that a resource is released after use.
 
 ```lua
-#kesh 2021 + with
+kesh 2021 + with
 
 open: async gen (path) *=>  -- async generator function
     file: await fs.open(path)
@@ -371,7 +371,7 @@ with await open("./hello.txt") as file
 The `regex` directive enables regular expressions as an [embedded language](https://github.com/kesh-lang/kesh/wiki/Documentation#embedded-languages).
 
 ```lua
-#kesh 2021 + regex
+kesh 2021 + regex
 ```
 
 [Regular expressions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Regular_Expressions) are written as [XRegExp](https://github.com/slevithan/XRegExp) expressions within code or text literals tagged with `regex`.
@@ -404,7 +404,7 @@ The `crash` keyword is used to "throw" or "raise" an exception.
 The `avert` keyword is used to "catch" an exception thrown/raised within a `try` block.
 
 ```lua
-#kesh 2021 + exception
+kesh 2021 + exception
 
 check: (roentgen) ->
     if roentgen > 3 then crash Error "Dangerously high radiation levels"
@@ -427,7 +427,7 @@ Each of the statements evaluate one (inline) or more (block) conditions (express
 For the `ensure` statement, `result` refers to the return value of the function.
 
 ```lua
-#kesh 2021 + contract + fp
+kesh 2021 + contract + fp
 
 sqrt-int: (x) ->
     require x >= 0
@@ -444,7 +444,7 @@ sqrt-int: (x) ->
 The `defer` directive enables the `defer` statement, similar to that of [Go](https://tour.golang.org/flowcontrol/12).
 
 ```lua
-#kesh 2021 + defer + loop
+kesh 2021 + defer + loop
 
 count: () ->
     print 'counting'
@@ -472,7 +472,7 @@ It activates a source code formatter that enforces order of operations by insert
 This improves readability by removing ambiguity when order of operations is expected.
 
 ```lua
-#kesh 2021 + order
+kesh 2021 + order
 
 -- before save:
 print 1 + 2 * 3 - 4 / 5
@@ -502,7 +502,7 @@ Directives may also be grouped into a named profile. The following are provided 
 The `standard` profile enables all the [standard](https://en.wikipedia.org/wiki/Standard_library) extensions for the active version of the language.
 
 ```lua
-#kesh 2021 standard
+kesh 2021 standard
 ```
 
 Some candidates for inclusion:
@@ -526,7 +526,7 @@ Some candidates for inclusion:
 The `web` profile imports `window` from the [`global`](#globals) object.
 
 ```lua
-#kesh 2021 web
+kesh 2021 web
 
 alert "Hello, web!"
 ```
@@ -538,7 +538,7 @@ To open the print dialog, [`window.print()`](https://developer.mozilla.org/en-US
 The `strict` profile enforces certain restrictions.
 
 ```lua
-#kesh 2021 strict
+kesh 2021 strict
 ```
 
 ### Archaic
@@ -546,7 +546,7 @@ The `strict` profile enforces certain restrictions.
 The `archaic` profile enables obsolete keywords that went out of fashion a long time ago.
 
 ```lua
-#kesh 2021 archaic
+kesh 2021 archaic
 
 const answer: 42
 
@@ -569,7 +569,7 @@ The `define` directive enables definition of language features such as keywords 
 It _could_ be done something like this (nothing here is written in stone):
 
 ```lua
-#kesh 2021 + define
+kesh 2021 + define
 
 define statement 'return': (exp) => …
 define postfix-operator '?': (lhs) => …
