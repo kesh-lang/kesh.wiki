@@ -582,8 +582,7 @@ Due to the underlying ECMAScript runtime, the rest operator returns an array, no
 Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
 
 ```lua
-big-red-button: () *->
-    missile.launch()
+big-red-button: () *-> missile.launch()
 ```
 
 A side-effecting function will not implicitly return its last evaluated expression. Instead it will return `#none`, unless the `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension is used to return a value.
