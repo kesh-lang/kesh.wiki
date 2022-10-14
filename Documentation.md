@@ -214,7 +214,7 @@ The `[ ]` literal creates a [plain collection](https://gist.github.com/joakim/78
 ```lua
 keyed:    [answer: 42]          --> #collection [ answer: 42 ]
 indexed:  [1, 2, 3]             --> #collection [ 1, 2, 3 ]
-combined: [1, 2, 3, length: 3]  --> #collection [ 1, 2, 3, length: 3 ]
+mixed:    [1, 2, 3, length: 3]  --> #collection [ 1, 2, 3, length: 3 ]
 ```
 
 Its keys may be [names](https://github.com/kesh-lang/na#names), whole [`#number`](https://github.com/kesh-lang/na#number)s, [`#text`](#text)s or [`#symbol`](#symbol)s. Its values may be of any type.
