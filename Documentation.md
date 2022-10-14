@@ -391,7 +391,7 @@ person.@cool
 
 #### Computed keys
 
-Collection keys can be specified as an expression by using an inline [block](#blocks).
+Collection keys can be specified as an expression by using a 1-tuple (or inline block).
 
 This allows secret [symbols](#symbol) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
 
@@ -400,7 +400,7 @@ secret: @('hidden talent')  -- secret symbol
 
 person: object[
     name: 'Joe'
-    { secret }: 'I can moonwalk!'
+    (secret): 'I can moonwalk!'
 ]
 ```
 
