@@ -80,12 +80,12 @@ answer  --> #number 42
 
 There are four primitive data types:
 
-- [`#logic`](https://github.com/kesh-lang/na#logic) (boolean)
+- [`#truth`](https://github.com/kesh-lang/na#truth) (boolean)
 - [`#number`](https://github.com/kesh-lang/na#number) (float64)
 - [`#text`](#text) (string)
 - [`#symbol`](#symbol)
 
-Logic and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
+Truth and number values are as described in [na](https://github.com/kesh-lang/na#primitive-values), except that numbers are [IEEE 754 double-precision 64-bit floating-point](https://en.wikipedia.org/wiki/Floating-point_arithmetic#IEEE_754:_floating_point_in_modern_computers) values due to the underlying ECMAScript runtime.
 
 Primitive data types have [value semantics](https://en.wikipedia.org/wiki/Value_semantics).
 
@@ -387,7 +387,7 @@ It is still accessible by [dot notation](#field-access).
 
 ```lua
 person.@cool
---> #logic true
+--> #truth true
 ```
 
 #### Computed keys
@@ -420,7 +420,7 @@ person.'full name'  -- text
 --> #text "Joe Doe"
 
 person.@cool  -- symbol
---> #logic true
+--> #truth true
 ```
 
 A collection's key may also be specified as an expression within a 1-tuple (or inline block).
@@ -665,7 +665,7 @@ inline: if age < 13 then 'kid' else if age < 20 then 'teenager' else 'adult'
 ternary: 'kid' if age < 13 else 'teenager' if age < 20 else 'adult'
 ```
 
-The condition must evaluate to a `#logic`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+The condition must evaluate to a `#truth` value, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
@@ -678,15 +678,15 @@ Using `:` for naming means that `=` is free to be used as the equality operator,
 `=` represents strict equality, where both operands must be of the same type. `/=` (`≠`) represents strict inequality.
 
 ```lua
-answer = 42    --> #logic true (strict equality)
-answer ≠ '42'  --> #logic true (strict inequality)
+answer = 42    --> #truth true (strict equality)
+answer ≠ '42'  --> #truth true (strict inequality)
 ```
 
 Similarly, `~=` represents loose equality, and `~/=` (`~≠`) loose inequality, with automatic type [coercion](#coercion) of operands.
 
 ```lua
-answer ~= '42'  --> #logic true (loose equality)
-answer ~≠ '42'  --> #logic false (loose inequality)
+answer ~= '42'  --> #truth true (loose equality)
+answer ~≠ '42'  --> #truth false (loose inequality)
 ```
 
 ### Logical
@@ -699,13 +699,13 @@ true and false
 true or false
 ```
 
-Operands must evaluate to a `#logic`, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
+Operands must evaluate to a `#truth` value, there's no implicit [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy)/[falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 The [coercion](#coercion) and [existential](#existential) operators help with this.
 
 ### Coercion
 
-The coercion operator `~` coerces its operand to a `#logic`.
+The coercion operator `~` coerces its operand to a `#truth` value.
 
 It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
@@ -805,14 +805,14 @@ characters: set['a'..'f']
 
 ```lua
 joe inherits primate
---> #logic true
+--> #truth true
 ```
 
 `is-a` tests whether collection A's prototype is collection B.
 
 ```lua
 joe is-a human
---> #logic true
+--> #truth true
 ```
 
 `is` and `isnt` test whether a value is of a runtime type.
@@ -820,21 +820,21 @@ joe is-a human
 ```lua
 answer: 42
 
-answer is #number  --> #logic true
-answer isnt #text  --> #logic true
+answer is #number  --> #truth true
+answer isnt #text  --> #truth true
 ```
 
 `has` tests whether a collection has a value.
 
 ```lua
 people has joe   -- array
---> #logic true
+--> #truth true
 
 players has ada  -- set
---> #logic true
+--> #truth true
 
 ada has 'name'   -- object
---> #logic true
+--> #truth true
 ```
 
 ## Helper functions
@@ -862,7 +862,7 @@ When used in a type context, it returns the compile time type, equivalent to Typ
 
 ```lua
 verify: (x) -> x = 42
-#return: #ReturnType(type verify)  -- #logic
+#return: #ReturnType(type verify)  -- #truth
 ```
 
 ### `keys`
@@ -934,7 +934,7 @@ If the second argument is `true`, it retains the prototype chain.
 joe2: copy(joe, true)
 
 joe2 is-a human
---> #logic true
+--> #truth true
 ```
 
 ### `clone`
@@ -951,7 +951,7 @@ If the second argument is `true`, it also copies the prototype chain.
 joe2: clone(joe, true)
 
 joe2 is-a human
---> #logic true
+--> #truth true
 ```
 
 ## Type system
@@ -995,7 +995,7 @@ Fields may be marked as optional using the [existential](#existential) operator 
 
 ```lua
 #primate: [         -- definition
-    tail: #logic    -- type
+    tail: #truth    -- type
     name?: #text    -- type (optional field)
 ]
 
@@ -1009,10 +1009,10 @@ joe: #human [       -- delegation
 ]
 
 joe is-a #human
---> #logic true
+--> #truth true
 
 joe inherits #primate
---> #logic true
+--> #truth true
 ```
 
 An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html#index-signatures) is defined using a valid type as the key.
@@ -1100,7 +1100,7 @@ The unit type is `#none`, a [special collection](https://gist.github.com/joakim/
 When used as a [function](#functions), runtime data types perform type conversion.
 
 ```lua
-logic:   #logic 42     --> #logic true
+truth:   #truth 42     --> #truth true
 number:  #number '42'  --> #number 42
 text:    #text 42      --> #text "42"
 symbol:  #symbol 42    --> #symbol @("42")
