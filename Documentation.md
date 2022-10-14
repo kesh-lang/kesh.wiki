@@ -491,13 +491,13 @@ Functions are first-class citizens with closure.
 
 All functions have an arity of 1. That single parameter/argument can of course be a [tuple](#tuples) of zero or multiple values.
 
-The definition of a function's parameter(s) is the [unpacking](#unpacking) of a tuple or a collection (arguments).
-
-The function's body is an expression, either inline or a [block](#blocks).
-
 ```lua
 sum: (a, b) -> a + b
 ```
+
+The definition of a function's parameter(s) is the [unpacking](#unpacking) of a tuple or a collection (arguments).
+
+The function's body is an expression, either inline or a [block](#blocks).
 
 ```lua
 greet: [name, age] ->
