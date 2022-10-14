@@ -62,7 +62,7 @@ answer  --> #number 42
 
 The outermost element is always a block. The example above is a block that evaluates to `42`.
 
-Blocks are used for [text interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound or inline expressions are needed.
+Blocks are used for [text interpolation](#interpolation), [computed keys](#computed-keys), [field access](#field-access), [functions](#functions), [modules](#modules) and wherever compound declarations or inline expressions are needed.
 
 ### Without brackets
 
