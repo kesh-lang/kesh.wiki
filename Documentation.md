@@ -482,7 +482,7 @@ Collection keys may be renamed with the `as` [rename operator](#rename).
 A default value may be provided with the `?` [existential operator](#existential).
 
 ```lua
-[name ? 'Anonymous']: person
+[age ? 0]: person
 ```
 
 ## Functions
