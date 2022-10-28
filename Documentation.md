@@ -558,7 +558,7 @@ A function may return multiple values by simply returning a tuple.
 ```lua
 sum-diff: (a, b) -> (a + b, a - b)
 
-(sum, diff): sum-diff(42, 100)
+(sum, diff): sum-diff(100, 42)
 sum   --> #number 142
 diff  --> #number 58
 ```
