@@ -708,9 +708,9 @@ The coercion operator `~` coerces its operand to a `#truth` value.
 It evaluates to `true` if its operand is [truthy](https://developer.mozilla.org/en-US/docs/Glossary/Truthy) and `false` if it is [falsy](https://developer.mozilla.org/en-US/docs/Glossary/Falsy).
 
 ```lua
-truthy: []
+collection: []
 
-if ~truthy then print 'It is truthy'
+print "It is { 'truthy' if ~collection else 'falsy' }"
 --> #text "It is truthy"
 ```
 
