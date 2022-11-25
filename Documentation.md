@@ -505,6 +505,8 @@ greet: [name, age] ->
     "Hey, { name }!"
 ```
 
+Functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this` (see also [methods](#methods)).
+
 ### Application
 
 A function is applied to its argument, which can be a tuple of values.
@@ -539,6 +541,44 @@ print greet joe  -- equivalent to: print(greet(joe))
 ```
 
 Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting). A function cannot be used before it is defined, logically enough.
+
+### Methods
+
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In kesh, `this` is not a problem.
+
+A method is a function that's defined as part of a collection literal, with `this` being bound to the collection.
+
+```lua
+person: [
+    name: 'Joe'
+    speak: () -> "Hi, my name is {this.name}!"
+]
+```
+
+If a method is later detached from its collection, it will still be bound to it.
+
+```lua
+speak: person.speak  -- equivalent to person.speak.bind(person)
+speak()
+--> #text "Hi, my name is Joe!"
+```
+
+The same is true of collections inheriting a method through [prototypal delegation](#delegation).
+
+```lua
+person: [
+    name: 'unknown'
+    speak: () -> "Hi, my name is {this.name}!"
+]
+
+person.speak()
+--> #text "Hi, my name is unknown!"
+
+joe: person [name: 'Joe']
+speak: joe.speak
+speak()
+--> #text "Hi, my name is Joe!"
+```
 
 #### Of tuples
 
@@ -579,40 +619,15 @@ Due to the underlying ECMAScript runtime, the rest operator returns an array, no
 
 ### Side-effecting functions
 
-Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) may be defined with a `*`.
+Functions that perform [side effects](https://en.wikipedia.org/wiki/Side_effect_(computer_science)) are defined with `\->`.
 
 ```lua
-big-red-button: () *-> missile.launch()
+big-red-button: () \-> missile.launch()
 ```
 
-A side-effecting function will not implicitly return its last evaluated expression. Instead it will return `#none`, unless the `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension is used to return a value.
+A side-effecting function will return `#none` instead of implicitly returning its last evaluated expression.
 
-### Methods
-
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript's `function`s that can often lead to problems.
-
-To prevent headache, `->` functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this`.
-
-In contrast, `=>` [methods](https://en.wikipedia.org/wiki/Method_(computer_programming)) are functions _having_ a binding to `this`.
-
-```lua
-set document.query-selector('.button').onclick: () => alert this.inner-HTML
-```
-
-Note how the semantic meaning of `=>` differs from ECMAScript's `=>`. In **kesh**, it's equivalent to a [function expression](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function).
-
-Methods are typically declared in a collection literal using the method declaration shorthand.
-
-```lua
-person: object[
-    name: 'Joe'
-    speak(): "Hi, I'm { this.name }."
-]
-```
-
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), ensuring `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
-
-The compiler should warn when using a method in a way that may cause headache.
+The `return` statement from the [`return`](https://github.com/kesh-lang/kesh/wiki/Extensions#return) extension may however be used to return a value.
 
 ### Decorators
 
@@ -624,17 +639,13 @@ invincible: (collection) ->
 
 favorite-color: (color) -> (collection) ->  -- currying
     [collection..., color]                  -- concatentation
-
-logged: (function) => (...arguments) ->     -- variadic parameters with the rest operator
-    -- todo: perform logging
-    function.apply(this, arguments...)      -- function application with the spread operator
 ```
 
 ```lua
 black-knight: invincible favorite-color('blue') [
     name: 'The Black Knight'
     color: 'black'
-    speak: logged () => "I'm { this.name }!"
+    speak: () -> "I'm { name }!"
 ]
 
 black-knight.color
@@ -975,7 +986,6 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 #result: #text | #texts                -- union
 
 #greet: (#text) -> #text               -- function
-#speak: (#text) => #text               -- method
 
 #players: #set(#player)                -- set
 #scores: #map(#player, #number)        -- map
@@ -1051,8 +1061,8 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ```lua
 #walker-talker: [
-    walk: (#number) => #text
-    talk: (#text) => #text
+    walk: (#number) -> #text
+    talk: (#text) -> #text
 ]
 ```
 
