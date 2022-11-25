@@ -542,6 +542,15 @@ print greet joe  -- equivalent to: print(greet(joe))
 
 Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/function#function_declaration_hoisting). A function cannot be used before it is defined, logically enough.
 
+#### Of tuples
+
+To have a tuple be received _as a tuple_ instead of unpacked as values, the aptly named `.tuply` method can be used.
+
+```lua
+print (1, 2, 3)        --> #text "1 2 3"
+print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
+```
+
 ### Methods
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In kesh, `this` is not a problem.
@@ -578,15 +587,6 @@ joe: person [name: 'Joe']
 speak: joe.speak
 speak()
 --> #text "Hi, my name is Joe!"
-```
-
-#### Of tuples
-
-To have a tuple be received _as a tuple_ instead of unpacked as values, the aptly named `.tuply` method can be used.
-
-```lua
-print (1, 2, 3)        --> #text "1 2 3"
-print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 ```
 
 ### Multiple return values
