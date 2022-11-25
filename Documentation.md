@@ -573,18 +573,17 @@ speak()
 The same is true of collections inheriting a method through [prototypal delegation](#delegation).
 
 ```lua
-person: [
-    name: 'unknown'
-    speak: () -> "Hi, my name is { this.name }!"
-]
-
-person.speak()
---> #text "Hi, my name is unknown!"
-
-joe: person [name: 'Joe']
-speak: joe.speak
+ada: person [ name: 'Ada' ]
+speak: ada.speak
 speak()
---> #text "Hi, my name is Joe!"
+--> #text "Hi, my name is Ada!"
+```
+
+Method functions have [`apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply), [`call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) and [`bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) methods.
+
+```lua
+person.speak.apply([ name: 'Ada' ])
+--> #text "Hi, my name is Ada!"
 ```
 
 All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `this` without being attached a collection. The compiler should raise a warning in that case, as `this` would be undefined ([`#none`](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing)).
