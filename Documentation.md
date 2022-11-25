@@ -562,7 +562,7 @@ person: [
 ]
 ```
 
-If a method is later detached from its collection, it will still be bound to it.
+Unlike ECMAScript, if a method is later detached from its collection, it will still be bound to it.
 
 ```lua
 speak: person.speak  -- equivalent to person.speak.bind(person)
