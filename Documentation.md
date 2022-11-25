@@ -505,7 +505,7 @@ greet: [name, age] ->
     "Hey, { name }!"
 ```
 
-Functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions), with no binding to `this` (see also [methods](#methods)).
+Functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) (see also [methods](#methods)).
 
 ### Application
 
