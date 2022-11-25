@@ -560,7 +560,7 @@ A method is a function that's defined as part of a collection literal, with `thi
 ```lua
 person: [
     name: 'Joe'
-    speak: () -> "Hi, my name is {this.name}!"
+    speak: () -> "Hi, my name is { this.name }!"
 ]
 ```
 
@@ -577,7 +577,7 @@ The same is true of collections inheriting a method through [prototypal delegati
 ```lua
 person: [
     name: 'unknown'
-    speak: () -> "Hi, my name is {this.name}!"
+    speak: () -> "Hi, my name is { this.name }!"
 ]
 
 person.speak()
