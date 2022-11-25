@@ -3,7 +3,7 @@
 ```lua
 import [features]: 'javascript'
 import [type-system]: 'typescript'
-import [extensions]: 'extensions'
+import extensions: 'extensions'
 
 good-parts: features.filter (part) -> part.good
 
