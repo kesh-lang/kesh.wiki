@@ -556,7 +556,7 @@ print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 A method is a function that references `this`, a binding to the collection it is attached to.
 
 ```lua
-person: [
+joe: [
     name: 'Joe'
     speak: () -> "Hi, my name is { this.name }!"
 ]
@@ -565,7 +565,7 @@ person: [
 Unlike ECMAScript, if a method is later detached from its collection, it will still be bound to it.
 
 ```lua
-speak: person.speak  -- equivalent to person.speak.bind(person)
+speak: joe.speak  -- equivalent to joe.speak.bind(joe)
 speak()
 --> #text "Hi, my name is Joe!"
 ```
@@ -573,7 +573,7 @@ speak()
 The same is true of collections inheriting a method through [prototypal delegation](#delegation).
 
 ```lua
-ada: person [ name: 'Ada' ]
+ada: joe [ name: 'Ada' ]  -- inherits speak from joe
 speak: ada.speak
 speak()
 --> #text "Hi, my name is Ada!"
@@ -582,7 +582,7 @@ speak()
 Method functions have [`apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply), [`call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) and [`bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply) methods.
 
 ```lua
-person.speak.apply([ name: 'Ada' ])
+joe.speak.apply([ name: 'Ada' ])
 --> #text "Hi, my name is Ada!"
 ```
 
