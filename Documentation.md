@@ -587,7 +587,7 @@ speak()
 --> #text "Hi, my name is Joe!"
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so even if a function references `this` without being attached a collection, it never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so even if a function references `this` without being attached a collection, it never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals). The compiler should raise a warning in such cases.
 
 ### Multiple return values
 
