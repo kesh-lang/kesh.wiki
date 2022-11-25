@@ -551,7 +551,7 @@ print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 
 ### Methods
 
-[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In kesh, `this` is not a problem.
+[`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In **kesh**, `this` is not a problem.
 
 A method is a function that references `this`, a binding to the collection it is attached to.
 
@@ -586,7 +586,7 @@ person.speak.apply([ name: 'Ada' ])
 --> #text "Hi, my name is Ada!"
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `this` without being attached a collection. The compiler should raise a warning in that case, as `this` would be undefined ([`#none`](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing)).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `this` without being attached a collection. The compiler should raise a warning in that case, as `this` would be ([undefined](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing)).
 
 ### Multiple return values
 
