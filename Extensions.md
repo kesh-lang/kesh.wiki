@@ -310,12 +310,12 @@ outer: loop {
 
 ## Generators
 
-The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are [methods](https://github.com/kesh-lang/kesh/wiki/Documentation#methods) producing values with the `yield` keyword.
+The `generator` directive enables [generator functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/function*), which are regular function producing values with the `yield` keyword.
 
 ```lua
 kesh 2021 + generator + loop + mutation
 
-id-maker: gen () *=>
+id-maker: gen () ->
     let index: 0
     loop
         yield index
@@ -330,8 +330,8 @@ generator.next().value  --> 2
 The `yield-from` keyword delegates to another generator or iterable, equivalent to ECMAScript's [`yield*`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/yield*).
 
 ```lua
-func-1: () *=> yield 42
-func-2: () *=> yield-from func-1()
+func-1: () \-> yield 42
+func-2: () \-> yield-from func-1()
 generator: func-2()
 generator.next().value  --> 42
 ```
@@ -346,7 +346,7 @@ This is useful in a number of scenarios. A common one is to ensure that a resour
 ```lua
 kesh 2021 + with
 
-open: async gen (path) *=>  -- async generator function
+open: async gen (path) \->  -- async non-returning generator function
     file: await fs.open(path)
     print "file opened"
 
@@ -571,8 +571,8 @@ It _could_ be done something like this (nothing here is written in stone):
 ```lua
 kesh 2021 + define
 
-define statement 'return': (exp) => …
-define postfix-operator '?': (lhs) => …
-define binary-operator '?': (lhs, rhs) => …
-define statement 'loop': (exp) => …
+define statement 'return': (exp) -> …
+define postfix-operator '?': (lhs) -> …
+define binary-operator '?': (lhs, rhs) -> …
+define statement 'loop': (exp) -> …
 ```
