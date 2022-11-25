@@ -318,8 +318,6 @@ An alternative is to use [composition](https://en.wikipedia.org/wiki/Composition
 
 This technique doesn't use prototypal inheritance, and allows fine grained control over private and public fields.
 
-It also avoids the problematic [`this`](#methods).
-
 ```lua
 new-person: (options) ->
     [name]: options           -- private field (unpacked from options)
@@ -555,7 +553,7 @@ print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In kesh, `this` is not a problem.
 
-A method is a function that's defined as part of a collection literal, with `this` being bound to the collection.
+A method is a function that references `this`, a binding to the collection it is attached to.
 
 ```lua
 person: [
@@ -588,6 +586,8 @@ speak: joe.speak
 speak()
 --> #text "Hi, my name is Joe!"
 ```
+
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so even if a function references `this` without being attached a collection, it never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 ### Multiple return values
 
