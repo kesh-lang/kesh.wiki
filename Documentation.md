@@ -404,26 +404,26 @@ person: object[
 
 ### Field access
 
-A tuple or collection's values may be accessed using the `.` operator.
+A tuple or a collection's values may be accessed using the `.` operator.
 
 ```lua
-people.0  -- number
+people.0  -- number (index)
 --> #object [ name: "Joe", age: 27 ]
 
 person.name  -- name
 --> #text "Joe"
 
-person.'full name'  -- text
---> #text "Joe Doe"
-
 person.@cool  -- symbol
 --> #truth true
 ```
 
-A collection's key may also be specified as an expression within a 1-tuple (or inline block).
+Collection values may also be accessed with function application. Field access _is_ essentially a getter function.
 
 ```lua
-person.(secret)
+person('full name')  -- text
+--> #text "Joe Doe"
+
+person(secret)
 --> #text "I can moonwalk!"
 ```
 
