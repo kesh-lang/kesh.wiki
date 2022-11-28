@@ -417,7 +417,7 @@ person.@cool  -- global symbol
 --> #truth true
 ```
 
-Collection values may also be accessed similar to function application. Field access _is_ essentially a getter function.
+Fields may also be accessed similar to function application. After all, field access _is_ essentially a getter function.
 
 ```lua
 person.('full name')  -- text
