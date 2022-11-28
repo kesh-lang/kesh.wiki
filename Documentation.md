@@ -413,17 +413,17 @@ people.0  -- number (index)
 person.name  -- name
 --> #text "Joe"
 
-person.@cool  -- symbol
+person.@cool  -- global symbol
 --> #truth true
 ```
 
-Collection values may also be accessed with function application. Field access _is_ essentially a getter function.
+Collection values may also be accessed similar to function application. Field access _is_ essentially a getter function.
 
 ```lua
-person('full name')  -- text
+person.('full name')  -- text
 --> #text "Joe Doe"
 
-person(secret)
+person.(secret)  -- secret symbol
 --> #text "I can moonwalk!"
 ```
 
