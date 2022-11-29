@@ -503,7 +503,7 @@ greet: [name, age] ->
     "Hey, { name }!"
 ```
 
-Functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions) (see also [methods](#methods)).
+Functions are equivalent to ECMAScript's [arrow functions](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions). See also [methods](#methods).
 
 ### Application
 
@@ -553,33 +553,33 @@ print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In **kesh**, `this` is not a problem.
 
-A method is a function that references `this`, a binding to the collection it is attached to.
+A method is a collection field that is a function where `this` is bound to the collection.
 
 ```lua
 joe: [
     name: 'Joe'
-    speak: () -> "Hi, my name is { this.name }!"
+    speak(): "Hi, my name is { this.name }!"
 ]
 ```
 
 Unlike ECMAScript, if a method is later detached from its collection, it will still be bound to it.
 
 ```lua
-speak: joe.speak  -- equivalent to joe.speak.bind(joe)
+speak: joe.speak  -- speak is bound to joe
 speak()
 --> #text "Hi, my name is Joe!"
 ```
 
-The same is true of collections inheriting a method through [prototypal delegation](#delegation).
+A method inherited through [prototypal delegation](#delegation) is bound to the new collection.
 
 ```lua
-ada: joe [ name: 'Ada' ]  -- inherits speak from joe
-speak: ada.speak
+ada: joe [ name: 'Ada' ]  -- ada inherits speak from joe
+speak: ada.speak          -- speak is bound to ada (not joe)
 speak()
 --> #text "Hi, my name is Ada!"
 ```
 
-Method functions have [`apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply), [`call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) and [`bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) methods.
+Methods are also collections having [`apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply), [`call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) and [`bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) methods.
 
 ```lua
 joe.speak.apply([ name: 'Ada' ])
