@@ -576,7 +576,7 @@ A method inherited through [prototypal delegation](#delegation) is bound to the 
 
 ```lua
 ada: joe [ name: 'Ada' ]  -- ada inherits speak from joe
-speak: ada.speak          -- speak is bound to ada (not joe)
+speak: ada.speak          -- speak is bound to ada, not joe
 speak()
 --> #text "Hi, my name is Ada!"
 ```
