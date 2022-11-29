@@ -542,9 +542,9 @@ Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScr
 
 #### Of tuples
 
-A function can't receive a tuple _as a tuple_, as it will always be [unpacked](#unpacking).
+Because a function's arguments are [unpacked](#unpacking), it can't receive a tuple _as a tuple_.
 
-To receive it as one argument, a workaround is to first convert the tuple to an array.
+To receive its values as one argument, a workaround is to first [convert](#type-conversion) the tuple to an array.
 
 ```lua
 print (1, 2, 3)         --> #text "1 2 3"
