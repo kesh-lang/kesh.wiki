@@ -542,11 +542,13 @@ Functions are not [hoisted](https://developer.mozilla.org/en-US/docs/Web/JavaScr
 
 #### Of tuples
 
-To have a tuple be received _as a tuple_ instead of unpacked as values, the aptly named `.tuply` method can be used.
+A function can't receive a tuple _as a tuple_, as it will always be [unpacked](#unpacking).
+
+To receive it as one argument, a workaround is to first convert the tuple to an array.
 
 ```lua
-print (1, 2, 3)        --> #text "1 2 3"
-print.tuply (1, 2, 3)  --> #tuple (1, 2, 3)
+print (1, 2, 3)         --> #text "1 2 3"
+print #array (1, 2, 3)  --> #array [1, 2, 3]
 ```
 
 ### Methods
@@ -996,7 +998,7 @@ Collection types may be used as prototypes, as they are at the same time type de
 
 Syntactically, [delegation](#delegation) to a collection type is the same as [conversion](#type-conversion) of runtime types.
 
-Conceptually, the new collection is "converted" to the collection type, inheriting its fields through prototypal delegation.
+So conceptually, the new collection is "converted" to the collection type, inheriting any literal fields through prototypal delegation.
 
 Fields may be marked as optional using the [existential](#existential) operator `?`.
 
@@ -1014,6 +1016,9 @@ Fields may be marked as optional using the [existential](#existential) operator 
 joe: #human [       -- delegation
     name: 'Joe'     -- literal
 ]
+
+joe.tail
+--> #truth false
 
 joe is-a #human
 --> #truth true
@@ -1034,7 +1039,7 @@ An [index signature](https://www.typescriptlang.org/docs/handbook/2/objects.html
 
 ### Type annotation
 
-The type of a name may be declared before a value is assigned.
+The type of a name may be declared in advance.
 
 ```lua
 name: #text
@@ -1044,19 +1049,19 @@ name: #text
 name: 'Ada'
 ```
 
-As in TypeScript, the name cannot be used before it has been assigned a value.
+As in TypeScript, the name cannot be referenced before it has been assigned a value.
 
 ### Type assertion
 
 To specify a more/less specific type than what the compiler assumes, tag it to the end of the value.
 
 ```lua
-canvas: document.get-element-by-id('main_canvas')#HTML-canvas-element
+canvas: document.get-element-by-id('main_canvas') #HTML-canvas-element
 ```
 
 ### Protocols
 
-A collection type could also simply be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
+A collection type can also be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
 
 ```lua
 #walker-talker: [
@@ -1067,21 +1072,23 @@ A collection type could also simply be a [protocol](https://en.wikipedia.org/wik
 
 ### Generics
 
-Generics generally work as expected, using parens `(#type)` instead of angle brackets `<#type>`.
+Generics work just like in TypeScript.
 
 ```lua
-#box(#type): [
+#box<#type>: [
     contents: #type
 ]
 
-number: #box(#number): [contents: 42]
-text: #box(#text): [contents: 'hello']
+number: #box<#number>:
+    contents: 42
 
-#identity(#t): (#t) -> #t
+text: #box<#text>:
+    contents: 'hello'
 
-identity: (#t)(x: #t) -> #t { x }
-number-id: #identity(#number): identity
+#identity<#type>: (#type) -> #type
+identity: <#type>(x: #type) -> #type { x }
 
+number-id: #identity<#number>: identity
 number-id 42  --> #number 42
 ```
 
@@ -1096,11 +1103,11 @@ The top type is `#unknown` and the bottom type is `#never`.
 
 #### Anything
 
-`#any` is equivalent to TypeScript's `any` and must only be used as a last resort.
+`#any` is equivalent to TypeScript's `any` and is discouraged, though necessary in some situations.
 
 #### Nothing
 
-The unit type is `#none`, a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+The unit type is `#none`, conceptually a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
 
 ### Type conversion
 
