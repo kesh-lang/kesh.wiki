@@ -399,7 +399,7 @@ time: re"\\b { hours } : { minutes } \\b"  -- interpolation
 
 The `exception` directive enables exceptions and `try…avert` statements.
 
-The `crash` keyword is used to "throw" or "raise" an exception.
+The `fail` keyword is used to "throw" or "raise" an exception.
 
 The `avert` keyword is used to "catch" an exception thrown/raised within a `try` block.
 
@@ -407,15 +407,15 @@ The `avert` keyword is used to "catch" an exception thrown/raised within a `try`
 kesh 2021 + exception
 
 check: (roentgen) ->
-    if roentgen > 3 then crash Error "Dangerously high radiation levels"
+    if roentgen > 3 then fail Error "Dangerously high radiation levels"
 
 try { check 3.6 } avert (cause)
     console.info Error("Well, that's not great, but it's not horrifying", [cause])
 ```
 
-As the keywords imply, an exception will `crash` the program unless `avert`ed.
+As the keywords imply, an exception will cause the program to fail unless `avert`ed.
 
-As the example implies, a crash should not be handled carelessly.
+As the example implies, a fail should not be handled carelessly.
 
 
 ## Contracts
