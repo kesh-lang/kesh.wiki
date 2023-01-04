@@ -306,7 +306,7 @@ human: primate [  -- delegation
 ]
 --> #collection [ tail: false, talks: true, walks: true ]
 
-joe: human [  -- delegation
+joe: human [
     name: 'Joe'
 ]
 --> #collection [ name: "Joe", tail: false, talks: true, walks: true ]
