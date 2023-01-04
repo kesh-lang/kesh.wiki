@@ -646,7 +646,7 @@ favorite-color: (color) -> (collection) ->  -- currying
 black-knight: invincible favorite-color('blue') [
     name: 'The Black Knight'
     color: 'black'
-    speak: () -> "I'm { name }!"
+    speak(): "I'm { name }!"
 ]
 
 black-knight.color
