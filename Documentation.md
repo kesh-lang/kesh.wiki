@@ -355,7 +355,7 @@ joe: [
 ]
 ```
 
-Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
+Similarly, new versions of a collection can be created by concatenating changed values.
 
 ```lua
 joe-changed: [joe..., name: 'Joey']
