@@ -355,7 +355,7 @@ joe: [
 ]
 ```
 
-Similarly, new versions of a collection can be created by concatenating changed values.
+Similarly, updated versions of a collection may be created by concatenating values onto the existing collection.
 
 ```lua
 joe-changed: [joe..., name: 'Joey']
