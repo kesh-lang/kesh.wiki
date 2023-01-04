@@ -802,7 +802,7 @@ infinite-numbers: 1..
 infinite-unicode-characters: 'À'..
 ```
 
-When wrapped in a collection literal, it creates a collection having those values.
+When a finite range is wrapped in a collection literal, it creates a collection having those values.
 
 ```lua
 numbers: [0..9]
