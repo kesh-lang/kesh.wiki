@@ -297,12 +297,14 @@ Delegation is done by applying an existing collection to a collection literal, j
 primate: [
     tail: true
 ]
+--> #collection [ tail: true ]
 
 human: primate [  -- delegation
     tail: false   -- overridden value
     walks: true
     talks: true
 ]
+--> #collection [ tail: false, talks: true, walks: true ]
 
 joe: human [  -- delegation
     name: 'Joe'
