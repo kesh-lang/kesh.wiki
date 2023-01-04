@@ -358,11 +358,11 @@ joe: [
 Similarly, updated versions of a collection may be created by concatenating values onto the existing collection.
 
 ```lua
-joe-changed: [joe..., name: 'Joey']
+joe-updated: [joe..., name: 'Joey']
 ```
 
 ```lua
-people-changed: array[people..., jane]
+people-updated: array[people..., jane]
 ```
 
 #### Hidden fields
