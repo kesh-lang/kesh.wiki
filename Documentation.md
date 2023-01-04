@@ -558,8 +558,8 @@ print #array (1, 2, 3)  --> #array [1, 2, 3]
 A method is a collection field that is a function where `this` is bound to the collection.
 
 ```lua
-joe: [
-    name: 'Joe'
+byron: [
+    name: 'Lord Byron'
     speak(): "Hi, my name is { this.name }!"
 ]
 ```
@@ -567,16 +567,16 @@ joe: [
 Unlike ECMAScript, if a method is later detached from its collection, it will still be bound to it.
 
 ```lua
-speak: joe.speak  -- speak is bound to joe
+speak: byron.speak  -- speak is bound to byron
 speak()
---> #text "Hi, my name is Joe!"
+--> #text "Hi, my name is Lord Byron!"
 ```
 
 A method inherited through [prototypal delegation](#delegation) is bound to the new collection.
 
 ```lua
-ada: joe [ name: 'Ada' ]  -- ada inherits speak from joe
-speak: ada.speak          -- speak is bound to ada, not joe
+ada: byron [ name: 'Ada' ]  -- ada inherits speak from byron
+speak: ada.speak            -- speak is bound to ada, not byron
 speak()
 --> #text "Hi, my name is Ada!"
 ```
