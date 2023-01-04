@@ -584,7 +584,7 @@ speak()
 Methods are also collections having [`apply`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply), [`call`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call) and [`bind`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind) methods.
 
 ```lua
-byron.speak.apply([name: 'Ada'])
+byron.speak.apply [name: 'Ada']
 --> #text "Hi, my name is Ada!"
 ```
 
