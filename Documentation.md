@@ -355,8 +355,6 @@ joe: [
 ]
 ```
 
-#### Changes
-
 Similarly, collections may be copied with changes using the [spread operator](#spread-and-rest).
 
 ```lua
