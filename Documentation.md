@@ -1079,11 +1079,13 @@ Generics work just like in TypeScript.
     contents: #type
 ]
 
-number: #box<#number>:
+number: #box<#number>: [
     contents: 42
+]
 
-text: #box<#text>:
+text: #box<#text>: [
     contents: 'hello'
+]
 
 #identity<#type>: (#type) -> #type
 identity: <#type>(x: #type) -> #type { x }
