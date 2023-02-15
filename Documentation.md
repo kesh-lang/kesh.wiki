@@ -226,7 +226,7 @@ answer: 42
 keyed: [answer]  --> #collection [ answer: 42 ]
 ```
 
-If the identifier is instead provided as a [tuple](#tuples), it will evaluate to its value only.
+If the identifier is provided as a [tuple](#tuples), it will evaluate to its value.
 
 ```lua
 indexed: [(answer)]  --> #collection [ 42 ]
