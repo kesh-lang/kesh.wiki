@@ -229,7 +229,7 @@ keyed: [answer]  --> #collection [ answer: 42 ]
 If the identifier is instead provided as a [tuple](#tuples), it will evaluate to its value only.
 
 ```lua
-keyed: [(answer)]  --> #collection [ 42 ]
+indexed: [(answer)]  --> #collection [ 42 ]
 ```
 
 Due to the underlying ECMAScript runtime, name and number keys are evaluated and stored in memory as `#text`.
