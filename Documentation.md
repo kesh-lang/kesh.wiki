@@ -1102,22 +1102,24 @@ number-id 42  --> #number 42
 
 ### Special types
 
-- `#dynamic`
 - `#any`
+- `#dynamic`
 - `#none`
 - `#never`
 
-The top type is `#any` and the bottom type is `#never`.
+The [top type](https://en.wikipedia.org/wiki/Top_type) is `#any` and the [bottom type](https://en.wikipedia.org/wiki/Bottom_type) is `#never`.
 
 #### Anything
 
 `#any` is equivalent to TypeScript's `unknown`, which is a type-safe version of TypeScript's `any`.
 
-`#dynamic` is equivalent to TypeScript's type-unsafe `any` and is discouraged, though necessary in some situations.
+`#dynamic` is equivalent to TypeScript's `any` and is discouraged, though necessary in some situations.
 
 #### Nothing
 
 The unit type is `#none`, conceptually a [special collection](https://gist.github.com/joakim/dd598d9c6b783cd7641100bc70215e68) that only ever returns itself.
+
+`#never` is equivalent to TypeScript's `never`.
 
 ### Type conversion
 
