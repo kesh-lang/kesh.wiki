@@ -1102,16 +1102,18 @@ number-id 42  --> #number 42
 
 ### Special types
 
-- `#unknown`
+- `#dynamic`
 - `#any`
 - `#none`
 - `#never`
 
-The top type is `#unknown` and the bottom type is `#never`.
+The top type is `#any` and the bottom type is `#never`.
 
 #### Anything
 
-`#any` is equivalent to TypeScript's `any` and is discouraged, though necessary in some situations.
+`#any` is equivalent to TypeScript's `unknown`, which is a type-safe version of TypeScript's `any`.
+
+`#dynamic` is equivalent to TypeScript's type-unsafe `any` and is discouraged, though necessary in some situations.
 
 #### Nothing
 
