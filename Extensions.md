@@ -128,11 +128,11 @@ print << negate << square  -- backward composition
 
 ### Pipe operator
 
-The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expressions.
+The pipe `|>` operator allow values to be piped into expressions.
 
 The `^` placeholder is used to place the piped value inside the right-hand expression.
 
-Pipes are equivalent to [the TC39 proposal's Hack pipe operator](https://github.com/tc39/proposal-pipeline-operator).
+Pipes are equivalent to [the TC39 proposal for smart pipelines](https://github.com/tc39/proposal-smart-pipelines#readme).
 
 ```lua
 answer: [1, 2, 3, 4]
