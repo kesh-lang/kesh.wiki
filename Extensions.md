@@ -132,7 +132,7 @@ The pipe `|>` and reverse pipe `<|` operators allow values to be piped into expr
 
 The `^` placeholder is used to place the piped value inside the right-hand expression.
 
-Pipes implement the [smart mix](https://github.com/tc39/proposal-pipeline-operator/wiki#proposal-4-smart-mix) TC39 proposal.
+Pipes are equivalent to [the TC39 proposal's Hack pipe operator](https://github.com/tc39/proposal-pipeline-operator).
 
 ```lua
 answer: [1, 2, 3, 4]
