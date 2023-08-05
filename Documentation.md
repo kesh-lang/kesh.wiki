@@ -1,9 +1,9 @@
 **kesh** is what JavaScript (Mocha) might have looked like if it was designed today, without its historical baggage.
 
 ```lua
-import [features]: 'javascript'
-import [type-system]: 'typescript'
-import extensions: 'extensions'
+[features]: import 'javascript'
+[type-system]: import 'typescript'
+extensions: import 'extensions'
 
 good-parts: features.filter (part) -> part.good
 
@@ -1147,47 +1147,54 @@ To prevent exporting of values by accident, the IDE should highlight a module's 
 By convention, the last line is an [object](#objects) of values to export.
 
 ```lua
--- file: oracle.kesh
+-- file: deep-thought.kesh
 answer: 42
-query: () -> answer
 
-[answer, query]  -- exported
+start-thinking: temporal.now.plain-date-time-ISO()
+time-to-think: temporal.duration.from [years: 7500000] -- 7.5 million years
+timeout: time-to-think.total [unit: 'millisecond', relative-to: start-thinking]
+
+ask: set-timeout(() -> answer, timeout)
+
+[ask]  -- exported
 ```
 
 Default exports are [considered harmful](https://javascript.info/import-export#a-word-against-default-exports), but can be named explicitly if needed.
 
 ```lua
-[answer, query, default: answer]
+[ask, default: answer]
 ```
 
 ### Imports
 
-The `import` declaration statically imports another module's exported values.
+The `import` function statically [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/import)s another module's exported values.
 
 ```lua
-import merge: 'lodash.merge'
+merge: import 'lodash.merge'
 ```
 
 Exported objects may be [unpacked](#unpacking) upon import.
 
 ```lua
--- file: seeker.kesh
-import [query]: 'oracle.kesh'
+-- file: asker.kesh
+[ask]: import 'deep-thought'
 
-query 'What is the answer to the ultimate question of life, the universe, and everything?'
+ask 'What is the answer to the ultimate question of life, the universe, and everything?'
+
+-- 7.5 million years later…
 --> #number 42
 ```
 
-The `import` function can also be used to dynamically import a module.
+The `imported` function can be used to dynamically [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import) a module.
 
 ```lua
-oracle: await import 'oracle.kesh'
+dynamic: await imported 'dynamic'
 ```
 
 Any default export must be explicitly (re)named upon import.
 
 ```lua
-import [default as lodash]: 'lodash'
+[default as lodash]: import 'lodash'
 ```
 
 ## Embedded languages
