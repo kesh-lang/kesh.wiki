@@ -107,7 +107,7 @@ Interpolation is simply inline expressions ([blocks](#blocks)) evaluated within 
 
 ```lua
 answer: "The answer is { 20 + 22 }"  --> #text "The answer is 42"
-greeting: "Hey, { joe.name }!"       --> #text "Hey, Joe!"
+greeting: "Hey, { name }!"           --> #text "Hey, Joe!"
 ```
 
 #### Tagged
