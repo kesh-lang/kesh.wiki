@@ -1086,7 +1086,8 @@ text: #box<#text>: [
 ]
 
 #identity<#type>: (#type) -> #type
-number-id: #identity<#number>: <#type>(x: #type) -> #type { x }
+identity: <#type>(x: #type) -> #type { x }
+number-id: #identity<#number>: identity
 
 number-id 42  --> #number 42
 ```
