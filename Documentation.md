@@ -1057,14 +1057,6 @@ name: 'Ada'
 
 As in TypeScript, the name cannot be referenced before it has been assigned a value.
 
-### Type assertion
-
-To specify a more/less specific type than what the compiler assumes, tag it to the end of the value.
-
-```lua
-canvas: document.get-element-by-id('main_canvas') #HTML-canvas-element
-```
-
 ### Protocols
 
 A collection type can also be a [protocol](https://en.wikipedia.org/wiki/Protocol_(object-oriented_programming)).
