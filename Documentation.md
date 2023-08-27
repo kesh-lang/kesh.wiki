@@ -1000,27 +1000,29 @@ Unlike TypeScript's interfaces, types can not be extended or changed once define
 
 #### Collection types
 
-Collection types may be used as prototypes, as they are at the same time type definitions and actual collections.
+Collection types may be used as prototypes, as they are at the same time type definitions and actual collections for delegation.
 
 Syntactically, [delegation](#delegation) to a collection type is the same as [conversion](#type-conversion) of runtime types.
 
-So conceptually, the new collection is "converted" to the collection type, inheriting any literal fields through prototypal delegation.
+Conceptually, the new collection is "converted" to the collection type, inheriting any literal fields through prototypal delegation.
 
-Fields may be marked as optional using the [existential](#existential) operator `?`.
+Fields may be marked as optional using the [existential](#existential) operator `?`, defaulting to [`#none`](#nothing).
+
+Alternatively, optional fields may use a trailing existential operator to provide a default value that's compatible with its type.
 
 ```lua
-#primate: [         -- definition
-    tail: #truth    -- type
-    name?: #text    -- type (optional field)
+#primate: [                    -- definition
+    tail: #truth               -- type
+    name?: #text               -- type (optional field, defaulting to #none)
 ]
 
-#human: #primate [  -- delegation
-    tail: false     -- literal
-    name: #text     -- type (required field)
+#human: #primate [             -- delegation
+    tail: false                -- literal
+    name: #text ? 'Anonymous'  -- type (optional field with a default value)
 ]
 
-joe: #human [       -- delegation
-    name: 'Joe'     -- literal
+joe: #human [                  -- delegation
+    name: 'Joe'                -- literal
 ]
 
 joe.tail
