@@ -3,9 +3,9 @@
 ```lua
 [features]: import 'javascript'
 [type-system]: import 'typescript'
-extensions: import 'extensions'
+extensions: import './extensions.kesh'
 
-good-parts: features.filter (part) -> part.good = true
+good-parts: features.filter (part: #feature) -> part.good = true
 
 kesh: essence(good-parts) + essence(type-system) + extensions
 ```
@@ -972,7 +972,9 @@ joe2 is-a human
 
 ## Type system
 
-**kesh** builds on TypeScript's gradual and structural type system, with certain differences.
+**kesh** builds on TypeScript's gradual, inferred, structural type system, with some differences.
+
+Untyped names whose type can't be inferred, for example untyped function arguments, will have the [`#any`](#anything) type, and will require type assertion before being used.
 
 ### Type definition
 
