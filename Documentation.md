@@ -1143,12 +1143,13 @@ By convention, the last line is an [object](#objects) of values to export.
 ```lua
 -- file: deep-thought.kesh
 answer: 42
+respond: () -> print answer
 
 now: temporal.now.plain-date-time-ISO()
 duration: temporal.duration.from [years: 7500000] -- 7.5 million years
 timeout: duration.total [unit: 'millisecond', relative-to: now]
 
-ask: () -> set-timeout(() -> { print answer }, timeout)
+ask: (question: #text) -> set-timeout(respond, timeout)
 
 [ask]  -- exported
 ```
