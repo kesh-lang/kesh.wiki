@@ -5,7 +5,7 @@
 [type-system]: import 'typescript'
 extensions: import 'extensions'
 
-good-parts: features.filter (part) -> part.good
+good-parts: features.filter (part) -> part.good = true
 
 kesh: essence(good-parts) + essence(type-system) + extensions
 ```
