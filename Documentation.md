@@ -1179,12 +1179,6 @@ ask 'What is the answer to the ultimate question of life, the universe, and ever
 --> #number 42
 ```
 
-The `imported` function can be used to dynamically [import](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/import) a module.
-
-```lua
-dynamic: await imported 'dynamic'
-```
-
 Any default export must be explicitly (re)named upon import.
 
 ```lua
