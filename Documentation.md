@@ -1171,7 +1171,7 @@ Exported objects may be [unpacked](#unpacking) upon import.
 
 ```lua
 -- file: asker.kesh
-[ask]: import 'deep-thought'
+[ask]: import 'deep-thought.kesh'
 
 ask 'What is the answer to the ultimate question of life, the universe, and everything?'
 
