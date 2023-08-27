@@ -7,7 +7,11 @@ extensions: import './extensions.kesh'
 
 good-parts: features.filter (part: #feature) -> part.good = true
 
-kesh: essence(good-parts) + essence(type-system) + extensions
+kesh: [
+    essence(good-parts)...
+    essence(type-system)...
+    extensions...
+]
 ```
 
 <sub>Note: This is a work in progress. Nothing is written in stone.</sub>
