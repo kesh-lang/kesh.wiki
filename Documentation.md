@@ -1148,7 +1148,7 @@ now: temporal.now.plain-date-time-ISO()
 duration: temporal.duration.from [years: 7500000] -- 7.5 million years
 timeout: duration.total [unit: 'millisecond', relative-to: now]
 
-ask: set-timeout(() -> print answer, timeout)
+ask: () -> set-timeout(() -> { print answer }, timeout)
 
 [ask]  -- exported
 ```
