@@ -1144,9 +1144,9 @@ By convention, the last line is an [object](#objects) of values to export.
 -- file: deep-thought.kesh
 answer: 42
 
-start-thinking: temporal.now.plain-date-time-ISO()
-time-to-think: temporal.duration.from [years: 7500000] -- 7.5 million years
-timeout: time-to-think.total [unit: 'millisecond', relative-to: start-thinking]
+now: temporal.now.plain-date-time-ISO()
+duration: temporal.duration.from [years: 7500000] -- 7.5 million years
+timeout: duration.total [unit: 'millisecond', relative-to: now]
 
 ask: set-timeout(() -> answer, timeout)
 
