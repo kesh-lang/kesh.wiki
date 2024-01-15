@@ -974,7 +974,7 @@ joe2 is-a human
 
 **kesh** builds on TypeScript's gradual, inferred, structural type system, with some differences.
 
-Untyped names whose type can't be inferred, for example untyped function arguments, will have the [`#any`](#anything) type, and will require type assertion before being used.
+Untyped names whose type can't be inferred, for example untyped function arguments, will have the [`#some`](#something) type, and will require type assertion before being used.
 
 ### Type definition
 
@@ -1098,16 +1098,16 @@ number-id 42  --> #number 42
 
 ### Special types
 
-- `#any`
+- `#some`
 - `#dynamic`
 - `#none`
 - `#never`
 
-The [top type](https://en.wikipedia.org/wiki/Top_type) is `#any` and the [bottom type](https://en.wikipedia.org/wiki/Bottom_type) is `#never`.
+The [top type](https://en.wikipedia.org/wiki/Top_type) is `#some` and the [bottom type](https://en.wikipedia.org/wiki/Bottom_type) is `#never`.
 
-#### Anything
+#### Something
 
-`#any` is equivalent to TypeScript's `unknown`, which is a type-safe version of TypeScript's `any`.
+`#some` is equivalent to TypeScript's `unknown`, which is a type-safe version of TypeScript's `any`.
 
 `#dynamic` is equivalent to TypeScript's `any` and is discouraged, though necessary in some situations.
 
