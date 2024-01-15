@@ -974,8 +974,6 @@ joe2 is-a human
 
 **kesh** builds on TypeScript's gradual, inferred, structural type system, with some differences.
 
-Untyped names whose type can't be inferred, for example untyped function arguments, will have the [`#some`](#something) type, and will require type assertion before being used.
-
 ### Type definition
 
 **kesh** only has types, denoted by a leading `#`.
