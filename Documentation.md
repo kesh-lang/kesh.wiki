@@ -978,7 +978,7 @@ joe2 is-a human
 
 **kesh** only has types, denoted by a leading `#`.
 
-Unlike TypeScript's interfaces, types can not be extended or changed once defined.
+Unlike TypeScript's interfaces, types are immutable and can not be extended.
 
 ```lua
 #string: #text                         -- alias
