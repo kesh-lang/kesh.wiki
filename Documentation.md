@@ -1003,8 +1003,9 @@ Unlike TypeScript's interfaces, types are immutable and can not be extended.
 Collection types may be used as prototypes, as they are at the same time type definitions and actual collections for delegation.
 
 Syntactically, [delegation](#delegation) to a collection type is the same as [conversion](#type-conversion) of runtime types.
+Conceptually, a collection is (also) a function taking a collection, returning a copy of it with itself applied as prototype.
 
-Conceptually, the new collection is "converted" to the collection type, inheriting any literal fields through prototypal delegation.
+Conceptually, a collection type is (also) a function taking a collection and applying itself as its prototype. Any literal fields of the collection type is thus inherited through prototypal delegation.
 
 Fields may be marked as optional using the [existential](#existential) operator `?`, defaulting to [`#none`](#nothing).
 
