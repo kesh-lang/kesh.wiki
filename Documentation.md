@@ -594,7 +594,7 @@ byron.speak.apply [name: 'Ada']
 --> #text "Hi, my name is Ada!"
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `@` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `@` without being attached a collection. The compiler should raise a warning in that case, as `@` would be [undefined](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `@` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `@` without being bound to a collection. In that case, the compiler should raise a warning, as `@` may only be used in a bound method.
 
 ### Multiple return values
 
