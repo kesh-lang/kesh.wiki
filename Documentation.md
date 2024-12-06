@@ -139,8 +139,8 @@ hello: '''Hello,
 The naming rules of global symbols are the same as for [names](#declarations). Secret symbols may be given a text description.
 
 ```lua
-global: @cool
-secret: @('unique, non-global symbol')  -- can only be referenced by the name it is assigned to
+global: $cool
+secret: $('unique, non-global symbol')  -- can only be referenced by the name it is assigned to
 ```
 
 Symbols may be used as [hidden fields](#hidden-fields) of collections.
@@ -378,9 +378,9 @@ Using a [symbol](#symbol) as a field's key will make the field [non-enumerable](
 ```lua
 person: object[
     name: 'Joe'
-    @cool: true
+    $cool: true
 ]
---> #object [ name: "Joe", @cool: true ]
+--> #object [ name: "Joe", $cool: true ]
 
 keys person
 --> #array [ "name" ]
@@ -389,7 +389,7 @@ keys person
 It is still accessible by [dot notation](#field-access).
 
 ```lua
-person.@cool
+person.$cool
 --> #truth true
 ```
 
@@ -400,7 +400,7 @@ Collection keys can be specified as an expression by using a 1-tuple (or inline 
 This allows secret [symbols](#symbol) to be used as keys. To [access](#field-access) the field, the identifier holding the symbol must be in scope.
 
 ```lua
-secret: @('hidden talent')  -- secret symbol
+secret: $('hidden talent')  -- secret symbol
 
 person: object[
     name: 'Joe'
@@ -419,7 +419,7 @@ people.0  -- number (index)
 person.name  -- name
 --> #text "Joe"
 
-person.@cool  -- global symbol
+person.$cool  -- global symbol
 --> #truth true
 ```
 
@@ -561,12 +561,12 @@ print #array (1, 2, 3)  --> #array [1, 2, 3]
 
 [`this`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this) is an [intricate](https://dmitripavlutin.com/gentle-explanation-of-this-in-javascript/) feature of ECMAScript methods that often leads to binding issues. In **kesh**, `this` is not a problem.
 
-A method is a collection field that is a function where `this` is bound to the collection.
+A method is a field that is a function that is bound to its collection. Within this function, `@` references the bound collection and `@foo` references the field named `foo` of the bound collection (equivalent to `this` and `this.foo` in ECMASCript).
 
 ```lua
 byron: [
     name: 'Lord Byron'
-    speak(): "Hi, my name is { this.name }!"
+    speak(): "Hi, my name is { @name }!"
 ]
 ```
 
@@ -594,7 +594,7 @@ byron.speak.apply [name: 'Ada']
 --> #text "Hi, my name is Ada!"
 ```
 
-All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `this` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `this` without being attached a collection. The compiler should raise a warning in that case, as `this` would be [undefined](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `@` never evaluates to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals), even if a function references `@` without being attached a collection. The compiler should raise a warning in that case, as `@` would be [undefined](https://github.com/kesh-lang/kesh/wiki/Documentation#nothing).
 
 ### Multiple return values
 
@@ -1117,7 +1117,7 @@ When used as a [function](#functions), runtime data types perform type conversio
 truth:   #truth 42     --> #truth true
 number:  #number '42'  --> #number 42
 text:    #text 42      --> #text "42"
-symbol:  #symbol 42    --> #symbol @("42")
+symbol:  #symbol 42    --> #symbol $("42")
 tuple:   #tuple 42     --> #number 42
 array:   #array 42     --> #array [ 42 ]
 ```
