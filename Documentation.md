@@ -594,7 +594,7 @@ byron.speak.apply [name: 'Ada']
 --> #text "Hi, my name is Ada!"
 ```
 
-`@` may only be used in a method, bound to a collection, otherwise a warning should be raised by the compiler. All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `@` should never evaluate to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
+All code is evaluated in [strict mode](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Strict_mode), so `@` should never evaluate to [`global`](https://github.com/kesh-lang/kesh/wiki/Extensions#globals).
 
 ### Multiple return values
 
