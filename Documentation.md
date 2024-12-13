@@ -796,16 +796,16 @@ In addition to the standard arithmetic operators `+`, `-`, `/` and `*`, **kesh**
 
 ### Range
 
-The range operator `..` creates an inclusive or infinite range of numbers or characters.
+The range operator `..` creates an iterable range of numbers or characters, either finite (inclusive) or infinite.
 
 ```lua
-numbers: 1..7
-letters: 'a'..'z'
+finite-numbers: 1..7
+finite-characters: 'a'..'z'
 ```
 
 ```lua
 infinite-numbers: 1..
-infinite-unicode-characters: 'À'..
+infinite-characters: 'À'..
 ```
 
 When a finite range is wrapped in a collection literal, it creates a collection having those values.
