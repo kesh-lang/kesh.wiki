@@ -134,7 +134,7 @@ hello: '''Hello,
 
 ### Symbol
 
-[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols have a leading `$` sigil ("symbol") and are either global or secret.
+[Symbols](https://en.wikipedia.org/wiki/Symbol_(programming)) are human-readable values that are guaranteed to be unique. Symbols have a leading `$` sigil (pronounced "symbol") and are either global or secret.
 
 The naming rules of global symbols are the same as for [names](#declarations). Secret symbols may be given a text description.
 
